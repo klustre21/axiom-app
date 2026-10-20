@@ -9,7 +9,8 @@
 - 60+ hand-written Axiom Originals in math, physics and programming open instantly, work offline and never count against your custom lessons.
 
 ## Who it is for
-- High school and college STEM students (ages 13+), self-learners and career changers, parents of teens.
+- Adults who want math, physics or programming to finally make sense (it never clicked, it's gone rusty, or work now needs it): self-learners, career changers, professionals.
+- Then high school (13+) and college STEM students, and parents of teens.
 - It is for understanding, not for copying homework answers. There is no photo solver.
 
 ## Pricing (US)
@@ -18,12 +19,13 @@
 
 ## Positioning
 - One line: "Ask anything. Get a lesson you can play with."
-- Versus chatbots and study modes: they explain; Axiom makes you do it.
+- Versus chatbots and study modes: they answer, sometimes with a visual; Axiom walks you through a whole lesson: guess first, try it, prove it with a check, and review what you missed.
 - Versus course apps: Axiom builds the lesson for your exact question.
 - Tone: curious, plain, confident; never "cheat", "skip the work" or "for kids".
 
 ## Rules for marketing content
 - AI presenters may present the app but must never pose as real users or students.
+- Never claim Axiom is the "first", "only" or "#1" anything. Never pitch it to children under 13.
 - Paid or gifted content must disclose it out loud and on screen.
 
 ## Links
