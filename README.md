@@ -3,7 +3,7 @@
 Static site for the Axiom iPhone and iPad app (AGL Labs LLC), served by GitHub Pages at https://klustre21.github.io/axiom-app/.
 
 - `index.html`: the landing page and the source of truth for copy.
-- `store.js`: the one App Store switch for every page (index, press, invite, predict). Each App Store button carries `data-store`. At release, set `LIVE` to `true` and put the provider id in place of `PROVIDER_ID`.
+- `store.js`: the one App Store switch for every page (index, press, invite, predict). Each App Store button carries `data-store`. `LIVE` is `true` since launch (7 Dec 2026), and the pages carry the App Store link in their HTML too. For campaign tracking, swap in `https://apps.apple.com/app/apple-store/id6795968100?pt=<provider id>&ct=site&mt=8` in `store.js` and the pages.
 - `press.html`: press & creator kit: descriptions, fact sheet, footage, brand, creator rules.
 - `llms.txt`: plain-text product summary for AI tools (Fastlane and similar) that read the site.
 - `invite.html`, `gift/card.html`, `predict/`: invite links, printable gift cards, and the browser mini-lesson.
