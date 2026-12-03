@@ -40,6 +40,7 @@
 - Paid or gifted content must disclose it out loud and on screen.
 
 ## Links
+- App Store (iPhone and iPad): https://apps.apple.com/app/id6795968100
 - Website: https://klustre21.github.io/axiom-app/
 - Press & creator kit (facts, footage, brand): https://klustre21.github.io/axiom-app/press.html
 - Browser mini-lesson, no signup ("Predict where it lands"): https://klustre21.github.io/axiom-app/predict/
