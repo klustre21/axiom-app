@@ -6,7 +6,7 @@
 - Ask any question; in a few minutes (usually 2 to 4) Axiom builds a lesson around it: the setup, the formulas and tools you need, pages you try yourself, and a quick check at the end.
 - Every page asks you to act. You predict first, then run the simulation or the code and see whether you were right.
 - Interactive pieces include simulations that run on the real equations, draggable graphs and matrices, and a Code Lab that runs Python line by line with variables and the call stack.
-- Any question you miss comes back as a two-minute review the next day, then again after 3 and 7 days.
+- Any question you miss comes back as a two-minute review the next day, then at widening gaps (3, 7, 16 and 35 days) until it sticks.
 - 80+ hand-built Axiom Originals in math, physics, programming and science are included with every plan, work offline and never use a custom lesson.
 - Courses: Axiom can lay out a course of lessons that builds step by step. Each lesson in a course uses one custom lesson.
 - Moon Jump: film or pick a ~3-second clip of a jump (a person, or a cat or dog). The phone times how long the feet are off the ground, works out the takeoff speed and height, and replays the same jumper on the Moon, Mars, Jupiter, Pluto and comet 67P. It runs on the device, nothing is uploaded, and it doesn't use a custom lesson.
