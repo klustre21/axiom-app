@@ -7,5 +7,5 @@ Static site for the Axiom iPhone and iPad app (AGL Labs LLC), served by GitHub P
 - `press.html`: press & creator kit: descriptions, fact sheet, footage, brand, creator rules.
 - `llms.txt`: plain-text product summary for AI tools (Fastlane and similar) that read the site.
 - `invite.html`, `gift/card.html`, `predict/`: invite links, printable gift cards, and the browser mini-lesson.
-- `media/`: real app footage, recorded before lessons became scenes (they show the earlier lesson widgets). Clips re-recorded on 11 Oct 2026 after the widget redraw (Open Book stage + Code Lab); `axiom-tour.mp4` is a 24 s full-screen tour from real Originals. `lesson-complete.mp4` is from 26 Sep (quiz screen unchanged since).
+- `media/`: real app footage from the launch build's scene lessons, recorded 2 Dec 2026 on the Simulator (no model spend) with `docs/marketing/tools/` in the Axiom repo: six 700×940 lesson-card loops and `axiom-tour.mp4`, a 27 s full-screen tour. `lesson-complete.mp4` is older (26 Sep) and is the next to re-record.
 - `img/og-2026-12.jpg`: 1200×630 social card (2 Dec 2026, the heart Original on the right), used by every page. `img/originals-80.jpg`: the Originals screen from the 25 Nov 2026 App Store set. `img/og.jpg` and `img/07-originals.jpg` are the October versions with the old subject list and count, no longer linked.
