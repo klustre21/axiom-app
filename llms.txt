@@ -1,36 +1,48 @@
 # Axiom
 
-> Axiom is an iPhone app that turns any math, physics or programming question into an interactive lesson you learn by doing: drag it, predict it, run it. Made by AGL Labs LLC (St. Petersburg, Florida). Coming soon to the App Store.
+> Axiom is an iPhone and iPad app that turns any question in math, physics, programming or science into an interactive lesson you learn by doing: drag it, predict it, run it. Made by AGL Labs LLC (St. Petersburg, Florida).
 
 ## What it does
-- Ask any question; in about a minute Axiom builds a 15–18 page lesson: an intuition, worked examples, pages you try yourself, and mastery checks.
+- Ask any question; in a few minutes (usually 2 to 4) Axiom builds a lesson around it: the setup, the formulas and tools you need, pages you try yourself, and a quick check at the end.
 - Every page asks you to act. You predict first, then run the simulation or the code and see whether you were right.
-- Interactive pieces include physics simulations (a particle collider, launchers, vibrating strings), draggable graphs and matrices, and a Code Lab that runs Python line by line with variables and the call stack.
-- 60+ hand-written Axiom Originals in math, physics and programming open instantly, work offline and never count against your custom lessons.
+- Interactive pieces include simulations that run on the real equations, draggable graphs and matrices, and a Code Lab that runs Python line by line with variables and the call stack.
+- Any question you miss comes back as a two-minute review the next day, then again after 3 and 7 days.
+- 80+ hand-built Axiom Originals in math, physics, programming and science are included with every plan, work offline and never use a custom lesson.
+- Courses: Axiom can lay out a course of lessons that builds step by step. Each lesson in a course uses one custom lesson.
+- Moon Jump: film or pick a ~3-second clip of a jump (a person, or a cat or dog). The phone times how long the feet are off the ground, works out the takeoff speed and height, and replays the same jumper on the Moon, Mars, Jupiter, Pluto and comet 67P. It runs on the device, nothing is uploaded, and it doesn't use a custom lesson.
+- Learn from a photo: a camera button in the ask box. On iPhones with Apple Intelligence (iOS 27), the phone looks at the photo on the device and suggests questions about it; pick one and Axiom builds the lesson, which uses a custom lesson like any other. The photo isn't uploaded.
+- Runs on iPhone and iPad, in portrait and landscape.
+
+## Subjects
+- Math, physics, programming (Python) and science: life sciences, chemistry, earth science and health topics.
+- Science lessons are general education, not medical advice.
 
 ## Who it is for
-- Adults who want math, physics or programming to finally make sense (it never clicked, it's gone rusty, or work now needs it): self-learners, career changers, professionals.
-- Then high school (13+) and college STEM students, and parents of teens.
-- It is for understanding, not for copying homework answers. There is no photo solver.
+- First: adults who want math, physics, programming or science to finally make sense (it never clicked, it's gone rusty, or work now needs it).
+- Second: students 13 and up, in high school or college.
+- It is for understanding, not for copying homework answers.
 
 ## Pricing (US)
-- 7-day free trial with 3 custom lessons and every Original.
+- New subscribers get a 7-day free trial with 3 custom lessons and every Axiom Original.
 - Starter $9.99/month or $69.99/year (10 custom lessons a month), Plus $19.99/month or $139.99/year (25), Pro $39.99/month or $279.99/year (55). Yearly plans still refill every month. Lesson packs of 3, 8 or 20 custom lessons.
 
 ## Positioning
 - One line: "Ask anything. Get a lesson you can play with."
-- Versus chatbots and study modes: they answer, sometimes with a visual; Axiom walks you through a whole lesson: guess first, try it, prove it with a check, and review what you missed.
+- Versus chatbots: a chatbot answers your question. Axiom walks you through it: you guess first, try it yourself, and finish with a check that shows you got it. What you miss comes back for review.
 - Versus course apps: Axiom builds the lesson for your exact question.
 - Tone: curious, plain, confident; never "cheat", "skip the work" or "for kids".
 
 ## Rules for marketing content
 - AI presenters may present the app but must never pose as real users or students.
-- Never claim Axiom is the "first", "only" or "#1" anything. Never pitch it to children under 13.
+- Never claim Axiom is the "first", "only" or "#1" anything. Never pitch it to children.
+- The 7-day free trial is the only thing called free.
+- Moon Jump: no children, no dares, no "beat this".
 - Paid or gifted content must disclose it out loud and on screen.
 
 ## Links
 - Website: https://klustre21.github.io/axiom-app/
 - Press & creator kit (facts, footage, brand): https://klustre21.github.io/axiom-app/press.html
-- Free browser mini-lesson, no signup ("Predict where it lands"): https://klustre21.github.io/axiom-app/predict/
+- Browser mini-lesson, no signup ("Predict where it lands"): https://klustre21.github.io/axiom-app/predict/
 - Privacy: https://axiom-backend-agl.fly.dev/api/legal/privacy
+- Terms: https://axiom-backend-agl.fly.dev/api/legal/terms
 - Contact: contact@agl-labs.com

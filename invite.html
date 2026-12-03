@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A friend invited you to Axiom</title>
-<meta name="description" content="A friend invited you to Axiom, the iPhone app that turns any math, physics or programming question into an interactive lesson. Start a plan or free trial, finish your first lesson, and you both get 2 extra custom lessons.">
+<meta name="description" content="A friend invited you to Axiom, the iPhone and iPad app that turns any math, physics, programming or science question into an interactive lesson. Start a plan or free trial, finish your first lesson, and you both get 2 extra custom lessons.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#FFF8ED">
 <meta property="og:type" content="website">
 <meta property="og:title" content="A friend invited you to Axiom">
 <meta property="og:description" content="Any question becomes an interactive lesson you can touch, drag and run. Start a plan or free trial, finish your first lesson, and you both get 2 extra custom lessons.">
 <meta property="og:url" content="https://klustre21.github.io/axiom-app/invite.html">
-<meta property="og:image" content="https://klustre21.github.io/axiom-app/img/og.jpg">
+<meta property="og:image" content="https://klustre21.github.io/axiom-app/img/og-2026-12.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="A friend invited you to Axiom">
 <meta name="twitter:description" content="Any question becomes an interactive lesson you can touch, drag and run. Start a plan or free trial, finish your first lesson, and you both get 2 extra custom lessons.">
-<meta name="twitter:image" content="https://klustre21.github.io/axiom-app/img/og.jpg">
+<meta name="twitter:image" content="https://klustre21.github.io/axiom-app/img/og-2026-12.jpg">
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=IBM+Plex+Mono:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -117,7 +117,7 @@
       <div>
         <p class="kicker">You're invited</p>
         <h1>A friend invited you to <span class="accent">Axiom</span></h1>
-        <p class="lede">Axiom turns any math, physics or programming question into an interactive lesson you learn by doing: predict it, then run it.</p>
+        <p class="lede">Axiom turns any math, physics, programming or science question into an interactive lesson you learn by doing: predict it, then run it.</p>
 
         <div class="ticket" style="--cut:0px" id="ticket">
           <span class="notch l" aria-hidden="true"></span><span class="notch r" aria-hidden="true"></span>
@@ -145,8 +145,7 @@
         <ol class="steps">
           <li><span class="n" aria-hidden="true">1</span><div>
             <h3>Get Axiom on the App Store</h3>
-            <a class="btn btn-primary store" href="https://klustre21.github.io/axiom-app/#get">Get Axiom on the App Store</a>
-            <p class="note store-note">Coming to the App Store 10 Nov.</p>
+            <a class="btn btn-primary store" data-store href="https://klustre21.github.io/axiom-app/#get">Coming soon to the App Store</a>
           </div></li>
           <li><span class="n" aria-hidden="true">2</span><div>
             <h3>Enter the code</h3>
@@ -166,15 +165,14 @@
   <!-- Shown when there is no code, or it isn't valid -->
   <div class="generic col" id="generic">
    <div>
-    <p class="kicker">Axiom for iPhone</p>
+    <p class="kicker">Axiom for iPhone and iPad</p>
     <h1>Get <span class="accent">Axiom</span></h1>
     <p class="notice" id="badCode" hidden>This invite link looks incomplete. Ask your friend to send it again, or type their code into the app at <span class="path">Settings › Invite friends</span>.</p>
-    <p class="lede">Ask any math, physics or programming question and get an interactive lesson you learn by doing: predict it, then run it and see whether you were right.</p>
-    <a class="btn btn-primary store" href="https://klustre21.github.io/axiom-app/#get">Get Axiom on the App Store</a>
-    <p class="note store-note">Coming to the App Store 10 Nov.</p>
+    <p class="lede">Ask any math, physics, programming or science question and get an interactive lesson you learn by doing: predict it, then run it and see whether you were right.</p>
+    <a class="btn btn-primary store" data-store href="https://klustre21.github.io/axiom-app/#get">Coming soon to the App Store</a>
     <div class="more">
       <p>Have an invite code from a friend? Enter it in the app at <span class="path">Settings › Invite friends</span>.</p>
-      <p><a href="./">See how Axiom works</a> · <a href="predict/">Try a free mini-lesson</a></p>
+      <p><a href="./">See how Axiom works</a> · <a href="predict/">Try a mini-lesson in your browser</a></p>
     </div>
    </div>
     <figure class="shot"><img src="media/launch-the-shell.jpg" width="700" height="976" alt="An Axiom lesson page: pick a launch angle, fire, and see two angles land on the same marker" loading="lazy"></figure>
@@ -187,18 +185,12 @@
   <span><a href="./">Axiom home</a> · <a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a> · <a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a></span>
 </div></footer>
 
+<script src="store.js"></script>
 <script>
 (function () {
   'use strict';
 
-  // Flip to true on launch day (Tue 10 Nov 2026), once the App Store page is live.
-  var STORE_LIVE = false;
-  var STORE_URL = 'https://apps.apple.com/app/id6795968100';
-
-  if (STORE_LIVE) {
-    Array.prototype.forEach.call(document.querySelectorAll('.store'), function (a) { a.href = STORE_URL; });
-    Array.prototype.forEach.call(document.querySelectorAll('.store-note'), function (n) { n.hidden = true; });
-  }
+  // The App Store buttons (data-store) are switched by store.js, one switch for the whole site.
 
   var raw = '';
   try { raw = new URLSearchParams(location.search).get('code') || ''; } catch (e) { raw = ''; }

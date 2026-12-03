@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Predict where it lands · Axiom</title>
-<meta name="description" content="A free physics mini-game from Axiom. A launcher fires a ball at 30 m/s: predict where it lands, then fire and see if you were right. Five rounds, no signup.">
+<meta name="description" content="A physics mini-game from Axiom. A launcher fires a ball at 30 m/s: predict where it lands, then fire and see if you were right. Five rounds, no signup.">
 <meta name="theme-color" content="#FFF8ED">
 <link rel="canonical" href="https://klustre21.github.io/axiom-app/predict/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Predict where it lands">
-<meta property="og:description" content="Pick the angle, call where the ball lands, then fire. A free 2-minute physics game from Axiom. Can you get 5/5?">
+<meta property="og:description" content="Pick the angle, call where the ball lands, then fire. A 2-minute physics game from Axiom, in your browser. Can you get 5/5?">
 <meta property="og:url" content="https://klustre21.github.io/axiom-app/predict/">
-<meta property="og:image" content="https://klustre21.github.io/axiom-app/img/og.jpg">
+<meta property="og:image" content="https://klustre21.github.io/axiom-app/img/og-2026-12.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Predict where it lands">
-<meta name="twitter:description" content="Pick the angle, call where the ball lands, then fire. A free 2-minute physics game from Axiom. Can you get 5/5?">
-<meta name="twitter:image" content="https://klustre21.github.io/axiom-app/img/og.jpg">
+<meta name="twitter:description" content="Pick the angle, call where the ball lands, then fire. A 2-minute physics game from Axiom, in your browser. Can you get 5/5?">
+<meta name="twitter:image" content="https://klustre21.github.io/axiom-app/img/og-2026-12.jpg">
 <link rel="icon" href="../img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=IBM+Plex+Mono:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -133,7 +133,7 @@
 <main class="wrap">
   <div class="game" id="game">
     <section class="intro">
-      <p class="kicker">Free mini-lesson · no signup</p>
+      <p class="kicker">Mini-lesson · no signup</p>
       <h1>Predict where it lands.</h1>
       <p class="lede">A launcher fires a ball at 30 m/s. Commit to a prediction, then fire and see if you were right. Five rounds.</p>
     </section>
@@ -172,10 +172,9 @@
       <p>This was one page of an Axiom lesson.</p>
       <p>Ask Axiom anything and get a lesson you can play with.</p>
       <div class="btns">
-        <a class="btn btn-primary store" href="https://klustre21.github.io/axiom-app/#get">Get Axiom on the App Store</a>
+        <a class="btn btn-primary store" data-store href="https://klustre21.github.io/axiom-app/#get">Coming soon to the App Store</a>
         <button class="btn btn-ghost" id="share" type="button">Share your score</button>
       </div>
-      <p class="note store-note">Coming to the App Store 10 Nov.</p>
       <p class="msg" id="shareMsg" role="status"></p>
     </div>
     <button class="again" id="again" type="button">Play again</button>
@@ -189,13 +188,12 @@
   <span><a href="../">Axiom home</a> · <a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a> · <a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a></span>
 </div></footer>
 
+<script src="../store.js"></script>
 <script>
 (function () {
   'use strict';
 
-  // Flip to true on launch day (Tue 10 Nov 2026), once the App Store page is live.
-  var STORE_LIVE = false;
-  var STORE_URL = 'https://apps.apple.com/app/id6795968100';
+  // The App Store button (data-store) is switched by ../store.js, one switch for the whole site.
   var SHARE_URL = 'https://klustre21.github.io/axiom-app/predict/';
 
   // Physics: flat ground, no drag, launched from ground level.
@@ -588,11 +586,6 @@
       if (!game.hidden && geo && stage.clientWidth !== geo.W) drawScene();
     });
   });
-
-  if (STORE_LIVE) {
-    Array.prototype.forEach.call(document.querySelectorAll('.store'), function (a) { a.href = STORE_URL; });
-    Array.prototype.forEach.call(document.querySelectorAll('.store-note'), function (n) { n.hidden = true; });
-  }
 
   reset();
   startRound(0);
