@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axiom: all our links</title>
+<meta name="description" content="Axiom on the App Store, TikTok, Instagram, YouTube and X. Ask any question in math, physics, code or science and get a lesson you can play with, on iPhone and iPad.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://klustre21.github.io/axiom-app/links/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Axiom: all our links">
+<meta property="og:description" content="Ask any question. Get a lesson you can play with. Axiom on the App Store, TikTok, Instagram, YouTube and X.">
+<meta property="og:url" content="https://klustre21.github.io/axiom-app/links/">
+<meta property="og:image" content="https://klustre21.github.io/axiom-app/links/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@axiomlessons">
+<meta name="twitter:title" content="Axiom: all our links">
+<meta name="twitter:description" content="Ask any question. Get a lesson you can play with. Axiom on the App Store, TikTok, Instagram, YouTube and X.">
+<meta name="twitter:image" content="https://klustre21.github.io/axiom-app/links/og.jpg">
+<link rel="icon" href="../img/icon.png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#FFF8ED;--ink:#302D38;--muted:#6A6472;--blue:#334BDC;--line:rgba(48,45,56,.14);color-scheme:light}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.5 'Source Sans 3',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  main{max-width:460px;margin:0 auto;padding:56px 22px 40px;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .icon{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 28px rgba(48,45,56,.18)}
+  .word{margin-top:18px;font:800 56px/1 'Fraunces',serif;color:var(--blue);letter-spacing:-.04em}
+  .tag{margin:16px 0 0;font:800 26px/1.15 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;text-wrap:balance}
+  .tag em{font-style:normal;color:var(--blue)}
+  .sub{margin:10px 0 0;color:var(--muted);font-size:17px;text-wrap:balance}
+  .links{width:100%;margin-top:34px;display:flex;flex-direction:column;gap:12px}
+  .link{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:17px 22px;border-radius:999px;
+        text-decoration:none;font-weight:700;font-size:18px;color:var(--ink);background:#FFFDF8;box-shadow:inset 0 0 0 2px var(--ink);
+        transition:transform .12s ease}
+  .link:active{transform:scale(.98)}
+  .link .h{font-weight:600;color:var(--muted);font-size:16px}
+  .link.store{justify-content:center;background:var(--ink);color:var(--paper);box-shadow:none}
+  .link:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+  .site{margin-top:26px;font-weight:700;color:var(--blue);text-decoration:none}
+  footer{margin-top:40px;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="../img/icon.png" alt="Axiom app icon" width="96" height="96">
+  <div class="word">axiom</div>
+  <p class="tag">Ask any question. Get a lesson you can <em>play with.</em></p>
+  <p class="sub">Math, physics, code and science on iPhone and iPad.</p>
+
+  <nav class="links" aria-label="Axiom links">
+    <!-- store.js switches this button at launch; the script below tags it ct=links. -->
+    <a class="link store" data-store data-store-live="Get Axiom on the App Store" data-ct="links" href="../#get">Coming soon to the App Store</a>
+    <a class="link" href="https://www.tiktok.com/@axiomlessons" rel="me noopener">TikTok <span class="h">@axiomlessons</span></a>
+    <a class="link" href="https://www.instagram.com/axiomlessons/" rel="me noopener">Instagram <span class="h">@axiomlessons</span></a>
+    <a class="link" href="https://www.youtube.com/@axiomlessons" rel="me noopener">YouTube <span class="h">@axiomlessons</span></a>
+    <a class="link" href="https://x.com/axiomlessons" rel="me noopener">X <span class="h">@axiomlessons</span></a>
+  </nav>
+  <a class="site" href="../">More about Axiom →</a>
+
+  <footer>© 2026 AGL Labs LLC · <a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a></footer>
+</main>
+<script src="../store.js"></script>
+<script>
+  // After store.js has pointed the App Store button at the store (from launch day), tag the install as coming from
+  // this page (ct=links) instead of the site's default ct=site, so App Store Connect counts it separately.
+  (function () {
+    function tag() {
+      Array.prototype.forEach.call(document.querySelectorAll('a[data-ct]'), function (a) {
+        var h = a.getAttribute('href') || '';
+        if (/^https:\/\/apps\.apple\.com\//.test(h)) a.href = h.replace(/([?&])ct=[^&]*/, '$1ct=' + a.getAttribute('data-ct'));
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tag); else tag();
+  })();
+</script>
+</body>
+</html>
