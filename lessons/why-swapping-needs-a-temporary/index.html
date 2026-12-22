@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>Why Swapping Needs a Temporary Variable | Axiom Lessons</title>
+<meta name="description" content="Writing a = b, then b = a loses a&#x27;s value. Why a swap needs a temporary, and what Python&#x27;s a, b = b, a does behind the scenes.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/why-swapping-needs-a-temporary/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="Why Swapping Needs a Temporary Variable | Axiom Lessons">
+<meta property="og:description" content="Writing a = b, then b = a loses a&#x27;s value. Why a swap needs a temporary, and what Python&#x27;s a, b = b, a does behind the scenes.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/why-swapping-needs-a-temporary/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why Swapping Needs a Temporary Variable | Axiom Lessons">
+<meta name="twitter:description" content="Writing a = b, then b = a loses a&#x27;s value. Why a swap needs a temporary, and what Python&#x27;s a, b = b, a does behind the scenes.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/why-swapping-needs-a-temporary/#article","headline":"Why do you need a temporary variable to swap two values?","name":"Why do you need a temporary variable to swap two values?","description":"Writing a = b, then b = a loses a's value. Why a swap needs a temporary, and what Python's a, b = b, a does behind the scenes.","abstract":"Swapping needs a temporary variable because assignment overwrites: once a = b runs, a's old value is gone, so b = a can't put it back. Save a copy first with t = a, then run a = b, then b = t. The temporary keeps one value alive while its box is reused.","url":"https://axiomlessons.com/lessons/why-swapping-needs-a-temporary/","mainEntityOfPage":"https://axiomlessons.com/lessons/why-swapping-needs-a-temporary/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"why do you need a temp variable to swap, how to swap two variables in python, how does a, b = b, a work, swap without temporary variable","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/why-swapping-needs-a-temporary/#faq","mainEntity":[{"@type":"Question","name":"Why do you need a temporary variable to swap two values?","acceptedAnswer":{"@type":"Answer","text":"Swapping needs a temporary variable because assignment overwrites: once a = b runs, a's old value is gone, so b = a can't put it back. Save a copy first with t = a, then run a = b, then b = t. The temporary keeps one value alive while its box is reused."}},{"@type":"Question","name":"What happens if you rotate a = 4, b = 7, c = 9 with a = b, b = c, c = a?","acceptedAnswer":{"@type":"Answer","text":"You get a = 7, b = 9 and c = 7, which add up to 23. a = b destroys the 4 before anything saved it, and c = a copies the 7 that a now holds. A real rotation keeps the 4, so the total stays 20."}},{"@type":"Question","name":"Does the swap without a temporary, a = a + b, b = a − b, a = a − b, always work?","acceptedAnswer":{"@type":"Answer","text":"No. When both names point at the same cell, the first line doubles it and the second subtracts it from itself, leaving 0. A cell holding 7 becomes 14, then 14 − 14 = 0, and the 7 is lost."}},{"@type":"Question","name":"Does a, b = b, a need a temporary variable?","acceptedAnswer":{"@type":"Answer","text":"It hides one. Python builds the whole right side first as a pair from the old values, then stores both, so neither old value is overwritten before it is read."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"Why do you need a temporary variable to swap two values?","item":"https://axiomlessons.com/lessons/why-swapping-needs-a-temporary/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">Why do you need a temporary variable to swap two values?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>Why do you need a temporary variable to swap two values?</h1>
+<p class="answer" id="answer">Swapping needs a temporary variable because assignment overwrites: once <code>a = b</code> runs, a&#x27;s old value is gone, so <code>b = a</code> can&#x27;t put it back. Save a copy first with <code>t = a</code>, then run <code>a = b</code>, then <code>b = t</code>. The temporary keeps one value alive while its box is reused.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 4 307 199.7" role="img" aria-labelledby="dg-t"><title id="dg-t">Swapping a and b through a temporary t</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><text x="150" y="22" text-anchor="middle" font-weight="700">a</text><text x="220" y="22" text-anchor="middle" font-weight="700">b</text><text x="290" y="22" text-anchor="middle" font-weight="700">t</text><text x="20" y="54">start</text><rect x="125" y="32" width="50" height="30" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="150" y="53" text-anchor="middle" font-weight="700">3</text><rect x="195" y="32" width="50" height="30" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="220" y="53" text-anchor="middle" font-weight="700">8</text><rect x="265" y="32" width="50" height="30" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="290" y="53" text-anchor="middle" font-weight="700"></text><text x="20" y="90">1. t = a</text><rect x="125" y="68" width="50" height="30" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="150" y="89" text-anchor="middle" font-weight="700">3</text><rect x="195" y="68" width="50" height="30" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="220" y="89" text-anchor="middle" font-weight="700">8</text><rect x="265" y="68" width="50" height="30" rx="4" fill="#F4D66A" stroke="#302D38"/><text x="290" y="89" text-anchor="middle" font-weight="700">3</text><text x="20" y="126">2. a = b</text><rect x="125" y="104" width="50" height="30" rx="4" fill="#F4D66A" stroke="#302D38"/><text x="150" y="125" text-anchor="middle" font-weight="700">8</text><rect x="195" y="104" width="50" height="30" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="220" y="125" text-anchor="middle" font-weight="700">8</text><rect x="265" y="104" width="50" height="30" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="290" y="125" text-anchor="middle" font-weight="700">3</text><text x="20" y="162">3. b = t</text><rect x="125" y="140" width="50" height="30" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="150" y="161" text-anchor="middle" font-weight="700">8</text><rect x="195" y="140" width="50" height="30" rx="4" fill="#F4D66A" stroke="#302D38"/><text x="220" y="161" text-anchor="middle" font-weight="700">3</text><rect x="265" y="140" width="50" height="30" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="290" y="161" text-anchor="middle" font-weight="700">3</text><text x="190" y="194" text-anchor="middle" fill="#6A6472">the changed box in each step is shaded</text></g></svg><figcaption>t keeps a&#x27;s 3 alive while a is overwritten, then hands it to b.</figcaption></figure>
+<h2>Why a = b, then b = a doesn&#x27;t swap</h2>
+<p>Say a is 3 and b is 8, and you write <code>a = b</code>, then <code>b = a</code>, expecting b to hold the 3. Both lines look like exactly what a swap should be. But <code>a = b</code> overwrites the 3 before anything saved it. After that line the 3 isn&#x27;t anywhere in memory, so <code>b = a</code> can just copy the 8 back. Both boxes end up holding 8, and <code>print(b)</code> shows 8.</p>
+<h2>Save first, then overwrite</h2>
+<p>Storing a new value throws the old one away, so save a copy first. A temporary variable, t, keeps a&#x27;s 3 while a is overwritten: <code>t = a</code>, then <code>a = b</code>, then <code>b = t</code>. Save, overwrite, restore: a holds 8 and b holds 3.</p>
+<p>Where the save goes is everything. <code>t = a</code> has to copy a while a still holds the 3. Put it after <code>a = b</code> and t copies the 8. Put it after <code>b = t</code> and t is read before it exists: a NameError. Either value can be saved first, as long as the save comes before its box is overwritten: with x holding 4 and y holding 9, <code>t = y</code>, <code>y = x</code>, <code>x = t</code> leaves x = 9 and y = 4.</p>
+<pre tabindex="0"><code>a = 3
+b = 8
+t = a
+a = b
+b = t
+print(b)  # 3</code></pre>
+<h2>What does Python&#x27;s a, b = b, a do?</h2>
+<p>Python&#x27;s one-line swap hides a temporary too. It works out the whole right side first, building a pair (8, 3) from the old values, and stores both after that. Because the pair was built before either store, both old values survive and <code>print(a, b)</code> shows 8 3.</p>
+<p>The same rule explains <code>a, b = b, a + b</code>. With a = 3 and b = 5, the right side is worked out from the old values, (5, 3 + 5) = (5, 8). Written as two lines, <code>a = b</code> then <code>b = a + b</code>, b would read the new a and get 10.</p>
+<pre tabindex="0"><code>a, b = b, a</code></pre>
+<h2>Swaps inside sorts and rotations</h2>
+<p>A list&#x27;s cells are variables too. A sort that swaps <code>arr = [6, 2]</code> with <code>arr[0] = arr[1]</code>, then <code>arr[1] = arr[0]</code>, leaves <code>[2, 2]</code>: the broken swap, hiding inside a list. It needs <code>t = arr[i]</code> first.</p>
+<p>The trick <code>a = a + b; b = a − b; a = a − b</code> claims to skip the save, but fails when i == j and both names point at one cell. If that cell holds 7, the first line doubles it to 14, and the second subtracts it from itself: 14 − 14 = 0. The 7 is lost. Through a temporary, the 7 is copied and put back, unchanged every time.</p>
+<p>A rotation of <code>[1, 2, 3]</code>, each value one cell right and the last wrapping to the front, also needs just one save. Copying from the right overwrites <code>cells[2]</code> first, so its 3 is the value t must keep. Saved, it wraps around to the front: <code>[3, 1, 2]</code>.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>Why swapping needs a temporary</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-why-swapping-needs-a-temporary&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>What happens if you rotate a = 4, b = 7, c = 9 with a = b, b = c, c = a?</h3><p>You get a = 7, b = 9 and c = 7, which add up to 23. <code>a = b</code> destroys the 4 before anything saved it, and <code>c = a</code> copies the 7 that a now holds. A real rotation keeps the 4, so the total stays 20.</p>
+<h3>Does the swap without a temporary, a = a + b, b = a − b, a = a − b, always work?</h3><p>No. When both names point at the same cell, the first line doubles it and the second subtracts it from itself, leaving 0. A cell holding 7 becomes 14, then 14 − 14 = 0, and the 7 is lost.</p>
+<h3>Does a, b = b, a need a temporary variable?</h3><p>It hides one. Python builds the whole right side first as a pair from the old values, then stores both, so neither old value is overwritten before it is read.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../what-a-variable-really-is/"><span class="tag">Coding</span>What is a variable in programming?</a></li>
+<li><a href="../how-sorting-really-works/"><span class="tag">Coding</span>How do sorting algorithms work?</a></li>
+<li><a href="../how-functions-pass-values-around/"><span class="tag">Coding</span>Why doesn&#x27;t a function change the variable you pass in?</a></li>
+<li><a href="../how-race-conditions-corrupt-data/"><span class="tag">Coding</span>What is a race condition?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

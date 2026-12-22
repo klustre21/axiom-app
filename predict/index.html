@@ -7,16 +7,16 @@
 <title>Predict where it lands · Axiom</title>
 <meta name="description" content="A physics mini-game from Axiom. A launcher fires a ball at 30 m/s: predict where it lands, then fire and see if you were right. Five rounds, no signup.">
 <meta name="theme-color" content="#FFF8ED">
-<link rel="canonical" href="https://klustre21.github.io/axiom-app/predict/">
+<link rel="canonical" href="https://axiomlessons.com/predict/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Predict where it lands">
 <meta property="og:description" content="Pick the angle, call where the ball lands, then fire. A 2-minute physics game from Axiom, in your browser. Can you get 5/5?">
-<meta property="og:url" content="https://klustre21.github.io/axiom-app/predict/">
-<meta property="og:image" content="https://klustre21.github.io/axiom-app/img/og-2026-12.jpg">
+<meta property="og:url" content="https://axiomlessons.com/predict/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Predict where it lands">
 <meta name="twitter:description" content="Pick the angle, call where the ball lands, then fire. A 2-minute physics game from Axiom, in your browser. Can you get 5/5?">
-<meta name="twitter:image" content="https://klustre21.github.io/axiom-app/img/og-2026-12.jpg">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
 <link rel="icon" href="../img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=IBM+Plex+Mono:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -195,7 +195,7 @@
   'use strict';
 
   // The App Store button (data-store) is switched by ../store.js, one switch for the whole site.
-  var SHARE_URL = 'https://klustre21.github.io/axiom-app/predict/';
+  var SHARE_URL = 'https://axiomlessons.com/predict/';
 
   // Physics: flat ground, no drag, launched from ground level.
   var V = 30, G = 9.8, TOL = 2;            // m/s, m/s², "on target" half-width in m
@@ -217,7 +217,7 @@
       why: function () { return 'Range = v² sin(2θ) / g, and sin(2θ) is largest when 2θ = 90°, so 45° goes farthest (' + m(range(45)) + ' m) and every other angle falls short.'; } },
     { kind: 'call', angle: 70, target: 75, lesson: 'Past 45°, a steeper launch lands shorter.',
       prompt: function (r) { return 'Now a steep ' + r.angle + '° launch, same 30 m/s. The flag is ' + m(r.target) + ' m away. Where will the ball land?'; },
-      why: function (r) { return 'Past 45°, steeper means shorter: only ' + m(V * Math.cos(rad(r.angle))) + ' m/s of the 30 m/s points forward, so even ' + sec(flight(r.angle)) + ' s in the air carries it just ' + m(range(r.angle)) + ' m.'; } },
+      why: function (r) { return 'Past 45°, steeper means shorter: just ' + m(V * Math.cos(rad(r.angle))) + ' m/s of the 30 m/s points forward, so even ' + sec(flight(r.angle)) + ' s in the air carries it just ' + m(range(r.angle)) + ' m.'; } },
     { kind: 'call', angle: 60, ghosts: [30], target: range(30), lesson: 'θ and 90° − θ land in the same place.',
       prompt: function () { return 'The 30° shot (purple) landed on the flag. Now fire at 60°, twice as steep. Where will it land?'; },
       why: function () { return 'sin(2θ) is symmetric about 45°, so θ and 90° − θ share a range: 30° and 60° both land at ' + m(range(30)) + ' m, the steep one after ' + sec(flight(60)) + ' s instead of ' + sec(flight(30)) + ' s.'; } },

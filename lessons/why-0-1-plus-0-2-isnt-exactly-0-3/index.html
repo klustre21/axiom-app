@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>Why Does 0.1 + 0.2 Not Equal 0.3? | Axiom Lessons</title>
+<meta name="description" content="0.1 + 0.2 gives 0.30000000000000004 because tenths can&#x27;t be stored exactly in binary. Why it happens and how to compare floats safely.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/why-0-1-plus-0-2-isnt-exactly-0-3/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="Why Does 0.1 + 0.2 Not Equal 0.3? | Axiom Lessons">
+<meta property="og:description" content="0.1 + 0.2 gives 0.30000000000000004 because tenths can&#x27;t be stored exactly in binary. Why it happens and how to compare floats safely.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/why-0-1-plus-0-2-isnt-exactly-0-3/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why Does 0.1 + 0.2 Not Equal 0.3? | Axiom Lessons">
+<meta name="twitter:description" content="0.1 + 0.2 gives 0.30000000000000004 because tenths can&#x27;t be stored exactly in binary. Why it happens and how to compare floats safely.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/why-0-1-plus-0-2-isnt-exactly-0-3/#article","headline":"Why does 0.1 + 0.2 not equal 0.3?","name":"Why does 0.1 + 0.2 not equal 0.3?","description":"0.1 + 0.2 gives 0.30000000000000004 because tenths can't be stored exactly in binary. Why it happens and how to compare floats safely.","abstract":"0.1 + 0.2 doesn't equal 0.3 because a computer stores numbers in binary, and a tenth has no exact binary form: its digits repeat forever. So 0.1 and 0.2 are each rounded a hair high when stored, and their sum lands one float above 0.3, at 0.30000000000000004. The addition itself is fine.","url":"https://axiomlessons.com/lessons/why-0-1-plus-0-2-isnt-exactly-0-3/","mainEntityOfPage":"https://axiomlessons.com/lessons/why-0-1-plus-0-2-isnt-exactly-0-3/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"why does 0.1 + 0.2 not equal 0.3, 0.30000000000000004, floating point error explained, how to compare floats in python","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/why-0-1-plus-0-2-isnt-exactly-0-3/#faq","mainEntity":[{"@type":"Question","name":"Why does 0.1 + 0.2 not equal 0.3?","acceptedAnswer":{"@type":"Answer","text":"0.1 + 0.2 doesn't equal 0.3 because a computer stores numbers in binary, and a tenth has no exact binary form: its digits repeat forever. So 0.1 and 0.2 are each rounded a hair high when stored, and their sum lands one float above 0.3, at 0.30000000000000004. The addition itself is fine."}},{"@type":"Question","name":"Which numbers can a float store exactly?","acceptedAnswer":{"@type":"Answer","text":"Fractions whose denominator is a power of two, such as 0.5, 0.25 and 0.375, which is 3/8. Numbers like 0.1, 0.2 and 0.3333 have a factor of 5 under the line, so their binary digits repeat forever and get rounded."}},{"@type":"Question","name":"Does 0.1 + 0.1 + 0.1 − 0.3 equal 0?","acceptedAnswer":{"@type":"Answer","text":"No. Three 0.1s make 0.30000000000000004, one float above 0.3, so subtracting 0.3 leaves a tiny leftover and total == 0 is False. A tolerance test, abs(total) < 1e-9, says True."}},{"@type":"Question","name":"How many times does while x < 0.9 add 0.1, starting from 0?","acceptedAnswer":{"@type":"Answer","text":"10 times, not 9. After nine steps x is 0.8999999999999999, still below 0.9, so a tenth step runs and x ends at 0.9999999999999999."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"Why does 0.1 + 0.2 not equal 0.3?","item":"https://axiomlessons.com/lessons/why-0-1-plus-0-2-isnt-exactly-0-3/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">Why does 0.1 + 0.2 not equal 0.3?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>Why does 0.1 + 0.2 not equal 0.3?</h1>
+<p class="answer" id="answer">0.1 + 0.2 doesn&#x27;t equal 0.3 because a computer stores numbers in binary, and a tenth has no exact binary form: its digits repeat forever. So 0.1 and 0.2 are each rounded a hair high when stored, and their sum lands one float above 0.3, at 0.30000000000000004. The addition itself is fine.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="24 0 362.1 149" role="img" aria-labelledby="dg-t"><title id="dg-t">How 0.1 + 0.2 rounds to the float above 0.3</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><line x1="30" y1="90" x2="370" y2="90" stroke="#302D38" stroke-width="2"/><line x1="80" y1="76" x2="80" y2="104" stroke="#302D38" stroke-width="2"/><line x1="320" y1="76" x2="320" y2="104" stroke="#302D38" stroke-width="2"/><text x="80" y="124" text-anchor="middle">float shown as 0.3</text><text x="383" y="124" text-anchor="end" fill="#334BDC" font-weight="700">0.30000000000000004</text><text x="320" y="140" text-anchor="middle">next float up</text><line x1="128" y1="82" x2="128" y2="98" stroke="#12815A" stroke-width="2"/><text x="128" y="66" text-anchor="middle" fill="#12815A">0.3 exactly</text><circle cx="200" cy="90" r="8" fill="#FFF8ED" stroke="#334BDC" stroke-width="2.5"/><text x="200" y="18" text-anchor="middle">exact sum of the stored 0.1 and 0.2:</text><text x="200" y="34" text-anchor="middle">halfway between two floats</text><path d="M210 78 Q265 50 312 78" fill="none" stroke="#334BDC" stroke-width="2"/><path d="M304 76 L314 80 L306 70 Z" fill="#334BDC"/><text x="268" y="54" text-anchor="middle" fill="#334BDC">rounds up</text></g></svg><figcaption>The exact sum of the stored 0.1 and 0.2 sits halfway between two floats and rounds up, one float above 0.3.</figcaption></figure>
+<h2>The addition isn&#x27;t broken</h2>
+<p>Type <code>0.1 + 0.2</code> into Python and you get 0.30000000000000004. Ask whether <code>0.1 + 0.2 == 0.3</code> and the answer is False. Adding 0.1 to a total three times gives the same result. Nothing is wrong with +: every sum is the float nearest the true answer. The trouble started earlier, when 0.1 was stored.</p>
+<pre tabindex="0"><code>import math
+total = 0.1 + 0.2
+print(total)  # 0.30000000000000004
+print(total == 0.3)  # False
+print(math.isclose(total, 0.3))
+# True</code></pre>
+<h2>Why 0.1 can&#x27;t be stored exactly</h2>
+<p>Floats store bits built from halves, quarters and so on: 0.5 is 0.1 in binary. A tenth never ends in binary, 0.0001100110011…, just as 1/3 = 0.333… never ends in decimal. A float keeps 53 binary digits, counted from its first 1, so the rest is rounded off. For 0.1 the last kept bits round up, and the stored value is a hair above a tenth: <code>Decimal(0.1)</code> shows 0.1000000000000000055511151231257827021181583404541015625. <code>print(0.1)</code> shows 0.1 because that is the shortest text that reads back as the same float.</p>
+<p>A fraction fits exactly when the number under the line is a power of two. 1/4 is 0.01 in binary and stops; 0.375 is 3/8, which is 0.011. Since 10 = 2 × 5, tenths never finish, so 0.1 and 0.2 are each stored a hair high. Their exact sum lands halfway between two floats, and a tie goes to the one whose last bit is 0: here, the float above 0.3&#x27;s.</p>
+<h2>Some float sums are exact</h2>
+<p>Floats aren&#x27;t fuzzy. A half and a quarter are built from powers of two, so 0.5, 0.25 and 0.75 are all stored exactly, and <code>0.5 + 0.25 == 0.75</code> prints True. Nothing had to be rounded, so the sum matches bit for bit.</p>
+<h2>How to compare floats safely</h2>
+<p>The <code>==</code> test fails because it wants every bit to match. Ask whether two floats are close instead: <code>abs(a - b) &lt; 1e-9</code>, or <code>math.isclose(a, b)</code>, which checks whether they are within a billionth of their size.</p>
+<p>A tolerance assumes the error stays tiny, though, and every + rounds again. Add 0.1 thirty times and you get 3.0000000000000013, three floats above 3.0. In 1991 a Patriot missile battery counted tenths with a 0.1 cut short at 24 bits, and after 100 hours its clock was 0.34 s off.</p>
+<p>So never wait for a float to hit an exact value. A loop running <code>while x != 1</code> while adding 0.1 goes from 0.9999999999999999 to 1.0999999999999999 and never stops. Count whole steps with an integer <code>i</code> and work out <code>x = i / 10</code> fresh each time: 10 / 10 is exactly 1.0. Count money and loop steps with integers, and keep floats where a tolerance is fine.</p>
+<p class="formula">|a − b| &lt; 10⁻⁹</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>Why 0.1 + 0.2 isn&#x27;t exactly 0.3</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-why-0-1-plus-0-2-isnt-exactly-0-3&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>Which numbers can a float store exactly?</h3><p>Fractions whose denominator is a power of two, such as 0.5, 0.25 and 0.375, which is 3/8. Numbers like 0.1, 0.2 and 0.3333 have a factor of 5 under the line, so their binary digits repeat forever and get rounded.</p>
+<h3>Does 0.1 + 0.1 + 0.1 − 0.3 equal 0?</h3><p>No. Three 0.1s make 0.30000000000000004, one float above 0.3, so subtracting 0.3 leaves a tiny leftover and <code>total == 0</code> is False. A tolerance test, <code>abs(total) &lt; 1e-9</code>, says True.</p>
+<h3>How many times does while x &lt; 0.9 add 0.1, starting from 0?</h3><p>10 times, not 9. After nine steps x is 0.8999999999999999, still below 0.9, so a tenth step runs and x ends at 0.9999999999999999.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../how-a-computer-stores-text/"><span class="tag">Coding</span>How does a computer store text?</a></li>
+<li><a href="../what-a-variable-really-is/"><span class="tag">Coding</span>What is a variable in programming?</a></li>
+<li><a href="../why-off-by-one-errors-happen/"><span class="tag">Coding</span>What is an off-by-one error, and why does it happen?</a></li>
+<li><a href="../how-a-loop-repeats-work/"><span class="tag">Coding</span>How does a loop work in programming?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

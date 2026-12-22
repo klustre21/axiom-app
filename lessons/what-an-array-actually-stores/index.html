@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>Why Do Arrays Start at Index 0? | Axiom Lessons</title>
+<meta name="description" content="An array index is a distance from the start of the array, so the first item is 0 steps away. How arrays find any item in one calculation.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/what-an-array-actually-stores/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="Why Do Arrays Start at Index 0? | Axiom Lessons">
+<meta property="og:description" content="An array index is a distance from the start of the array, so the first item is 0 steps away. How arrays find any item in one calculation.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/what-an-array-actually-stores/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why Do Arrays Start at Index 0? | Axiom Lessons">
+<meta name="twitter:description" content="An array index is a distance from the start of the array, so the first item is 0 steps away. How arrays find any item in one calculation.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/what-an-array-actually-stores/#article","headline":"Why do arrays start at index 0?","name":"Why do arrays start at index 0?","description":"An array index is a distance from the start of the array, so the first item is 0 steps away. How arrays find any item in one calculation.","abstract":"Arrays start at index 0 because an index is a distance, not a count. An array keeps its values side by side in one block of memory; arr[i] is the cell i steps from the start, at start + i × size. The first cell is zero steps away, so it is index 0; the last is length − 1.","url":"https://axiomlessons.com/lessons/what-an-array-actually-stores/","mainEntityOfPage":"https://axiomlessons.com/lessons/what-an-array-actually-stores/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"why do arrays start at 0, why is the first index 0, how does array indexing work, array address calculation","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/what-an-array-actually-stores/#faq","mainEntity":[{"@type":"Question","name":"Why do arrays start at index 0?","acceptedAnswer":{"@type":"Answer","text":"Arrays start at index 0 because an index is a distance, not a count. An array keeps its values side by side in one block of memory; arr[i] is the cell i steps from the start, at start + i × size. The first cell is zero steps away, so it is index 0; the last is length − 1."}},{"@type":"Question","name":"What is the last valid index of an array with 8 items?","acceptedAnswer":{"@type":"Answer","text":"7. Indexes run from 0 to length − 1, so an array of 8 items uses 0 through 7, and arr[8] is out of range."}},{"@type":"Question","name":"Where does arr[5] start if an array of 4-byte numbers starts at address 2000?","acceptedAnswer":{"@type":"Answer","text":"At 2020. arr[5] is five whole cells past the start, and each cell takes 4 bytes: 2000 + 5 × 4 = 2020. arr[0] sits at the start itself, zero steps along."}},{"@type":"Question","name":"Is reading arr[900000] slower than reading arr[0]?","acceptedAnswer":{"@type":"Answer","text":"No. An array stores its values side by side, so the computer calculates any cell's address directly from the start, the index and the cell size. Every index takes the same time."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"Why do arrays start at index 0?","item":"https://axiomlessons.com/lessons/what-an-array-actually-stores/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">Why do arrays start at index 0?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>Why do arrays start at index 0?</h1>
+<p class="answer" id="answer">Arrays start at index 0 because an index is a distance, not a count. An array keeps its values side by side in one block of memory; <code>arr[i]</code> is the cell i steps from the start, at start + i × size. The first cell is zero steps away, so it is index 0; the last is length − 1.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="4 20 396 141" role="img" aria-labelledby="dg-t"><title id="dg-t">Array cells, indexes and addresses</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><text x="10" y="38" fill="#6A6472">index</text><text x="10" y="80" fill="#6A6472">address</text><text x="112" y="38" text-anchor="middle" font-weight="700">0</text><rect x="80" y="46" width="64" height="20" fill="#FFF8ED" stroke="#302D38"/><text x="80" y="84" text-anchor="middle">1000</text><text x="176" y="38" text-anchor="middle" font-weight="700">1</text><rect x="144" y="46" width="64" height="20" fill="#FFF8ED" stroke="#302D38"/><text x="240" y="38" text-anchor="middle" font-weight="700">2</text><rect x="208" y="46" width="64" height="20" fill="#FFF8ED" stroke="#302D38"/><text x="304" y="38" text-anchor="middle" font-weight="700">3</text><rect x="272" y="46" width="64" height="20" fill="#F4D66A" stroke="#302D38"/><text x="272" y="84" text-anchor="middle">1012</text><text x="368" y="38" text-anchor="middle" font-weight="700">4</text><rect x="336" y="46" width="64" height="20" fill="#FFF8ED" stroke="#302D38"/><text x="336" y="84" text-anchor="middle">1016</text><path d="M80 100 V108 H272 V100" fill="none" stroke="#334BDC" stroke-width="2"/><text x="176" y="128" text-anchor="middle" fill="#334BDC">3 whole cells of 4 bytes past the start</text><text x="200" y="152" text-anchor="middle" font-weight="700">t[3] starts at 1000 + 3 × 4 = 1012</text></g></svg><figcaption>Each index is a number of cells stepped over: t[3] is 3 cells of 4 bytes past the start, at 1012.</figcaption></figure>
+<h2>An index counts steps from the start</h2>
+<p>An array is a row of cells, one value each, and a cell&#x27;s number, counted from 0, is its index. If a rain gauge logged <code>rain = [1, 3, 7, 9]</code>, the 7 sits in the third cell but at index 2: two steps from the start. Index 4 steps off the end, where there is no cell at all.</p>
+<p>So the indexes run from 0 to length − 1. An array with 8 items has indexes 0 through 7, and <code>arr[8]</code> is out of range. Python stops with an IndexError if you read past the end, so check an index before you read with it, not after.</p>
+<pre tabindex="0"><code>rain = [1, 3, 7, 9]
+print(rain[2])  # 7</code></pre>
+<h2>How the computer finds arr[i]</h2>
+<p>Memory is a long row of bytes, each with its own number, its address. Python&#x27;s array module can pack five temperatures side by side, 4 bytes each. Say the array t starts at address 1000. Then <code>t[3]</code> starts at 1000 + 3 × 4 = 1012: index 3 means three whole cells past the start, which is why the first cell is index 0.</p>
+<p>The address is worked out, not searched for. Count the cells stepped over from the start, multiply by the bytes each one takes, and add the start. In the same way, an array of 4-byte numbers starting at 2000 has <code>arr[5]</code> at 2000 + 5 × 4 = 2020.</p>
+<p class="formula">address = start + i × size</p>
+<h2>Is reading a far index slower?</h2>
+<p>No. Because the values sit side by side, the computer computes any cell&#x27;s address directly: one multiplication and an addition, whatever the index. Reading <code>arr[900000]</code> takes the same time as reading <code>arr[0]</code>, with no walk past the cells before it.</p>
+<p>The same idea works in two dimensions. An image 1,000 pixels wide stored row after row in one long array puts the pixel at row 3, column 5 at index 3 × 1,000 + 5 = 3,005. Every full row you skip is 1,000 cells long, then you step along the row.</p>
+<p class="formula">index = row × width + column</p>
+<h2>Where arrays cost you</h2>
+<p>You pay in two places. An index past the end isn&#x27;t your array&#x27;s memory, so it has to be caught. And an insert at the front moves every item after it. If <code>a</code> holds 10, 20 and 30 and you run <code>a.insert(0, 99)</code>, every item shifts one cell right, the last first, to make room. Now <code>a[2]</code> holds 20, not 30. A read moves nothing; an insert at the front moves everything. An index is a position, not a name for a value.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>What an array actually stores</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-what-an-array-actually-stores&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>What is the last valid index of an array with 8 items?</h3><p>7. Indexes run from 0 to length − 1, so an array of 8 items uses 0 through 7, and <code>arr[8]</code> is out of range.</p>
+<h3>Where does arr[5] start if an array of 4-byte numbers starts at address 2000?</h3><p>At 2020. <code>arr[5]</code> is five whole cells past the start, and each cell takes 4 bytes: 2000 + 5 × 4 = 2020. <code>arr[0]</code> sits at the start itself, zero steps along.</p>
+<h3>Is reading arr[900000] slower than reading arr[0]?</h3><p>No. An array stores its values side by side, so the computer calculates any cell&#x27;s address directly from the start, the index and the cell size. Every index takes the same time.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../why-off-by-one-errors-happen/"><span class="tag">Coding</span>What is an off-by-one error, and why does it happen?</a></li>
+<li><a href="../why-caches-make-code-faster/"><span class="tag">Coding</span>Why does the CPU cache make code faster?</a></li>
+<li><a href="../how-a-linked-list-chains-its-items/"><span class="tag">Coding</span>How does a linked list work?</a></li>
+<li><a href="../how-a-hash-map-finds-anything-fast/"><span class="tag">Coding</span>How does a hash map work?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

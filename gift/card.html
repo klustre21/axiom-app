@@ -10,8 +10,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Axiom gift cards">
 <meta property="og:description" content="Give a month of Axiom: any question becomes an interactive lesson you can touch, drag and run.">
-<meta property="og:url" content="https://klustre21.github.io/axiom-app/gift/card.html">
-<meta property="og:image" content="https://klustre21.github.io/axiom-app/img/og-2026-12.jpg">
+<meta property="og:url" content="https://axiomlessons.com/gift/card.html">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,7 +52,7 @@
   details.setup summary{cursor:pointer;font:700 18px/1.3 'Bricolage Grotesque';padding:12px 0;list-style:none}
   details.setup summary::-webkit-details-marker{display:none}
   details.setup summary:after{content:" +";color:var(--blue)}
-  details.setup[open] summary:after{content:" –"}
+  details.setup[open] summary:after{content:" −"}
   .fields{display:grid;grid-template-columns:1fr;gap:14px;padding:4px 0 18px}
   .fields label{display:block;font:700 13px/1.2 'Source Sans 3';letter-spacing:.08em;text-transform:uppercase;color:#4A4552;margin-bottom:6px}
   .fields input,.fields select{width:100%;height:46px;border-radius:12px;border:2px solid var(--ink);background:#FFFDF8;padding:0 12px;font-size:17px}
@@ -130,7 +130,7 @@
     <ol class="howto">
       <li>Print on US Letter at <b>100% scale</b> (“Actual size”), margins Default or None.</li>
       <li>Turn on <b>Background graphics</b> so the code pill prints in yellow.</li>
-      <li>Card stock (80–110 lb cover) feels best, if your printer takes it.</li>
+      <li>Card stock (80 to 110 lb cover) works well, if your printer takes it.</li>
       <li>Cut along the crop marks: 3 vertical cuts, then 5 across.</li>
       <li>Scan one QR code with your iPhone before handing them out.</li>
     </ol>
@@ -151,7 +151,7 @@
     <p class="sub">One card, then the full page as it prints.</p>
     <div class="one" id="one"></div>
     <h2 id="sheetTitle">The page</h2>
-    <p class="sub" id="sheetSub">Dashed lines show the cuts on screen only; the printout has crop marks in the margins.</p>
+    <p class="sub" id="sheetSub">Dashed lines show the cuts on screen; the printout has crop marks in the margins.</p>
   </section>
 
   <div class="sheets" id="sheets"></div>
@@ -217,7 +217,7 @@
   }
 
   var title = 'A gift:<br><span class="what"><em>' + months + ' month' + (months === 1 ? '' : 's') + '</em> of Axiom <em>' + esc(plan) + '</em></span>';
-  var fine = (expiresText ? 'Redeem on iPhone or iPad by ' + expiresText + '.' : 'Redeem on iPhone or iPad.') + ' New subscribers only.';
+  var fine = (expiresText ? 'Redeem on iPhone or iPad by ' + expiresText + '.' : 'Redeem on iPhone or iPad.') + ' For new subscribers.';
 
   function cardHtml(code) {
     if (code == null) return '<div class="card blank" aria-hidden="true"></div>';

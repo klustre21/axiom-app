@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>How Does an If Statement Work? | Axiom Lessons</title>
+<meta name="description" content="An if statement asks one yes-or-no question and runs exactly one path. Why boundaries like &lt; and &lt;= and the order of elif tests decide the result.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/how-an-if-statement-decides/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="How Does an If Statement Work? | Axiom Lessons">
+<meta property="og:description" content="An if statement asks one yes-or-no question and runs exactly one path. Why boundaries like &lt; and &lt;= and the order of elif tests decide the result.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/how-an-if-statement-decides/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Does an If Statement Work? | Axiom Lessons">
+<meta name="twitter:description" content="An if statement asks one yes-or-no question and runs exactly one path. Why boundaries like &lt; and &lt;= and the order of elif tests decide the result.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/how-an-if-statement-decides/#article","headline":"How does an if statement work?","name":"How does an if statement work?","description":"An if statement asks one yes-or-no question and runs exactly one path. Why boundaries like < and <= and the order of elif tests decide the result.","abstract":"An if statement asks one yes-or-no question, its condition, and runs exactly one path: the if-block when the condition is True, the else-block when it is False. In an if, elif, else chain the tests run from the top and the first True test wins, so the exact boundary and the order of the tests decide the result.","url":"https://axiomlessons.com/lessons/how-an-if-statement-decides/","mainEntityOfPage":"https://axiomlessons.com/lessons/how-an-if-statement-decides/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"how does an if statement work, if elif else order python, difference between < and <= in code, why does my elif never run","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/how-an-if-statement-decides/#faq","mainEntity":[{"@type":"Question","name":"How does an if statement work?","acceptedAnswer":{"@type":"Answer","text":"An if statement asks one yes-or-no question, its condition, and runs exactly one path: the if-block when the condition is True, the else-block when it is False. In an if, elif, else chain the tests run from the top and the first True test wins, so the exact boundary and the order of the tests decide the result."}},{"@type":"Question","name":"What is the difference between < and <= in an if statement?","acceptedAnswer":{"@type":"Answer","text":"< leaves the boundary out and <= keeps it in. age < 12 is False for a 12-year-old, while age <= 12 is True. age <= 12 and age < 13 are the same rule for whole-number ages."}},{"@type":"Question","name":"Does Python check every elif in a chain?","acceptedAnswer":{"@type":"Answer","text":"No. The tests run from the top, and the first one that is True runs its block; every test below it is skipped. With temp = 18, temp > 10 gives \"mild\" and temp > 0 is never checked."}},{"@type":"Question","name":"A family brings children aged 4, 6, 8 and 12. Under 6 pay nothing, under 12 pay 5, everyone else pays 9. What is the total?","acceptedAnswer":{"@type":"Answer","text":"19. The 4-year-old pays 0. 6 < 6 is False but 6 < 12 is True, so the 6-year-old pays 5, and so does the 8-year-old. 12 < 12 is False, so the 12-year-old pays 9: 0 + 5 + 5 + 9 = 19."}},{"@type":"Question","name":"Why does my elif branch never run?","acceptedAnswer":{"@type":"Answer","text":"Often because a more general test above it catches every case first. If total >= 50 comes before total >= 100, a $120 basket stops at the first test and the second can never be reached. Put the more specific test first."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"How does an if statement work?","item":"https://axiomlessons.com/lessons/how-an-if-statement-decides/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">How does an if statement work?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>How does an if statement work?</h1>
+<p class="answer" id="answer">An if statement asks one yes-or-no question, its condition, and runs exactly one path: the if-block when the condition is True, the else-block when it is False. In an if, elif, else chain the tests run from the top and the first True test wins, so the exact boundary and the order of the tests decide the result.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="16 4 348 200.9" role="img" aria-labelledby="dg-t"><title id="dg-t">An if statement deciding a ticket price</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><path d="M190 10 L270 48 L190 86 L110 48 Z" fill="#334BDC" stroke="#302D38"/><text x="190" y="53" text-anchor="middle" font-weight="700" fill="#FFF8ED">age &lt; 5 ?</text><line x1="130" y1="62" x2="92" y2="108" stroke="#302D38" stroke-width="1.5"/><path d="M94.1 99.3 L92 108 L100.2 104.2" fill="none" stroke="#302D38" stroke-width="1.5"/><text x="78" y="80" font-weight="700" fill="#12815A">True</text><line x1="250" y1="62" x2="288" y2="108" stroke="#302D38" stroke-width="1.5"/><path d="M279.8 104.2 L288 108 L285.9 99.3" fill="none" stroke="#302D38" stroke-width="1.5"/><text x="270" y="80" font-weight="700">False</text><rect x="22" y="110" width="140" height="36" rx="8" fill="#F4D66A" stroke="#302D38"/><text x="92" y="133" text-anchor="middle" font-weight="700">price = 0</text><rect x="218" y="110" width="140" height="36" rx="8" fill="#D6C8F0" stroke="#302D38"/><text x="288" y="133" text-anchor="middle" font-weight="700">else: price = 9</text><text x="92" y="170" text-anchor="middle" fill="#6A6472">age 3: 3 &lt; 5 is True</text><text x="288" y="170" text-anchor="middle" fill="#6A6472">age 5: 5 &lt; 5 is False</text><text x="190" y="196" text-anchor="middle">one test, exactly one path runs</text></g></svg><figcaption>The condition is checked once and comes out True or False, so exactly one branch runs; 5 &lt; 5 is False, so a 5-year-old pays 9.</figcaption></figure>
+<h2>One question, one path</h2>
+<p>Say children under 5 get in at no charge and everyone else pays 9. An if statement asks one question, <code>age &lt; 5</code>, and takes one of two paths. For a 3-year-old, <code>3 &lt; 5</code> is True, so the if-block runs and price becomes 0. For a 5-year-old, <code>5 &lt; 5</code> is False, so the if-block is skipped and else runs: price = 9.</p>
+<p>The computer never weighs the options or runs both paths. It turns the condition into True or False once, and exactly one path runs. Notice that the question has an exact edge: 5 is not less than 5.</p>
+<pre tabindex="0"><code>if age &lt; 5:
+    price = 0
+else:
+    price = 9
+print(price)</code></pre>
+<h2>Why the boundary is where rules go wrong</h2>
+<p>A cinema app was meant to give child prices to anyone 12 and under. It shipped with <code>age &lt;= 13</code>. For a month, every 13-year-old got the child discount too, and nobody noticed until the takings came up short. The whole bug was one character.</p>
+<p>The correct condition is <code>age &lt;= 12</code>, or the same rule written as <code>age &lt; 13</code>: both include 12 and stop there. <code>age &lt; 12</code> would go wrong the other way, shutting every 12-year-old out. So check the edge values by hand: what happens at exactly 12, and at exactly 13?</p>
+<h2>How an elif chain picks one branch</h2>
+<p>Many decisions have more than two outcomes, so you chain the tests: if, elif (else if), else. The tests run from the top. Say an A (90 or more) earns 4 points, a B (80 or more) 3, and anything else 2. For a score of 95, <code>95 &gt;= 90</code> is True, so points = 4 runs and the chain stops. The elif and the else are never even tested.</p>
+<p>The same holds with more branches. With temp = 18, a chain testing <code>temp &gt; 25</code>, then <code>temp &gt; 10</code>, then <code>temp &gt; 0</code> gives &quot;mild&quot;, even though 18 &gt; 0 is true too. The first true condition wins.</p>
+<pre tabindex="0"><code>if score &gt;= 90:
+    points = 4
+elif score &gt;= 80:
+    points = 3
+else:
+    points = 2</code></pre>
+<h2>Why the order of the tests matters</h2>
+<p>Swap the grade tests so <code>score &gt;= 80</code> comes first, and a 95 now gets 3: <code>95 &gt;= 80</code> is True, so the chain stops before it ever reaches the 90 test. Every A becomes a B, and no error ever appears. A shop that tests <code>total &gt;= 50</code> for a discount of 5 before <code>total &gt;= 100</code> for 20 has the same bug: a $120 basket gets 5, and no basket can ever get 20. Put the most specific test first and the most general last.</p>
+<p>Where an if sits matters as well, because it guards just the code that runs after it. If a motor must never receive a speed above 4, the cap has to come after any boost and before the speed is sent.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>How an if-statement decides</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-how-an-if-statement-decides&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>What is the difference between &lt; and &lt;= in an if statement?</h3><p>&lt; leaves the boundary out and &lt;= keeps it in. age &lt; 12 is False for a 12-year-old, while age &lt;= 12 is True. age &lt;= 12 and age &lt; 13 are the same rule for whole-number ages.</p>
+<h3>Does Python check every elif in a chain?</h3><p>No. The tests run from the top, and the first one that is True runs its block; every test below it is skipped. With temp = 18, temp &gt; 10 gives &quot;mild&quot; and temp &gt; 0 is never checked.</p>
+<h3>A family brings children aged 4, 6, 8 and 12. Under 6 pay nothing, under 12 pay 5, everyone else pays 9. What is the total?</h3><p>19. The 4-year-old pays 0. 6 &lt; 6 is False but 6 &lt; 12 is True, so the 6-year-old pays 5, and so does the 8-year-old. 12 &lt; 12 is False, so the 12-year-old pays 9: 0 + 5 + 5 + 9 = 19.</p>
+<h3>Why does my elif branch never run?</h3><p>Often because a more general test above it catches every case first. If total &gt;= 50 comes before total &gt;= 100, a $120 basket stops at the first test and the second can never be reached. Put the more specific test first.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../how-a-loop-repeats-work/"><span class="tag">Coding</span>How does a loop work in programming?</a></li>
+<li><a href="../why-off-by-one-errors-happen/"><span class="tag">Coding</span>What is an off-by-one error, and why does it happen?</a></li>
+<li><a href="../what-a-variable-really-is/"><span class="tag">Coding</span>What is a variable in programming?</a></li>
+<li><a href="../how-functions-pass-values-around/"><span class="tag">Coding</span>Why doesn&#x27;t a function change the variable you pass in?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

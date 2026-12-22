@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>How Does a Hash Map Work? | Axiom Lessons</title>
+<meta name="description" content="A hash map turns each key into a number, takes a remainder to pick a bucket, and jumps straight there. How it finds keys fast and handles collisions.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/how-a-hash-map-finds-anything-fast/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="How Does a Hash Map Work? | Axiom Lessons">
+<meta property="og:description" content="A hash map turns each key into a number, takes a remainder to pick a bucket, and jumps straight there. How it finds keys fast and handles collisions.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/how-a-hash-map-finds-anything-fast/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Does a Hash Map Work? | Axiom Lessons">
+<meta name="twitter:description" content="A hash map turns each key into a number, takes a remainder to pick a bucket, and jumps straight there. How it finds keys fast and handles collisions.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/how-a-hash-map-finds-anything-fast/#article","headline":"How does a hash map work?","name":"How does a hash map work?","description":"A hash map turns each key into a number, takes a remainder to pick a bucket, and jumps straight there. How it finds keys fast and handles collisions.","abstract":"A hash map turns each key into a number with a hash function, then divides by the number of buckets and uses the remainder to pick a bucket. Finding the key later repeats the same calculation and jumps straight there, so a lookup takes about one step whether the map holds ten keys or ten million.","url":"https://axiomlessons.com/lessons/how-a-hash-map-finds-anything-fast/","mainEntityOfPage":"https://axiomlessons.com/lessons/how-a-hash-map-finds-anything-fast/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"how does a hash map work, how does a hash table find keys fast, what is a hash collision, python dict how it works","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/how-a-hash-map-finds-anything-fast/#faq","mainEntity":[{"@type":"Question","name":"How does a hash map work?","acceptedAnswer":{"@type":"Answer","text":"A hash map turns each key into a number with a hash function, then divides by the number of buckets and uses the remainder to pick a bucket. Finding the key later repeats the same calculation and jumps straight there, so a lookup takes about one step whether the map holds ten keys or ten million."}},{"@type":"Question","name":"What is a hash collision?","acceptedAnswer":{"@type":"Answer","text":"A collision is two keys landing in the same bucket. It can't be avoided, because a hash maps countless keys onto a few buckets. Each bucket keeps a short list, so a lookup jumps to the bucket and then compares the few keys in it."}},{"@type":"Question","name":"If three keys share a bucket, how many comparisons does a lookup make?","acceptedAnswer":{"@type":"Answer","text":"It depends on where the key sits in that bucket's list. If joe, lee and max all land in bucket 3, stored in that order, then finding lee jumps to bucket 3 and compares joe, then lee: 2 comparisons."}},{"@type":"Question","name":"How many keys does it take before a collision is likely?","acceptedAnswer":{"@type":"Answer","text":"Fewer than you would guess, because pairs grow fast. With 100 buckets and keys landing at random, about 13 keys make 78 pairs, and the chance of some shared bucket passes half, about 56%. With 50 keys a clash is almost certain."}},{"@type":"Question","name":"Why does a hash map grow?","acceptedAnswer":{"@type":"Answer","text":"To keep each bucket's list short. When the keys per bucket get too high, the map doubles its buckets and re-hashes every key into the bigger table. Each doubling halves the keys a bucket, so lookups stay about one jump."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"How does a hash map work?","item":"https://axiomlessons.com/lessons/how-a-hash-map-finds-anything-fast/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">How does a hash map work?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>How does a hash map work?</h1>
+<p class="answer" id="answer">A hash map turns each key into a number with a hash function, then divides by the number of buckets and uses the remainder to pick a bucket. Finding the key later repeats the same calculation and jumps straight there, so a lookup takes about one step whether the map holds ten keys or ten million.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="12 2 383 170" role="img" aria-labelledby="dg-t"><title id="dg-t">Keys 12, 5, 29 and 31 stored in 8 hash map buckets</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><text x="200" y="20" text-anchor="middle" font-weight="700">bucket = key % 8</text><rect x="18" y="34" width="42" height="30" rx="5" fill="#FFF8ED" stroke="#302D38"/><text x="39" y="54" text-anchor="middle">0</text><rect x="65" y="34" width="42" height="30" rx="5" fill="#FFF8ED" stroke="#302D38"/><text x="86" y="54" text-anchor="middle">1</text><rect x="112" y="34" width="42" height="30" rx="5" fill="#FFF8ED" stroke="#302D38"/><text x="133" y="54" text-anchor="middle">2</text><rect x="159" y="34" width="42" height="30" rx="5" fill="#FFF8ED" stroke="#302D38"/><text x="180" y="54" text-anchor="middle">3</text><rect x="206" y="34" width="42" height="30" rx="5" fill="#FFF8ED" stroke="#302D38"/><text x="227" y="54" text-anchor="middle">4</text><line x1="227" y1="64" x2="227" y2="76" stroke="#6A6472" stroke-width="1.5"/><rect x="209" y="76" width="36" height="26" rx="13" fill="#F4D66A" stroke="#302D38"/><text x="227" y="94" text-anchor="middle" font-weight="700">12</text><rect x="253" y="34" width="42" height="30" rx="5" fill="#D6C8F0" stroke="#302D38"/><text x="274" y="54" text-anchor="middle">5</text><line x1="274" y1="64" x2="274" y2="76" stroke="#6A6472" stroke-width="1.5"/><rect x="256" y="76" width="36" height="26" rx="13" fill="#F4AC8C" stroke="#302D38"/><text x="274" y="94" text-anchor="middle" font-weight="700">5</text><line x1="274" y1="102" x2="274" y2="112" stroke="#6A6472" stroke-width="1.5"/><rect x="256" y="112" width="36" height="26" rx="13" fill="#F4AC8C" stroke="#302D38"/><text x="274" y="130" text-anchor="middle" font-weight="700">29</text><rect x="300" y="34" width="42" height="30" rx="5" fill="#FFF8ED" stroke="#302D38"/><text x="321" y="54" text-anchor="middle">6</text><rect x="347" y="34" width="42" height="30" rx="5" fill="#FFF8ED" stroke="#302D38"/><text x="368" y="54" text-anchor="middle">7</text><line x1="368" y1="64" x2="368" y2="76" stroke="#6A6472" stroke-width="1.5"/><rect x="350" y="76" width="36" height="26" rx="13" fill="#F4D66A" stroke="#302D38"/><text x="368" y="94" text-anchor="middle" font-weight="700">31</text><text x="200" y="164" text-anchor="middle">29 % 8 = 5, so 29 shares bucket 5 with the key 5</text></g></svg><figcaption>Each key goes to the bucket given by its remainder after dividing by 8, so 5 and 29 collide in bucket 5.</figcaption></figure>
+<h2>A remainder picks the bucket</h2>
+<p>Hand a cloakroom attendant ticket 417 and they walk straight to hook 417, without searching through the coats one by one. A hash map works the same way. It keeps its buckets in a row numbered from 0, say 8 of them, and a number key&#x27;s bucket is its remainder after dividing by 8: <code>key % 8</code>.</p>
+<p>Eight goes into 29 three times with 5 left over, so 29 lives in bucket 5. The key 5 lives there too, since it also leaves remainder 5. The bucket is the remainder, not how many 8s fit. Looking a key up later is the same calculation and one jump.</p>
+<pre tabindex="0"><code>print(29 % 8)  # 5</code></pre>
+<h2>How a name becomes a bucket number</h2>
+<p>Names aren&#x27;t hook numbers, so a hash function turns any key into a number, its hash, and the same key always gives the same hash. Say <code>hash(&quot;raj&quot;)</code> is 29. In 8 buckets, 29 % 8 = 5, so raj lives in bucket 5. In a map of 6 buckets, 29 % 6 is also 5, and one read of bucket 5 finds raj&#x27;s value with no searching. If <code>hash(&quot;ana&quot;)</code> is 20, then in 6 buckets ana lands in bucket 2, because 6 goes into 20 three times with 2 left over.</p>
+<p class="formula">bucket = hash(key) mod buckets</p>
+<h2>What happens when two keys share a bucket?</h2>
+<p>A hash squeezes countless keys onto a few buckets, so two keys can land in the same one. That is a collision, and each bucket keeps a short list for it. Store 8, 5, 12 and 21 in 4 buckets: 8 and 12 go to bucket 0, 5 and 21 to bucket 1. Add 13 and it joins bucket 1. Now <code>find(13)</code> jumps to bucket 1 and compares three keys, 5, 21, then 13. Bucket 0 is never looked at. A collision costs a short walk down one bucket, never a search of the whole table.</p>
+<h2>Why collisions come sooner than you expect</h2>
+<p>You might think a lightly loaded table avoids collisions. Picture 365 buckets, with keys landing at random the way birthdays land on days of the year. The chance that some two keys share a bucket is about 12% at 10 keys, past half by 23 keys, and nearly certain by 60.</p>
+<p>Fullness isn&#x27;t the point: every pair of keys is a chance to clash, and pairs grow fast. 10 keys make 45 pairs, 20 make 190, and 23 make 253. In a map of 100 buckets, about 13 keys, 78 pairs, push the chance of a shared bucket past half, to about 56%.</p>
+<p class="formula">pairs = n(n − 1) ÷ 2</p>
+<h2>How a hash map stays fast as it fills</h2>
+<p>Since collisions can&#x27;t be avoided, a map grows before its lists get long. It watches its load, keys divided by buckets, and past a set point it doubles its buckets and re-hashes every key. Python&#x27;s dict grows at about two-thirds full. Crowd six keys into 2 buckets and <code>find(31)</code> might compare four keys; double to 4 buckets and it compares two, double again to 8 and it compares one. Each doubling halves the keys a bucket, so a lookup stays about one jump.</p>
+<p class="formula">load = keys ÷ buckets</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>How a hash map finds anything fast</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-how-a-hash-map-finds-anything-fast&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>What is a hash collision?</h3><p>A collision is two keys landing in the same bucket. It can&#x27;t be avoided, because a hash maps countless keys onto a few buckets. Each bucket keeps a short list, so a lookup jumps to the bucket and then compares the few keys in it.</p>
+<h3>If three keys share a bucket, how many comparisons does a lookup make?</h3><p>It depends on where the key sits in that bucket&#x27;s list. If joe, lee and max all land in bucket 3, stored in that order, then finding lee jumps to bucket 3 and compares joe, then lee: 2 comparisons.</p>
+<h3>How many keys does it take before a collision is likely?</h3><p>Fewer than you would guess, because pairs grow fast. With 100 buckets and keys landing at random, about 13 keys make 78 pairs, and the chance of some shared bucket passes half, about 56%. With 50 keys a clash is almost certain.</p>
+<h3>Why does a hash map grow?</h3><p>To keep each bucket&#x27;s list short. When the keys per bucket get too high, the map doubles its buckets and re-hashes every key into the bigger table. Each doubling halves the keys a bucket, so lookups stay about one jump.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../what-an-array-actually-stores/"><span class="tag">Coding</span>Why do arrays start at index 0?</a></li>
+<li><a href="../what-big-o-actually-measures/"><span class="tag">Coding</span>What does Big-O notation actually measure?</a></li>
+<li><a href="../how-a-linked-list-chains-its-items/"><span class="tag">Coding</span>How does a linked list work?</a></li>
+<li><a href="../why-binary-search-is-fast/"><span class="tag">Coding</span>Why is binary search so fast?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

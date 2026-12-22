@@ -1,4 +1,4 @@
-# Axiom
+# Axiom: Physics, Math & Coding
 
 > Axiom is an iPhone and iPad app that turns any question in math, physics, programming or science into an interactive lesson you learn by doing: drag it, predict it, run it. Made by AGL Labs LLC (St. Petersburg, Florida).
 
@@ -32,18 +32,112 @@
 - Versus course apps: Axiom builds the lesson for your exact question.
 - Tone: curious, plain, confident; never "cheat", "skip the work" or "for kids".
 
-## Rules for marketing content
-- AI presenters may present the app but must never pose as real users or students.
-- Never claim Axiom is the "first", "only" or "#1" anything. Never pitch it to children.
-- The 7-day free trial is the only thing called free.
-- Moon Jump: no children, no dares, no "beat this".
-- Paid or gifted content must disclose it out loud and on screen.
 
 ## Links
 - App Store (iPhone and iPad): https://apps.apple.com/app/id6795968100
-- Website: https://klustre21.github.io/axiom-app/
-- Press & creator kit (facts, footage, brand): https://klustre21.github.io/axiom-app/press.html
-- Browser mini-lesson, no signup ("Predict where it lands"): https://klustre21.github.io/axiom-app/predict/
+- Website: https://axiomlessons.com/
+- Press & creator kit (facts, footage, brand): https://axiomlessons.com/press.html
+- Browser mini-lesson, no signup ("Predict where it lands"): https://axiomlessons.com/predict/
 - Privacy: https://axiom-backend-agl.fly.dev/api/legal/privacy
 - Terms: https://axiom-backend-agl.fly.dev/api/legal/terms
 - Contact: contact@agl-labs.com
+
+## Lessons
+Plain-language answers drawn from each of the 89 Axiom Originals (full text: https://axiomlessons.com/llms-full.txt).
+
+### Physics (https://axiomlessons.com/physics/)
+- [How does a battery light a bulb?](https://axiomlessons.com/lessons/how-a-battery-lights-a-bulb/): A battery lights a bulb by pushing on charge that already fills the whole loop of wire.
+- [How does a generator make electricity?](https://axiomlessons.com/lessons/how-a-generator-makes-electricity/): A generator makes electricity by keeping the magnetic field through a coil of wire changing.
+- [How does a lens focus light?](https://axiomlessons.com/lessons/how-a-lens-brings-light-to-a-focus/): A lens focuses light by refraction. Glass slows light to about two thirds of its speed in air, so a ray that meets it at a slant bends.
+- [How does air resistance affect a projectile's path?](https://axiomlessons.com/lessons/how-air-drag-reshapes-a-trajectory/): Air drag pushes back against a projectile's motion and grows with the square of its speed through the air.
+- [How does a roller coaster turn height into speed?](https://axiomlessons.com/lessons/how-height-turns-into-speed/): A roller coaster's speed comes from its height. Hauling it up the first hill stores potential energy, mgh, and every drop turns that store into kinetic energy, ½mv².
+- [How do resistors in series share a voltage?](https://axiomlessons.com/lessons/how-resistors-share-a-voltage/): Resistors in series carry one current, so each takes a share of the supply voltage in proportion to its resistance: its share is the current times its resistance.
+- [How does time travel into the future work?](https://axiomlessons.com/lessons/how-time-travel-into-the-future-works/): Travel into the future works by moving fast and then coming home. As Earth measures it, a fast-moving clock runs slow, and so do your heartbeat and aging.
+- [How can two sound waves cancel each other out?](https://axiomlessons.com/lessons/how-two-waves-can-cancel-to-silence/): Two waves cancel when they are the same size and half a cycle out of step.
+- [How do astronomers find planets around other stars?](https://axiomlessons.com/lessons/how-we-find-planets-around-other-stars/): Astronomers find planets around other stars by reading the star's light. A planet crossing its star blocks a share of the light, and the dip's depth gives the planet's width.
+- [What does F = ma really mean?](https://axiomlessons.com/lessons/what-f-ma-really-says/): F = ma says that the net force on an object, every force on it added up, sets its acceleration: how fast its speed changes, not the speed itself.
+- [How does a rocket move in space with nothing to push against?](https://axiomlessons.com/lessons/what-pushes-a-rocket-through-empty-space/): A rocket pushes against its own exhaust. It throws mass backward, and by Newton's third law the exhaust pushes the rocket forward just as hard.
+- [How long does a capacitor take to charge?](https://axiomlessons.com/lessons/what-sets-a-capacitors-time-constant/): A capacitor charging through a resistor takes a time set by its time constant, τ = RC, the resistance times the capacitance.
+- [What is the fourth dimension?](https://axiomlessons.com/lessons/what-the-fourth-dimension-really-is/): In physics the fourth dimension is time. To pin down an event, a place at a moment, you need three numbers for where and one for when; joined this way, space and time make spacetime.
+- [Where does a car's energy go in a crash?](https://axiomlessons.com/lessons/where-energy-goes-in-a-crash/): A car's kinetic energy, ½mv², turns into heat, sound and bent metal when it stops.
+- [Why does a skater spin faster with arms pulled in?](https://axiomlessons.com/lessons/why-a-spinning-skater-speeds-up/): A skater spins faster with arms pulled in because angular momentum, L = Iω, stays fixed when the ice gives no twist.
+- [Why does a vibrating string play just certain notes?](https://axiomlessons.com/lessons/why-a-string-plays-certain-notes/): A string pinned at both ends can't move at its ends, so it can hold just the vibrations that fit a whole number of half-wavelengths between them.
+- [Why does a thrown ball follow a parabola?](https://axiomlessons.com/lessons/why-a-thrown-ball-traces-a-parabola/): A thrown ball follows a parabola because it makes two motions at once. Sideways, nothing pushes it, so it drifts at a steady speed and its distance along grows with time.
+- [Why does moving in a circle need a force?](https://axiomlessons.com/lessons/why-circles-need-a-force/): Moving in a circle needs a force because velocity is speed plus direction, and a circle changes direction all the time.
+- [Do heavy objects fall faster than light ones?](https://axiomlessons.com/lessons/why-heavy-and-light-things-fall-together/): No. With no air in the way, heavy and light objects fall together. Gravity pulls a 10 kg ball ten times harder than a 1 kg ball, but the heavier ball is also ten times harder to speed up, so the mass cancels and both gain about 9.8 m/s every second.
+- [Why can't an engine turn all its heat into work?](https://axiomlessons.com/lessons/why-no-engine-turns-all-its-heat-into-work/): No engine can turn all its heat into work because each cycle must end where it began, and pushing the gas back costs energy that leaves as heat to a colder place.
+- [Why do sliding objects slow down and stop?](https://axiomlessons.com/lessons/why-sliding-things-always-slow-down/): Sliding objects slow down because friction pushes against their motion, not because motion fades by itself.
+- [How does the floor know how hard to push back?](https://axiomlessons.com/lessons/why-the-floor-pushes-back-just-enough/): A floor knows how hard to push back because it gives a little, like a very stiff spring: it dents until its push matches whatever presses on it.
+- [Why does the Moon have phases?](https://axiomlessons.com/lessons/why-the-moon-has-phases/): The Moon has phases because the Sun always lights half of it, and as the Moon circles Earth every 29.5 days, you see that sunlit half from a changing angle.
+- [Why does time slow down near a black hole?](https://axiomlessons.com/lessons/why-time-slows-near-a-black-hole/): Time slows near a black hole because a clock deep in gravity really ticks slower.
+- [Why do two slightly out-of-tune notes throb?](https://axiomlessons.com/lessons/why-two-close-notes-throb/): Two slightly out-of-tune notes throb because their waves drift in and out of step.
+- [Why do we have seasons?](https://axiomlessons.com/lessons/why-we-have-seasons/): We have seasons because Earth's axis is tipped 23.4° and keeps pointing the same way all year.
+
+### Math (https://axiomlessons.com/math/)
+- [What is an integral?](https://axiomlessons.com/lessons/how-an-integral-adds-up-slices/): An integral is the number that sums of thin slices close in on. To find how far something travels, cut the trip into short moments, multiply each moment's speed by its length, and add them up.
+- [How do logarithms turn multiplication into addition?](https://axiomlessons.com/lessons/how-logarithms-turn-multiplying-into-adding/): Logarithms turn multiplying into adding because a logarithm is a count of factors. log₂ 128 = 7 because seven 2s multiply to make 128.
+- [How does a matrix rotate the plane?](https://axiomlessons.com/lessons/how-matrices-rotate-the-plane/): A matrix rotates the plane by recording just two landing spots: where the arrows î = (1, 0) and ĵ = (0, 1) go.
+- [Why does subtracting a negative number add?](https://axiomlessons.com/lessons/negative-numbers-without-the-rules/): Subtracting a negative adds because a minus sign turns a move around. On a number line, −3 is a move 3 steps left.
+- [Why does (x − 3)² shift a graph right, not left?](https://axiomlessons.com/lessons/shifting-and-stretching-any-graph/): A change inside the brackets acts on the input before the function sees it, so it runs backwards.
+- [How do you solve an equation like 3x + 4 = 19?](https://axiomlessons.com/lessons/solving-equations-by-keeping-balance/): Treat the equation as a level balance scale and do the same move to both sides.
+- [What does a derivative actually measure?](https://axiomlessons.com/lessons/what-a-derivative-really-measures/): A derivative measures a rate of change at a single instant: the value that average rates close in on as the time window shrinks toward nothing.
+- [Is 1/3 bigger than 1/4?](https://axiomlessons.com/lessons/what-a-fraction-really-means/): Yes, 1/3 is bigger than 1/4. A fraction's bottom number sets the size of the pieces: cut a pound of beef into 3 equal pieces and each one is bigger than when you cut the same pound into 4.
+- [Does 0.999… equal 1?](https://axiomlessons.com/lessons/what-a-limit-really-promises/): Yes, 0.999… equals 1 exactly. With no last nine, 0.999… names the limit of 0.9, 0.99, 0.999 and so on.
+- [Does 50% off and then another 50% off make 100% off?](https://axiomlessons.com/lessons/what-a-percentage-actually-is/): No. 50% off and then another 50% off leaves you paying a quarter of the price, not nothing.
+- [What do sine and cosine actually measure?](https://axiomlessons.com/lessons/what-sine-and-cosine-really-measure/): Sine and cosine measure a point's position on a circle of radius 1. Turn a point from the level line on the right by an angle θ: sin θ is its height above the center and cos θ is its distance across.
+- [What does slope actually measure?](https://axiomlessons.com/lessons/what-slope-really-measures/): Slope measures how much one quantity changes for each unit of another: rise divided by run.
+- [How can an infinite sum add up to a finite number?](https://axiomlessons.com/lessons/when-an-infinite-sum-stays-finite/): An infinite sum is finite when its running totals settle on a limit. ½ + ¼ + ⅛ + … is exactly 1, because each term fills half the gap that's left.
+- [When do you add probabilities and when do you multiply?](https://axiomlessons.com/lessons/when-to-add-or-multiply-probabilities/): Add probabilities when the outcomes can't happen together, like a 1 or a 6 on one die: 1/6 + 1/6 = 1/3.
+- [Why isn't (a + b)² equal to a² + b²?](https://axiomlessons.com/lessons/why-a-plus-b-squared-isnt-a-squared-plus-b-squared/): (a + b)² isn't a² + b² because squaring a sum builds four pieces, not two: an a-by-a square, a b-by-b square and two a-by-b strips.
+- [Why is the area of a circle πr²?](https://axiomlessons.com/lessons/why-a-circles-area-is-pi-r-squared/): A circle's area is πr² because thin wedges of the circle rearrange into a rectangle r tall and half the crust, πr, long.
+- [Why does compound interest grow so fast?](https://axiomlessons.com/lessons/why-compound-growth-explodes/): Compound growth explodes because each gain is worked out on everything already grown, so the gains themselves keep growing.
+- [Why is multiplication really area?](https://axiomlessons.com/lessons/why-multiplying-is-really-area/): Multiplying is area because a × b counts the unit squares in a rectangle a tall and b wide: 7 × 13 is 7 rows of 13, or 91 squares.
+- [Why should you switch doors in the Monty Hall problem?](https://axiomlessons.com/lessons/why-switching-doors-wins-monty-hall/): Switching wins 2 times in 3 because it wins exactly when your first pick was wrong.
+- [Why does the quadratic formula work?](https://axiomlessons.com/lessons/why-the-quadratic-formula-works/): The quadratic formula is completing the square, done once for every equation. Divide by a, cut the (b/a)x strip in half, paste a half on two sides of the x² square and fill the missing corner, (b/2a)².
+- [Why can't you divide by zero?](https://axiomlessons.com/lessons/why-you-cant-divide-by-zero/): You can't divide by zero because division runs multiplication backwards: 12 ÷ 3 = 4 because 4 × 3 = 12.
+
+### Coding (https://axiomlessons.com/coding/)
+- [What is dynamic programming?](https://axiomlessons.com/lessons/dynamic-programming-remember-dont-redo/): Dynamic programming solves a problem by answering each smaller version of it once, storing the answer, and building bigger answers from stored ones.
+- [How does a computer store text?](https://axiomlessons.com/lessons/how-a-computer-stores-text/): A computer stores text as numbers. Each character gets a code from a shared table called Unicode, and a string is those codes in a row: "Hi!" is stored as 72, 105 and 33.
+- [How does a hash map work?](https://axiomlessons.com/lessons/how-a-hash-map-finds-anything-fast/): A hash map turns each key into a number with a hash function, then divides by the number of buckets and uses the remainder to pick a bucket.
+- [How does a heap work?](https://axiomlessons.com/lessons/how-a-heap-keeps-the-smallest-on-top/): A heap keeps one rule: every parent is no bigger than its children, so the smallest item always sits at the root.
+- [How does a linked list work?](https://axiomlessons.com/lessons/how-a-linked-list-chains-its-items/): A linked list stores each item in a node together with a pointer to the next node, and it remembers just where the first node, the head, is.
+- [How does a loop work in programming?](https://axiomlessons.com/lessons/how-a-loop-repeats-work/): A loop lets you write a piece of work once and run it again and again.
+- [How does an if statement work?](https://axiomlessons.com/lessons/how-an-if-statement-decides/): An if statement asks one yes-or-no question, its condition, and runs exactly one path: the if-block when the condition is True, the else-block when it is False.
+- [How does breadth-first search find the shortest path?](https://axiomlessons.com/lessons/how-breadth-first-search-finds-the-shortest-path/): Breadth-first search explores in rings: every node one edge from the start, then every node two edges away, and so on.
+- [Why doesn't a function change the variable you pass in?](https://axiomlessons.com/lessons/how-functions-pass-values-around/): A function can't store into your variable because each call gets its own frame and copies the argument's value into a parameter.
+- [What is a race condition?](https://axiomlessons.com/lessons/how-race-conditions-corrupt-data/): A race condition is a bug where the result depends on the order in which two threads happen to run.
+- [How does recursion work?](https://axiomlessons.com/lessons/how-recursion-unwinds/): Recursion is a function calling itself on a smaller version of its problem. Each call waits in its own frame on the stack until a base case returns an answer without calling again.
+- [How do sorting algorithms work?](https://axiomlessons.com/lessons/how-sorting-really-works/): A sorting algorithm puts a list in order by comparing two items at a time and moving them.
+- [What is the difference between a stack and a queue?](https://axiomlessons.com/lessons/stacks-vs-queues-rebuilt/): A stack hands back its newest item first: last in, first out, or LIFO.
+- [What is a variable in programming?](https://axiomlessons.com/lessons/what-a-variable-really-is/): A variable is a named box that holds one value. score = 2 stores 2 in the box: in code, = means store, not equals.
+- [Why do arrays start at index 0?](https://axiomlessons.com/lessons/what-an-array-actually-stores/): Arrays start at index 0 because an index is a distance, not a count.
+- [What does Big-O notation actually measure?](https://axiomlessons.com/lessons/what-big-o-actually-measures/): Big-O notation measures how a program's work grows as its input size n grows, not how fast it runs today.
+- [Why does 0.1 + 0.2 not equal 0.3?](https://axiomlessons.com/lessons/why-0-1-plus-0-2-isnt-exactly-0-3/): 0.1 + 0.2 doesn't equal 0.3 because a computer stores numbers in binary, and a tenth has no exact binary form: its digits repeat forever.
+- [Why is binary search so fast?](https://axiomlessons.com/lessons/why-binary-search-is-fast/): Binary search is fast because every look rules out half of what's left. Check the middle of a sorted list, keep the half that can still hold the target, and repeat.
+- [Why does the CPU cache make code faster?](https://axiomlessons.com/lessons/why-caches-make-code-faster/): The CPU cache makes code faster because a read from the cache takes about 1 ns, while a read from main memory takes about 100 ns.
+- [What is an off-by-one error, and why does it happen?](https://axiomlessons.com/lessons/why-off-by-one-errors-happen/): An off-by-one error is a count that comes out wrong by exactly one, too many or too few.
+- [Why do you need a temporary variable to swap two values?](https://axiomlessons.com/lessons/why-swapping-needs-a-temporary/): Swapping needs a temporary variable because assignment overwrites: once a = b runs, a's old value is gone, so b = a can't put it back.
+
+### Science (https://axiomlessons.com/science/)
+- [How does an epidemic grow and then fade?](https://axiomlessons.com/lessons/how-an-epidemic-grows-and-fades/): An epidemic grows when each case infects more than one other person on average, so cases multiply round after round.
+- [How do antibiotics kill bacteria but not your cells?](https://axiomlessons.com/lessons/how-antibiotics-kill-bacteria/): Antibiotics work by hitting parts that bacteria have and your cells lack or build differently.
+- [How does DNA copy itself?](https://axiomlessons.com/lessons/how-dna-copies-itself/): DNA copies itself by unzipping. An enzyme, helicase, splits the two strands apart, and each open letter grabs just its partner: A with T, G with C.
+- [How do enzymes speed up reactions?](https://axiomlessons.com/lessons/how-enzymes-speed-up-life/): Enzymes speed up reactions by giving them a lower hill to climb. To react, a molecule must get over an activation energy, and at any moment just a tiny fraction have enough.
+- [How does a gene become a protein?](https://axiomlessons.com/lessons/how-genes-become-proteins/): A gene becomes a protein in two steps. In the nucleus, transcription copies the gene into messenger RNA (mRNA), with U in place of T.
+- [How does natural selection work?](https://axiomlessons.com/lessons/how-natural-selection-shapes-life/): Natural selection works on variation that already exists. Near Manchester, a chance change in one gene made a few peppered moths dark.
+- [How do nerves send signals?](https://axiomlessons.com/lessons/how-nerves-send-signals/): Nerves send signals as spikes in voltage across a nerve cell's membrane, not as a current of electrons like a wire.
+- [How does one cell become two?](https://axiomlessons.com/lessons/how-one-cell-becomes-two/): One cell becomes two by copying first. Every chromosome is copied into two identical copies joined at the waist.
+- [How do plants turn sunlight into food?](https://axiomlessons.com/lessons/how-plants-turn-sunlight-into-food/): Plants make their own food by photosynthesis. Carbon dioxide from the air enters the leaves through pores called stomata, and chlorophyll in the chloroplasts catches light.
+- [How does plate tectonics build mountains?](https://axiomlessons.com/lessons/how-plate-tectonics-builds-mountains/): Plate tectonics builds mountains where two plates push together. When India drove into Asia, its continental crust was too buoyant to sink into the mantle, so it crumpled, folded and stacked along thrust faults.
+- [How do predators and prey keep each other in check?](https://axiomlessons.com/lessons/how-predators-and-prey-keep-each-other-in-check/): Predators and prey keep each other in check through a chase. More prey feed more predators, the growing predators eat the prey down, then the hungry predators dwindle and the prey recover.
+- [How does the brain store a memory?](https://axiomlessons.com/lessons/how-the-brain-stores-a-memory/): Your brain stores a memory as a pattern of strong links between many neurons, not in one cell.
+- [How does the greenhouse effect warm Earth?](https://axiomlessons.com/lessons/how-the-greenhouse-effect-warms-earth/): The greenhouse effect warms Earth by sending some of the ground's heat back down.
+- [How do vaccines train your immune system?](https://axiomlessons.com/lessons/how-vaccines-train-your-immune-system/): A vaccine trains your immune system by showing it a germ's marker, or antigen, without the illness.
+- [How does your heart pump blood?](https://axiomlessons.com/lessons/how-your-heart-pumps-blood/): Your heart pumps blood by contracting, then refilling, over and over. It is two pumps side by side in one muscle: the right side sends blood to your lungs to pick up oxygen, and the left side sends it around your body.
+- [What does pH measure?](https://axiomlessons.com/lessons/what-ph-really-measures/): pH measures hydrogen ions, H⁺, counted in powers of ten. Each step down the scale means ten times as many H⁺, so lemon juice at pH 2 holds 100,000 times the hydrogen ions of pure water at pH 7.
+- [What's inside an atom?](https://axiomlessons.com/lessons/whats-inside-an-atom/): Inside an atom is a tiny, heavy nucleus of protons and neutrons, wrapped in a thin cloud of electrons.
+- [Where does rain come from?](https://axiomlessons.com/lessons/where-rain-comes-from/): Rain comes from water that evaporated, mostly from the sea, and rose into the sky as invisible vapor.
+- [Why does salt disappear when it dissolves in water?](https://axiomlessons.com/lessons/why-salt-disappears-in-water/): Salt doesn't disappear when it dissolves: it comes apart. Water molecules have a slightly negative end and a slightly positive end, so they pull the sodium and chloride ions off the salt crystal one by one and wrap each ion in a shell of water.
+- [Why do some reactions give off heat and others take it in?](https://axiomlessons.com/lessons/why-some-reactions-give-off-heat/): A reaction gives off heat when the bonds it makes are stronger than the bonds it breaks.
+- [Why do volcanoes erupt?](https://axiomlessons.com/lessons/why-volcanoes-erupt/): Volcanoes erupt mostly because of gas. Hot rock melts where the pressure drops or water gets in, and the less dense magma rises into a chamber.

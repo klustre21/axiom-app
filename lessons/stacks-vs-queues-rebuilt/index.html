@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>Stack vs Queue: What&#x27;s the Difference? | Axiom Lessons</title>
+<meta name="description" content="A stack returns its newest item first (LIFO); a queue returns its oldest first (FIFO). See why Undo is a stack and a printer is a queue.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/stacks-vs-queues-rebuilt/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="Stack vs Queue: What&#x27;s the Difference? | Axiom Lessons">
+<meta property="og:description" content="A stack returns its newest item first (LIFO); a queue returns its oldest first (FIFO). See why Undo is a stack and a printer is a queue.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/stacks-vs-queues-rebuilt/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stack vs Queue: What&#x27;s the Difference? | Axiom Lessons">
+<meta name="twitter:description" content="A stack returns its newest item first (LIFO); a queue returns its oldest first (FIFO). See why Undo is a stack and a printer is a queue.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/stacks-vs-queues-rebuilt/#article","headline":"What is the difference between a stack and a queue?","name":"What is the difference between a stack and a queue?","description":"A stack returns its newest item first (LIFO); a queue returns its oldest first (FIFO). See why Undo is a stack and a printer is a queue.","abstract":"A stack hands back its newest item first: last in, first out, or LIFO. A queue hands back its oldest item first: first in, first out, or FIFO. Put 1, 2 and 3 into each and the stack returns 3, 2, 1, reversing the order, while the queue returns 1, 2, 3, keeping it.","url":"https://axiomlessons.com/lessons/stacks-vs-queues-rebuilt/","mainEntityOfPage":"https://axiomlessons.com/lessons/stacks-vs-queues-rebuilt/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"stack vs queue, difference between stack and queue, LIFO vs FIFO, how to implement a stack with a list","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/stacks-vs-queues-rebuilt/#faq","mainEntity":[{"@type":"Question","name":"What is the difference between a stack and a queue?","acceptedAnswer":{"@type":"Answer","text":"A stack hands back its newest item first: last in, first out, or LIFO. A queue hands back its oldest item first: first in, first out, or FIFO. Put 1, 2 and 3 into each and the stack returns 3, 2, 1, reversing the order, while the queue returns 1, 2, 3, keeping it."}},{"@type":"Question","name":"Why does the browser's Back button use a stack?","acceptedAnswer":{"@type":"Answer","text":"The browser pushes every page you visit onto a history stack. Visit Home, then News, then an Article, and Back pops the newest visit, the Article, and shows what's now on top: News. If history were a queue, Back would take you all the way to Home."}},{"@type":"Question","name":"You push 6 and 8, pop once, push 5, then pop twice. What order comes out?","acceptedAnswer":{"@type":"Answer","text":"8, 5, 6. Each pop takes the newest item still on the stack. The first pop takes 8. Then 5 goes on top of 6, so the next two pops give 5 and then 6."}},{"@type":"Question","name":"In a print queue, if Ana's job prints and then Dee sends one, who is next?","acceptedAnswer":{"@type":"Answer","text":"If Ana, Ben and Cy sent jobs in that order, Ben's prints next. A queue returns the oldest waiting item first, and after Ana's job, Ben's has waited longest. Dee's job joins the back, behind Cy's."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"What is the difference between a stack and a queue?","item":"https://axiomlessons.com/lessons/stacks-vs-queues-rebuilt/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">What is the difference between a stack and a queue?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>What is the difference between a stack and a queue?</h1>
+<p class="answer" id="answer">A stack hands back its newest item first: last in, first out, or LIFO. A queue hands back its oldest item first: first in, first out, or FIFO. Put 1, 2 and 3 into each and the stack returns 3, 2, 1, reversing the order, while the queue returns 1, 2, 3, keeping it.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="22.2 2 377.8 211" role="img" aria-labelledby="dg-t"><title id="dg-t">The same items 1, 2, 3 in a stack and a queue</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><text x="80" y="20" text-anchor="middle" font-weight="700">Stack (LIFO)</text><path d="M50 40 V160 H110 V40" fill="none" stroke="#302D38" stroke-width="2"/><rect x="60" y="126" width="40" height="28" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="80" y="145" text-anchor="middle" font-weight="700">1</text><rect x="60" y="94" width="40" height="28" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="80" y="113" text-anchor="middle" font-weight="700">2</text><rect x="60" y="62" width="40" height="28" rx="4" fill="#F4D66A" stroke="#302D38"/><text x="80" y="81" text-anchor="middle" font-weight="700">3</text><line x1="80" y1="58" x2="80" y2="34" stroke="#334BDC" stroke-width="2"/><path d="M74 38 L80 30 L86 38 Z" fill="#334BDC"/><text x="80" y="184" text-anchor="middle">in and out at the top</text><text x="80" y="204" text-anchor="middle" fill="#334BDC" font-weight="700">out: 3, 2, 1</text><text x="290" y="20" text-anchor="middle" font-weight="700">Queue (FIFO)</text><path d="M210 80 H370 M210 124 H370" stroke="#302D38" stroke-width="2"/><rect x="220" y="88" width="40" height="28" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="240" y="107" text-anchor="middle" font-weight="700">3</text><rect x="270" y="88" width="40" height="28" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="290" y="107" text-anchor="middle" font-weight="700">2</text><rect x="320" y="88" width="40" height="28" rx="4" fill="#F4D66A" stroke="#302D38"/><text x="340" y="107" text-anchor="middle" font-weight="700">1</text><line x1="364" y1="102" x2="390" y2="102" stroke="#334BDC" stroke-width="2"/><path d="M386 96 L394 102 L386 108 Z" fill="#334BDC"/><text x="210" y="146">in at the back</text><text x="370" y="68" text-anchor="end">out at the front</text><text x="290" y="204" text-anchor="middle" fill="#334BDC" font-weight="700">out: 1, 2, 3</text></g></svg><figcaption>Same three items in: the stack gives back 3, 2, 1 and the queue gives back 1, 2, 3.</figcaption></figure>
+<h2>Undo is a stack, a printer is a queue</h2>
+<p>Press Undo and your editor reverses your most recent change. Send five documents to a printer and it prints the first one you sent. Both keep a list of waiting tasks, but one always hands you the newest and the other the oldest.</p>
+<p>Say Mia types three edits, numbered 4, 7 and 2. Each is pushed onto her undo stack, where the newest sits on top, and each Undo pops the top one off. Press Undo twice and the 2 comes off first, then the 7, and the 4 is still on the stack. A queue is a line instead: in at the back, out at the front. Send 1, 2 and 3 through a stack and a queue at once, and the stack gives back 3, 2, 1 while the queue gives back 1, 2, 3. Same items, opposite orders.</p>
+<h2>How do you build a stack from a plain list?</h2>
+<p>A stack needs nothing fancy: a plain list of cells and one number, <code>top</code>, the next empty cell. A push writes <code>cells[top]</code>, then moves <code>top</code> up by one.</p>
+<p>That means <code>top</code> always points one cell past the newest item. Push 4 and 7 into three empty cells and <code>top</code> is 2, at the empty cell, so reading <code>cells[top]</code> finds that cell&#x27;s 0, not the 7. Pop has to step back first, <code>top = top - 1</code>, then read. Where that step goes is the whole question: step back too early and a push lands in the wrong cell; too late and pop reads the empty cell.</p>
+<pre tabindex="0"><code># push
+cells[top] = v
+top = top + 1
+
+# pop
+top = top - 1
+v = cells[top]</code></pre>
+<h2>How does a queue serve the front?</h2>
+<p>A queue can be the same list with the opposite rule: oldest first. A second number, <code>front</code>, marks the next item to serve. If Ana, Ben and Cy hold tickets 3, 5 and 7, starting at <code>front = 0</code> and stepping <code>front = front + 1</code> serves 3, then 5, in arrival order. Step by 0 and ticket 3 is served twice; step by 2 and Ben&#x27;s 5 is skipped.</p>
+<p>Because a queue keeps order, your wait depends on how many jobs joined before you. If your document is 4th in a printer queue and each job takes 30 seconds, the three jobs ahead print first: 3 × 30 s = 90 s before yours starts.</p>
+<p class="formula">wait = jobs ahead × time per job</p>
+<h2>Why do these two orders run so much of a computer?</h2>
+<p>Every list of waiting tasks needs one of these two orders. A stack returns the newest first, so it reverses order: undo, the browser&#x27;s Back button, function calls and matching brackets all work this way. A queue returns the oldest first, so it keeps order: printers, web requests and fair service. Both can be one plain list; the rule for which item leaves is the one thing that differs.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>Stacks vs queues, rebuilt</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-stacks-vs-queues-rebuilt&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>Why does the browser&#x27;s Back button use a stack?</h3><p>The browser pushes every page you visit onto a history stack. Visit Home, then News, then an Article, and Back pops the newest visit, the Article, and shows what&#x27;s now on top: News. If history were a queue, Back would take you all the way to Home.</p>
+<h3>You push 6 and 8, pop once, push 5, then pop twice. What order comes out?</h3><p>8, 5, 6. Each pop takes the newest item still on the stack. The first pop takes 8. Then 5 goes on top of 6, so the next two pops give 5 and then 6.</p>
+<h3>In a print queue, if Ana&#x27;s job prints and then Dee sends one, who is next?</h3><p>If Ana, Ben and Cy sent jobs in that order, Ben&#x27;s prints next. A queue returns the oldest waiting item first, and after Ana&#x27;s job, Ben&#x27;s has waited longest. Dee&#x27;s job joins the back, behind Cy&#x27;s.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../how-recursion-unwinds/"><span class="tag">Coding</span>How does recursion work?</a></li>
+<li><a href="../how-breadth-first-search-finds-the-shortest-path/"><span class="tag">Coding</span>How does breadth-first search find the shortest path?</a></li>
+<li><a href="../what-an-array-actually-stores/"><span class="tag">Coding</span>Why do arrays start at index 0?</a></li>
+<li><a href="../how-a-linked-list-chains-its-items/"><span class="tag">Coding</span>How does a linked list work?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

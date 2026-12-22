@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>How Does a Linked List Work? | Axiom Lessons</title>
+<meta name="description" content="A linked list stores each item with a pointer to the next. Why inserting at the front is instant but reaching item k means following k pointers.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/how-a-linked-list-chains-its-items/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="How Does a Linked List Work? | Axiom Lessons">
+<meta property="og:description" content="A linked list stores each item with a pointer to the next. Why inserting at the front is instant but reaching item k means following k pointers.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/how-a-linked-list-chains-its-items/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Does a Linked List Work? | Axiom Lessons">
+<meta name="twitter:description" content="A linked list stores each item with a pointer to the next. Why inserting at the front is instant but reaching item k means following k pointers.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/how-a-linked-list-chains-its-items/#article","headline":"How does a linked list work?","name":"How does a linked list work?","description":"A linked list stores each item with a pointer to the next. Why inserting at the front is instant but reaching item k means following k pointers.","abstract":"A linked list stores each item in a node together with a pointer to the next node, and it remembers just where the first node, the head, is. Inserting next to a node you hold changes two pointers and moves nothing, but reaching item k means following k pointers from the head, one node at a time.","url":"https://axiomlessons.com/lessons/how-a-linked-list-chains-its-items/","mainEntityOfPage":"https://axiomlessons.com/lessons/how-a-linked-list-chains-its-items/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"how does a linked list work, linked list vs array, why is linked list indexing slow, insert at front of linked list","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/how-a-linked-list-chains-its-items/#faq","mainEntity":[{"@type":"Question","name":"How does a linked list work?","acceptedAnswer":{"@type":"Answer","text":"A linked list stores each item in a node together with a pointer to the next node, and it remembers just where the first node, the head, is. Inserting next to a node you hold changes two pointers and moves nothing, but reaching item k means following k pointers from the head, one node at a time."}},{"@type":"Question","name":"Why is reading the 1,000th item of a linked list slow?","acceptedAnswer":{"@type":"Answer","text":"The list knows just the address of its head, and each node holds the address of the next one. Reaching index 999 means following 999 pointers, one node at a time, and each hop usually misses the cache."}},{"@type":"Question","name":"How many nodes move when you insert at the front of a linked list?","acceptedAnswer":{"@type":"Answer","text":"None. The new node is made anywhere in memory, its pointer is set to the old head, and head is pointed at it: two pointer changes, whether the list holds ten songs or a million."}},{"@type":"Question","name":"When is a linked list better than an array?","acceptedAnswer":{"@type":"Answer","text":"When you insert at the front, over and over. That takes two pointer changes and moves nothing, however long the list is. Jumping to an index, halving a sorted list and cache-friendly scanning all need an array's side-by-side layout."}},{"@type":"Question","name":"How long does it take to walk a linked list of 5,000,000 nodes?","acceptedAnswer":{"@type":"Answer","text":"About half a second, if each hop is a cache miss costing about 100 ns. The last node is almost 5,000,000 hops from the head, and 5,000,000 × 100 ns = 500,000,000 ns, or 500 ms."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"How does a linked list work?","item":"https://axiomlessons.com/lessons/how-a-linked-list-chains-its-items/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">How does a linked list work?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>How does a linked list work?</h1>
+<p class="answer" id="answer">A linked list stores each item in a node together with a pointer to the next node, and it remembers just where the first node, the head, is. Inserting next to a node you hold changes two pointers and moves nothing, but reaching item k means following k pointers from the head, one node at a time.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="6 3.7 386.9 113.4" role="img" aria-labelledby="dg-t"><title id="dg-t">A linked list: head, then nodes 5, 2 and 9, then None</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><text x="12" y="55" font-weight="700">head</text><line x1="48" y1="50" x2="68" y2="50" stroke="#302D38" stroke-width="1.5"/><path d="M61 45 L70 50 L61 55" fill="none" stroke="#302D38" stroke-width="1.5"/><rect x="70" y="32" width="40" height="36" fill="#D6C8F0" stroke="#302D38"/><text x="90" y="56" text-anchor="middle" font-weight="700" font-size="16">5</text><rect x="110" y="32" width="26" height="36" fill="#F4D66A" stroke="#302D38"/><circle cx="123" cy="50" r="4" fill="#302D38"/><line x1="123" y1="50" x2="163" y2="50" stroke="#302D38" stroke-width="1.5"/><path d="M156 45 L165 50 L156 55" fill="none" stroke="#302D38" stroke-width="1.5"/><text x="103" y="90" text-anchor="middle" fill="#6A6472">index 0</text><text x="103" y="108" text-anchor="middle" fill="#6A6472">0 hops</text><rect x="165" y="32" width="40" height="36" fill="#FFF8ED" stroke="#302D38"/><text x="185" y="56" text-anchor="middle" font-weight="700" font-size="16">2</text><rect x="205" y="32" width="26" height="36" fill="#F4D66A" stroke="#302D38"/><circle cx="218" cy="50" r="4" fill="#302D38"/><line x1="218" y1="50" x2="258" y2="50" stroke="#302D38" stroke-width="1.5"/><path d="M251 45 L260 50 L251 55" fill="none" stroke="#302D38" stroke-width="1.5"/><text x="198" y="90" text-anchor="middle" fill="#6A6472">index 1</text><text x="198" y="108" text-anchor="middle" fill="#6A6472">1 hop</text><rect x="260" y="32" width="40" height="36" fill="#FFF8ED" stroke="#302D38"/><text x="280" y="56" text-anchor="middle" font-weight="700" font-size="16">9</text><rect x="300" y="32" width="26" height="36" fill="#F4D66A" stroke="#302D38"/><circle cx="313" cy="50" r="4" fill="#302D38"/><line x1="313" y1="50" x2="353" y2="50" stroke="#302D38" stroke-width="1.5"/><path d="M346 45 L355 50 L346 55" fill="none" stroke="#302D38" stroke-width="1.5"/><text x="293" y="90" text-anchor="middle" fill="#6A6472">index 2</text><text x="293" y="108" text-anchor="middle" fill="#6A6472">2 hops</text><text x="358" y="55" font-weight="700">None</text><text x="90" y="22" text-anchor="middle" fill="#6A6472">value</text><text x="123" y="22" text-anchor="middle" fill="#6A6472">next</text></g></svg><figcaption>Each node holds a value and a pointer to the next; the item at index k is k hops from the head.</figcaption></figure>
+<h2>Each node points to the next</h2>
+<p>Picture memory as numbered cells holding 5, 4, 9, −1, 2 and 2. Each node takes two cells: its value, then where the next node starts. That second number is a pointer, and −1 means there is no next node. Start at cell 0 and you read the value 5 and the pointer 4. Cell 4 holds 2 and points to cell 2, which holds 9 and points to −1, so the walk stops.</p>
+<p>The walk prints 5, 2, 9, though the cells run 5, 9, 2. The pointers decide the order, not memory. Nodes can sit anywhere, and the list remembers nothing but its head: head → 5 → 2 → 9 → None.</p>
+<h2>Why reaching item k is slow</h2>
+<p>An array jumps to any index with one calculation. A list has nothing to calculate: the item at index k is k hops from the head. Index 2 is two hops, from 5 to 2 to 9, and the 1,000th item means following 999 pointers, one node at a time.</p>
+<p>Each hop usually misses the cache, the fast memory by the processor, and costs about 100 ns. In a list of 5,000,000 nodes scattered through memory, walking from the head to the last node takes about 5,000,000 × 100 ns = 500,000,000 ns: half a second to reach one item. An array reads its last item with a single memory access, about 100 ns.</p>
+<p class="formula">time = (n − 1) × time per hop</p>
+<pre tabindex="0"><code>node = head
+node = node.next
+node = node.next
+print(node.value)  # 9</code></pre>
+<h2>Why inserting at the front is instant</h2>
+<p>The pointers that make finding slow make changing fast. Insert 7 at the front of an array holding 5, 2 and 9 and all three items shift a slot to make room; with 10,000 songs in a playlist, all 10,000 would move.</p>
+<p>In a list, nothing moves. The new node is made wherever there is room in memory, its pointer is set to the old head, and head is pointed at the new node. The walk now prints 7, 5, 2, 9. That is two pointer changes, for ten songs or a million.</p>
+<pre tabindex="0"><code>new.next = head
+head = new</code></pre>
+<h2>Inserting in the middle: the order of the writes matters</h2>
+<p>To put a new node after a node a that you hold, both writes use <code>a.next</code>, so save a&#x27;s old next into the new node before relinking a. With the list 5 → 9, inserting 7 after the 5 this way gives 5, 7, 9, nothing lost.</p>
+<p>Do it the wrong way around, <code>node.next = new</code> and then <code>new.next = node.next</code>, and the second line reads the pointer you just changed, so the new node points at itself. Insert 4 after the 2 in 5 → 2 → 9 → 6 like that, and head can reach just 3 nodes, 5, 2 and 4. The 9 and the 6 are lost.</p>
+<pre tabindex="0"><code>old = a.next
+new.next = old
+a.next = new</code></pre>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>How a linked list chains its items</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-how-a-linked-list-chains-its-items&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>Why is reading the 1,000th item of a linked list slow?</h3><p>The list knows just the address of its head, and each node holds the address of the next one. Reaching index 999 means following 999 pointers, one node at a time, and each hop usually misses the cache.</p>
+<h3>How many nodes move when you insert at the front of a linked list?</h3><p>None. The new node is made anywhere in memory, its pointer is set to the old head, and head is pointed at it: two pointer changes, whether the list holds ten songs or a million.</p>
+<h3>When is a linked list better than an array?</h3><p>When you insert at the front, over and over. That takes two pointer changes and moves nothing, however long the list is. Jumping to an index, halving a sorted list and cache-friendly scanning all need an array&#x27;s side-by-side layout.</p>
+<h3>How long does it take to walk a linked list of 5,000,000 nodes?</h3><p>About half a second, if each hop is a cache miss costing about 100 ns. The last node is almost 5,000,000 hops from the head, and 5,000,000 × 100 ns = 500,000,000 ns, or 500 ms.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../what-an-array-actually-stores/"><span class="tag">Coding</span>Why do arrays start at index 0?</a></li>
+<li><a href="../stacks-vs-queues-rebuilt/"><span class="tag">Coding</span>What is the difference between a stack and a queue?</a></li>
+<li><a href="../why-caches-make-code-faster/"><span class="tag">Coding</span>Why does the CPU cache make code faster?</a></li>
+<li><a href="../how-a-hash-map-finds-anything-fast/"><span class="tag">Coding</span>How does a hash map work?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

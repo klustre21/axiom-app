@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>Why a Function Doesn&#x27;t Change Your Variable | Axiom Lessons</title>
+<meta name="description" content="A function call copies each argument into its own frame and hands back its return value. Why score stays 5, why print isn&#x27;t return, and why lists differ.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/how-functions-pass-values-around/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="Why a Function Doesn&#x27;t Change Your Variable | Axiom Lessons">
+<meta property="og:description" content="A function call copies each argument into its own frame and hands back its return value. Why score stays 5, why print isn&#x27;t return, and why lists differ.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/how-functions-pass-values-around/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why a Function Doesn&#x27;t Change Your Variable | Axiom Lessons">
+<meta name="twitter:description" content="A function call copies each argument into its own frame and hands back its return value. Why score stays 5, why print isn&#x27;t return, and why lists differ.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/how-functions-pass-values-around/#article","headline":"Why doesn't a function change the variable you pass in?","name":"Why doesn't a function change the variable you pass in?","description":"A function call copies each argument into its own frame and hands back its return value. Why score stays 5, why print isn't return, and why lists differ.","abstract":"A function can't store into your variable because each call gets its own frame and copies the argument's value into a parameter. Storing into that parameter stays in the frame, which vanishes on return. To change your variable, return the new value and store it: score = double(score). A list's value is a reference, so appending inside shows outside.","url":"https://axiomlessons.com/lessons/how-functions-pass-values-around/","mainEntityOfPage":"https://axiomlessons.com/lessons/how-functions-pass-values-around/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"why doesn't my function change my variable python, python function return vs print, python pass list to function changes it, function parameters copy value","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/how-functions-pass-values-around/#faq","mainEntity":[{"@type":"Question","name":"Why doesn't a function change the variable you pass in?","acceptedAnswer":{"@type":"Answer","text":"A function can't store into your variable because each call gets its own frame and copies the argument's value into a parameter. Storing into that parameter stays in the frame, which vanishes on return. To change your variable, return the new value and store it: score = double(score). A list's value is a reference, so appending inside shows outside."}},{"@type":"Question","name":"What does a function return if it has no return statement?","acceptedAnswer":{"@type":"Answer","text":"None. If add(a, b) prints a + b but never returns it, then total = add(2, 3) shows 5 on the screen and stores None in total, and total * 2 raises a TypeError."}},{"@type":"Question","name":"Why did my list change inside a function when my number didn't?","acceptedAnswer":{"@type":"Answer","text":"Both arguments are copied, but a list's value is a reference, an arrow to one list object. The parameter and your variable point at the same list, so appending through either one changes it. A number has no such arrow: changing the copy leaves yours alone."}},{"@type":"Question","name":"If triple(n) sets n = n * 3 and returns n, what do a and b hold after a = 4 and b = triple(a)?","acceptedAnswer":{"@type":"Answer","text":"a holds 4 and b holds 12. The call copies 4 into n inside a fresh frame, n becomes 12 there and is returned into b, but nothing ever stores into a's own box."}},{"@type":"Question","name":"What does f(f(1)) give if f(n) returns n + 1?","acceptedAnswer":{"@type":"Answer","text":"3. Work from the inside out: f(1) returns 2, and that 2 becomes the outer call's argument, so f(2) returns 3."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"Why doesn't a function change the variable you pass in?","item":"https://axiomlessons.com/lessons/how-functions-pass-values-around/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">Why doesn&#x27;t a function change the variable you pass in?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>Why doesn&#x27;t a function change the variable you pass in?</h1>
+<p class="answer" id="answer">A function can&#x27;t store into your variable because each call gets its own frame and copies the argument&#x27;s value into a parameter. Storing into that parameter stays in the frame, which vanishes on return. To change your variable, return the new value and store it: score = double(score). A list&#x27;s value is a reference, so appending inside shows outside.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 6 394.1 204" role="img" aria-labelledby="dg-t"><title id="dg-t">A call to double copies score into its own frame and returns 10</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><rect x="150" y="12" width="250" height="76" rx="8" fill="#D6C8F0" stroke="#302D38"/><text x="162" y="34" font-weight="700">double's frame</text><text x="162" y="68">x = x * 2</text><text x="292" y="65" text-anchor="end" fill="#6A6472">x</text><rect x="300" y="44" width="60" height="32" rx="5" fill="#FFF8ED" stroke="#302D38"/><text x="330" y="65" text-anchor="middle" font-weight="700" font-size="15">10</text><rect x="20" y="128" width="380" height="76" rx="8" fill="#FFF8ED" stroke="#302D38"/><text x="32" y="150" font-weight="700">main's frame</text><text x="142" y="181" text-anchor="end" fill="#6A6472">score</text><rect x="150" y="160" width="60" height="32" rx="5" fill="#F4D66A" stroke="#302D38"/><text x="180" y="181" text-anchor="middle" font-weight="700" font-size="15">5</text><text x="292" y="181" text-anchor="end" fill="#6A6472">result</text><rect x="300" y="160" width="60" height="32" rx="5" fill="#F4D66A" stroke="#302D38"/><text x="330" y="181" text-anchor="middle" font-weight="700" font-size="15">10</text><line x1="195" y1="158" x2="312" y2="78" stroke="#302D38" stroke-width="1.5"/><path d="M307.5 85.8 L312 78 L303.1 79.3" fill="none" stroke="#302D38" stroke-width="1.5"/><text x="236" y="110" text-anchor="end" fill="#12815A" font-weight="700">5 copied in</text><line x1="345" y1="78" x2="345" y2="158" stroke="#302D38" stroke-width="1.5"/><path d="M341.1 149.9 L345 158 L348.9 149.9" fill="none" stroke="#302D38" stroke-width="1.5"/><text x="350" y="122" fill="#334BDC" font-weight="700">return 10</text></g></svg><figcaption>double works on its own copy, x, so score stays 5; the 10 reaches main through the return value alone.</figcaption></figure>
+<h2>Each call works on a copy</h2>
+<p>You write <code>double(x)</code>, which sets <code>x = x * 2</code>. You call <code>double(score)</code> with score = 5, then print score, and it prints 5. The function isn&#x27;t broken. Each call gets a frame, its own workspace of boxes, stacked on main, the program&#x27;s own frame. The parameter x receives the value you call double with.</p>
+<p>So the call copies 5 into x, doubles the copy in double&#x27;s own frame, and returns 10. score was never in that frame. In the same way, if <code>triple(n)</code> sets <code>n = n * 3</code> and returns n, then after a = 4 and <code>b = triple(a)</code>, a still holds 4 and b holds 12.</p>
+<pre tabindex="0"><code>def double(x):
+    x = x * 2
+    return x
+
+score = 5
+result = double(score)
+print(score, result)  # 5 10</code></pre>
+<h2>How to get a value back out</h2>
+<p>double&#x27;s frame vanishes, x and all, the moment it returns. A function talks to its caller through what it returns and nothing else. So the fix is <code>score = double(score)</code>: the call copies 5 in, returns 10, and the caller stores that 10 back into its own box. Write <code>double(score)</code> on its own line and the 10 goes nowhere. Renaming the parameter to score wouldn&#x27;t help either: it would still be a separate box in a separate frame.</p>
+<h2>Why print is not return</h2>
+<p>A function that shows its answer looks like one that hands it back. Say <code>add(a, b)</code> ends with <code>print(a + b)</code>, and you run <code>total = add(2, 3)</code>. The screen shows 5, but add ends with no return, so nothing comes back and total holds None. Try <code>total * 2</code> and Python stops with a TypeError: you can&#x27;t double nothing. With <code>return a + b</code>, total would be 5.</p>
+<p>A function can do both. If <code>total(a, b)</code> prints a + b and returns a * b, then <code>x = total(3, 6)</code> shows 9 on the screen, and x holds 18.</p>
+<h2>The copy is made when the call runs</h2>
+<p>Because the argument is copied at the moment of the call, it must be ready by then. Start with a = 1 and you want <code>res = double(a)</code> to give 6, so a must be 3 at the call: <code>a = a + 2</code> has to come before it. A change after the call never reaches the copy.</p>
+<p>An argument can be a call too, and its value is whatever that call returns. The innermost call runs first. If <code>add1(x)</code> returns x + 1, then <code>double(add1(double(2)))</code> works inside out: double(2) returns 4, add1(4) returns 5, and double(5) returns 10. Each return becomes the next call&#x27;s argument.</p>
+<h2>Why lists seem to break the rule</h2>
+<p>Say <code>add_four(items)</code> appends 4 to the list it&#x27;s given. Make nums = [1, 2], call <code>add_four(nums)</code>, and nums is now [1, 2, 4]. The copy rule still holds: what gets copied into items is the value of nums, and for a list that value is a reference, an arrow to one list object. Both names point at the same list, so the append shows up in nums. Assigning items a new list would re-aim items&#x27; own arrow and leave nums alone.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>How functions pass values around</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-how-functions-pass-values-around&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>What does a function return if it has no return statement?</h3><p>None. If add(a, b) prints a + b but never returns it, then total = add(2, 3) shows 5 on the screen and stores None in total, and total * 2 raises a TypeError.</p>
+<h3>Why did my list change inside a function when my number didn&#x27;t?</h3><p>Both arguments are copied, but a list&#x27;s value is a reference, an arrow to one list object. The parameter and your variable point at the same list, so appending through either one changes it. A number has no such arrow: changing the copy leaves yours alone.</p>
+<h3>If triple(n) sets n = n * 3 and returns n, what do a and b hold after a = 4 and b = triple(a)?</h3><p>a holds 4 and b holds 12. The call copies 4 into n inside a fresh frame, n becomes 12 there and is returned into b, but nothing ever stores into a&#x27;s own box.</p>
+<h3>What does f(f(1)) give if f(n) returns n + 1?</h3><p>3. Work from the inside out: f(1) returns 2, and that 2 becomes the outer call&#x27;s argument, so f(2) returns 3.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../what-a-variable-really-is/"><span class="tag">Coding</span>What is a variable in programming?</a></li>
+<li><a href="../how-recursion-unwinds/"><span class="tag">Coding</span>How does recursion work?</a></li>
+<li><a href="../why-swapping-needs-a-temporary/"><span class="tag">Coding</span>Why do you need a temporary variable to swap two values?</a></li>
+<li><a href="../stacks-vs-queues-rebuilt/"><span class="tag">Coding</span>What is the difference between a stack and a queue?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

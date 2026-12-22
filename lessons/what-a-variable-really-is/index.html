@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>What Is a Variable in Programming? | Axiom Lessons</title>
+<meta name="description" content="A variable is a named box that holds one value. Why y = x copies a value instead of linking y to x, and why = in code means store.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/what-a-variable-really-is/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="What Is a Variable in Programming? | Axiom Lessons">
+<meta property="og:description" content="A variable is a named box that holds one value. Why y = x copies a value instead of linking y to x, and why = in code means store.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/what-a-variable-really-is/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is a Variable in Programming? | Axiom Lessons">
+<meta name="twitter:description" content="A variable is a named box that holds one value. Why y = x copies a value instead of linking y to x, and why = in code means store.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/what-a-variable-really-is/#article","headline":"What is a variable in programming?","name":"What is a variable in programming?","description":"A variable is a named box that holds one value. Why y = x copies a value instead of linking y to x, and why = in code means store.","abstract":"A variable is a named box that holds one value. score = 2 stores 2 in the box: in code, = means store, not equals. So y = x copies x's current value into y, and storing into x later never touches y. With a list, the copied value is a reference, so in-place changes show through both names.","url":"https://axiomlessons.com/lessons/what-a-variable-really-is/","mainEntityOfPage":"https://axiomlessons.com/lessons/what-a-variable-really-is/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"what is a variable in programming, does y = x copy the value, what does = mean in code, variable assignment explained","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/what-a-variable-really-is/#faq","mainEntity":[{"@type":"Question","name":"What is a variable in programming?","acceptedAnswer":{"@type":"Answer","text":"A variable is a named box that holds one value. score = 2 stores 2 in the box: in code, = means store, not equals. So y = x copies x's current value into y, and storing into x later never touches y. With a list, the copied value is a reference, so in-place changes show through both names."}},{"@type":"Question","name":"If a = 8, then b = a, then a = a + 6, what do a and b hold?","acceptedAnswer":{"@type":"Answer","text":"a holds 14 and b holds 8. b = a stored a copy of a's 8 in b. Then a = a + 6 read a's 8, added 6 and stored 14 back in a. Nothing stored into b again, so it still holds 8."}},{"@type":"Question","name":"What does count hold after count = 4, count = count + count, count = count + 3?","acceptedAnswer":{"@type":"Answer","text":"11. count = count + count reads 4, adds 4 and stores 8. Then count = count + 3 reads 8 and stores 11. The box holds just the latest value."}},{"@type":"Question","name":"Does changing x update y after y = x?","acceptedAnswer":{"@type":"Answer","text":"Not for numbers. y = x reads the value in x at that moment and stores a copy in y. It doesn't tie y to x, so a later store into x leaves y's box alone."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"What is a variable in programming?","item":"https://axiomlessons.com/lessons/what-a-variable-really-is/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">What is a variable in programming?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>What is a variable in programming?</h1>
+<p class="answer" id="answer">A variable is a named box that holds one value. score = 2 stores 2 in the box: in code, = means store, not equals. So y = x copies x&#x27;s current value into y, and storing into x later never touches y. With a list, the copied value is a reference, so in-place changes show through both names.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 2.6 352 148.3" role="img" aria-labelledby="dg-t"><title id="dg-t">Variables x and y before and after x = 10</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><text x="90" y="20" text-anchor="middle" font-weight="700">After x = 5, y = x</text><text x="50" y="42" text-anchor="middle" fill="#6A6472">x</text><rect x="20" y="48" width="60" height="40" rx="5" fill="#FFF8ED" stroke="#302D38" stroke-width="1.5"/><text x="50" y="74" text-anchor="middle" font-size="18" font-weight="700">5</text><text x="130" y="42" text-anchor="middle" fill="#6A6472">y</text><rect x="100" y="48" width="60" height="40" rx="5" fill="#FFF8ED" stroke="#302D38" stroke-width="1.5"/><text x="130" y="74" text-anchor="middle" font-size="18" font-weight="700">5</text><text x="290" y="20" text-anchor="middle" font-weight="700">After x = 10</text><text x="250" y="42" text-anchor="middle" fill="#6A6472">x</text><rect x="220" y="48" width="60" height="40" rx="5" fill="#F4D66A" stroke="#302D38" stroke-width="1.5"/><text x="250" y="74" text-anchor="middle" font-size="18" font-weight="700">10</text><text x="330" y="42" text-anchor="middle" fill="#6A6472">y</text><rect x="300" y="48" width="60" height="40" rx="5" fill="#FFF8ED" stroke="#302D38" stroke-width="1.5"/><text x="330" y="74" text-anchor="middle" font-size="18" font-weight="700">5</text><text x="190" y="124" text-anchor="middle">y = x stored a copy of 5. Storing into x</text><text x="190" y="142" text-anchor="middle">never touches y, so print(y) shows 5.</text></g></svg><figcaption>Storing 10 into x changes x&#x27;s box alone; y keeps the copy of 5 it got from y = x.</figcaption></figure>
+<h2>What does y hold after x = 5, y = x, x = 10?</h2>
+<p>Many beginners say y holds 10. After all, y equals x, and x is 10. Run it and <code>print(y)</code> shows 5.</p>
+<p>Each variable is a named box. <code>x = 5</code> stores 5 in the box named x. <code>y = x</code> reads the value in x right now and stores a copy in y, so both boxes hold 5. Then <code>x = 10</code> stores into x&#x27;s box alone. y keeps the copy it got, because nothing stored into y again.</p>
+<pre tabindex="0"><code>x = 5
+y = x
+x = 10
+print(y)  # 5</code></pre>
+<h2>In code, = means store</h2>
+<p>An assignment stores a value in a box. <code>score = 2</code> stores 2 in a box named score. A line can even read the very box it stores into: <code>score = score + 3</code> reads score&#x27;s 2, adds 3 and stores 5 back in the same box.</p>
+<p>The order is always read first, then store. Run <code>total = 1</code>, then <code>total = total + 3</code>, then <code>total = total * 2</code>, and each line reads the latest total: 1, then 1 + 3 = 4, then 4 × 2 = 8. (In code, <code>*</code> means ×.) To ask whether x holds 5, most languages write <code>x == 5</code>, with two equals signs, because a single = already means store.</p>
+<h2>Why a variable isn&#x27;t a spreadsheet cell</h2>
+<p>A spreadsheet cell holding =A1*3 updates whenever A1 changes. A line of code doesn&#x27;t: it reads its boxes once, when it runs. Run <code>count = 4</code>, then <code>total = count * 3</code>, then <code>count = 10</code>, and <code>print(total)</code> shows 12. The line that filled total ran once, while count held 4, and nothing ran it again.</p>
+<p>The same goes for a game that copies score into a high-score box as it starts, while score is 0. If the score climbs to 40 and no other line stores into that box, it still holds 0. To track a high score, the copying line has to run again whenever score beats it.</p>
+<h2>What about lists?</h2>
+<p>With a list, <code>y = x</code> copies a reference to the one list, so both names share it, and changing the list in place shows through both names. Numbers can&#x27;t change in place, so they never surprise you this way: with numbers, <code>y = x</code> always leaves y holding its own copy of the value.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>What a variable really is</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-what-a-variable-really-is&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>If a = 8, then b = a, then a = a + 6, what do a and b hold?</h3><p>a holds 14 and b holds 8. <code>b = a</code> stored a copy of a&#x27;s 8 in b. Then <code>a = a + 6</code> read a&#x27;s 8, added 6 and stored 14 back in a. Nothing stored into b again, so it still holds 8.</p>
+<h3>What does count hold after count = 4, count = count + count, count = count + 3?</h3><p>11. <code>count = count + count</code> reads 4, adds 4 and stores 8. Then <code>count = count + 3</code> reads 8 and stores 11. The box holds just the latest value.</p>
+<h3>Does changing x update y after y = x?</h3><p>Not for numbers. <code>y = x</code> reads the value in x at that moment and stores a copy in y. It doesn&#x27;t tie y to x, so a later store into x leaves y&#x27;s box alone.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../how-functions-pass-values-around/"><span class="tag">Coding</span>Why doesn&#x27;t a function change the variable you pass in?</a></li>
+<li><a href="../why-swapping-needs-a-temporary/"><span class="tag">Coding</span>Why do you need a temporary variable to swap two values?</a></li>
+<li><a href="../what-an-array-actually-stores/"><span class="tag">Coding</span>Why do arrays start at index 0?</a></li>
+<li><a href="../how-a-loop-repeats-work/"><span class="tag">Coding</span>How does a loop work in programming?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

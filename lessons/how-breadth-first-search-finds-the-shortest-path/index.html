@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>How Breadth-First Search Finds the Shortest Path</title>
+<meta name="description" content="Breadth-first search explores a graph ring by ring with a queue, so its first arrival at the goal is a shortest path. Here is why, and where it fails.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/how-breadth-first-search-finds-the-shortest-path/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="How Breadth-First Search Finds the Shortest Path">
+<meta property="og:description" content="Breadth-first search explores a graph ring by ring with a queue, so its first arrival at the goal is a shortest path. Here is why, and where it fails.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/how-breadth-first-search-finds-the-shortest-path/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Breadth-First Search Finds the Shortest Path">
+<meta name="twitter:description" content="Breadth-first search explores a graph ring by ring with a queue, so its first arrival at the goal is a shortest path. Here is why, and where it fails.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/how-breadth-first-search-finds-the-shortest-path/#article","headline":"How does breadth-first search find the shortest path?","name":"How does breadth-first search find the shortest path?","description":"Breadth-first search explores a graph ring by ring with a queue, so its first arrival at the goal is a shortest path. Here is why, and where it fails.","abstract":"Breadth-first search explores in rings: every node one edge from the start, then every node two edges away, and so on. A queue hands back nodes in the order they were found, so earlier rings always finish first, and the first time the search reaches the goal, it has come by a route with the fewest edges.","url":"https://axiomlessons.com/lessons/how-breadth-first-search-finds-the-shortest-path/","mainEntityOfPage":"https://axiomlessons.com/lessons/how-breadth-first-search-finds-the-shortest-path/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"how does breadth first search work, why does bfs find the shortest path, bfs vs dfs, bfs queue python","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/how-breadth-first-search-finds-the-shortest-path/#faq","mainEntity":[{"@type":"Question","name":"How does breadth-first search find the shortest path?","acceptedAnswer":{"@type":"Answer","text":"Breadth-first search explores in rings: every node one edge from the start, then every node two edges away, and so on. A queue hands back nodes in the order they were found, so earlier rings always finish first, and the first time the search reaches the goal, it has come by a route with the fewest edges."}},{"@type":"Question","name":"Does BFS find the fastest route on a road map with driving times?","acceptedAnswer":{"@type":"Answer","text":"Not necessarily. BFS promises the fewest roads, not the fewest minutes, and four quick streets can beat three slow highways. Weighted edges need Dijkstra's algorithm, which always takes the node with the lowest total time so far."}},{"@type":"Question","name":"What is the difference between BFS and DFS?","acceptedAnswer":{"@type":"Answer","text":"BFS takes the oldest node off a queue, so it finishes every ring before the next and its first arrival is a shortest path. DFS takes the newest node off a stack, so it dives down one route first, and its first arrival can come the long way around."}},{"@type":"Question","name":"If BFS first reaches a node in ring 3, how long is the shortest path to it?","acceptedAnswer":{"@type":"Answer","text":"Exactly 3 edges. Rings are explored in order of distance, so if the node were closer, an earlier ring would have reached it, and the route BFS followed has 3 edges."}},{"@type":"Question","name":"How many rings of friends would reach everyone on Earth?","acceptedAnswer":{"@type":"Answer","text":"If everyone had about 100 friends and you ignore shared friends, ring k holds about 100ᵏ people. 100⁴ is 100 million, short of 8 billion, but 100⁵ is 10 billion, so about 5 rings. Real friendships overlap, so real networks take a little longer."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"How does breadth-first search find the shortest path?","item":"https://axiomlessons.com/lessons/how-breadth-first-search-finds-the-shortest-path/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">How does breadth-first search find the shortest path?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>How does breadth-first search find the shortest path?</h1>
+<p class="answer" id="answer">Breadth-first search explores in rings: every node one edge from the start, then every node two edges away, and so on. A queue hands back nodes in the order they were found, so earlier rings always finish first, and the first time the search reaches the goal, it has come by a route with the fewest edges.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="22 4 348.7 191" role="img" aria-labelledby="dg-t"><title id="dg-t">Breadth-first search on a six-node graph, ring by ring</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><text x="200" y="22" text-anchor="middle">queue order: 1, 2, 3, 4, 5, 6</text><line x1="45" y1="95" x2="145" y2="60" stroke="#6A6472" stroke-width="2"/><line x1="45" y1="95" x2="145" y2="135" stroke="#6A6472" stroke-width="2"/><line x1="145" y1="60" x2="245" y2="60" stroke="#6A6472" stroke-width="2"/><line x1="145" y1="135" x2="245" y2="60" stroke="#6A6472" stroke-width="2"/><line x1="145" y1="135" x2="245" y2="135" stroke="#6A6472" stroke-width="2"/><line x1="245" y1="60" x2="345" y2="60" stroke="#6A6472" stroke-width="2"/><circle cx="45" cy="95" r="17" fill="#334BDC" stroke="#302D38"/><text x="45" y="100" text-anchor="middle" font-weight="700" fill="#FFF8ED">1</text><circle cx="145" cy="60" r="17" fill="#F4D66A" stroke="#302D38"/><text x="145" y="65" text-anchor="middle" font-weight="700" fill="#302D38">2</text><circle cx="145" cy="135" r="17" fill="#F4D66A" stroke="#302D38"/><text x="145" y="140" text-anchor="middle" font-weight="700" fill="#302D38">3</text><circle cx="245" cy="60" r="17" fill="#D6C8F0" stroke="#302D38"/><text x="245" y="65" text-anchor="middle" font-weight="700" fill="#302D38">4</text><circle cx="245" cy="135" r="17" fill="#D6C8F0" stroke="#302D38"/><text x="245" y="140" text-anchor="middle" font-weight="700" fill="#302D38">5</text><circle cx="345" cy="60" r="17" fill="#F4AC8C" stroke="#302D38"/><text x="345" y="65" text-anchor="middle" font-weight="700" fill="#302D38">6</text><text x="45" y="186" text-anchor="middle" fill="#6A6472">start</text><text x="145" y="186" text-anchor="middle" fill="#6A6472">1 edge</text><text x="245" y="186" text-anchor="middle" fill="#6A6472">2 edges</text><text x="345" y="186" text-anchor="middle" fill="#6A6472">3 edges</text><line x1="95" y1="40" x2="95" y2="170" stroke="#6A6472" stroke-dasharray="3 4"/><line x1="195" y1="40" x2="195" y2="170" stroke="#6A6472" stroke-dasharray="3 4"/><line x1="295" y1="40" x2="295" y2="170" stroke="#6A6472" stroke-dasharray="3 4"/></g></svg><figcaption>The queue gives the nodes back ring by ring, so the column a node sits in is its fewest edges from the start.</figcaption></figure>
+<h2>A queue explores the graph ring by ring</h2>
+<p>Picture a map of junctions, called nodes, joined by roads, called edges. Breadth-first search, BFS, keeps a queue of nodes it has found but not yet explored. It takes one off the front, looks at its neighbors, and adds any it hasn&#x27;t seen to the back.</p>
+<p>Say node 1 links to 2 and 3. 1 comes off first, then 2 and 3 join the back. 2 joined first, so it leaves first. The nodes come out in rings: 1, then 2 and 3, then 4 and 5, then 6. Each node is marked as seen the moment it is found, so 3&#x27;s neighbor 4 isn&#x27;t added a second time.</p>
+<pre tabindex="0"><code>q = deque([1])
+seen = {1}
+while q:
+    node = q.popleft()
+    print(node)
+    for nb in g[node]:
+        if nb not in seen:
+            seen.add(nb)
+            q.append(nb)</code></pre>
+<h2>Why is the first arrival the shortest?</h2>
+<p>BFS finishes ring 0, then ring 1, then ring 2, in order. Whatever ring d finds joins the back of the queue, so the queue holds nothing but rings d and d + 1. A node k steps away is first reached from ring k − 1, along a shortest path.</p>
+<p>So ring number is distance. If BFS first reaches a target in ring 3, the shortest path is exactly 3 edges: a shorter one would sit in an earlier ring, and earlier rings always finish first. That is why the search can stop the moment the target appears, with no backtracking and no checking other routes afterwards. Rings are counted from wherever the search starts: from node 6 on the same map, node 5 is in ring 3.</p>
+<h2>Finding the way through a maze</h2>
+<p>A maze is a graph too: every open cell is a node joined to its open neighbors. Name cells (row, column) from the top left. Put the start at (4, 0) and the goal at (4, 6), with a wall down column 3 that has doors in rows 0 and 3. BFS never compares routes, yet the rings reach the nearer door first, so the goal&#x27;s first number comes through it: 8 steps. Going around by the far door would take 14.</p>
+<h2>What changes with a stack instead of a queue?</h2>
+<p>The promise comes from the queue. Swap the queue&#x27;s <code>q.pop(0)</code>, or <code>popleft()</code>, for <code>q.pop()</code> and q becomes a stack: the newest cell comes off first. That is a depth-first search, DFS, and it dives down one corridor instead of finishing rings. With the goal in the corner straight above the start, 4 steps up the wall, the queue finds it in ring 4, but the stack&#x27;s first arrival there comes the long way around: 16. On the junction map, a stack visits 1, 3, 5, 4, 6, 2.</p>
+<h2>Where breadth-first search stops working</h2>
+<p>BFS counts edges, not minutes. If the roads carry driving times, it still finds the route with the fewest roads, but four quick streets can beat three slow highways. Weighted edges need Dijkstra&#x27;s algorithm, which swaps the queue for one that always hands back the node with the lowest total time so far.</p>
+<p>On an unweighted graph, each junction is queued once, so the work grows in step with the junctions plus the roads.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>How breadth-first search finds the shortest path</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-how-breadth-first-search-finds-the-shortest-path&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>Does BFS find the fastest route on a road map with driving times?</h3><p>Not necessarily. BFS promises the fewest roads, not the fewest minutes, and four quick streets can beat three slow highways. Weighted edges need Dijkstra&#x27;s algorithm, which always takes the node with the lowest total time so far.</p>
+<h3>What is the difference between BFS and DFS?</h3><p>BFS takes the oldest node off a queue, so it finishes every ring before the next and its first arrival is a shortest path. DFS takes the newest node off a stack, so it dives down one route first, and its first arrival can come the long way around.</p>
+<h3>If BFS first reaches a node in ring 3, how long is the shortest path to it?</h3><p>Exactly 3 edges. Rings are explored in order of distance, so if the node were closer, an earlier ring would have reached it, and the route BFS followed has 3 edges.</p>
+<h3>How many rings of friends would reach everyone on Earth?</h3><p>If everyone had about 100 friends and you ignore shared friends, ring k holds about 100ᵏ people. 100⁴ is 100 million, short of 8 billion, but 100⁵ is 10 billion, so about 5 rings. Real friendships overlap, so real networks take a little longer.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../stacks-vs-queues-rebuilt/"><span class="tag">Coding</span>What is the difference between a stack and a queue?</a></li>
+<li><a href="../how-a-heap-keeps-the-smallest-on-top/"><span class="tag">Coding</span>How does a heap work?</a></li>
+<li><a href="../what-big-o-actually-measures/"><span class="tag">Coding</span>What does Big-O notation actually measure?</a></li>
+<li><a href="../how-recursion-unwinds/"><span class="tag">Coding</span>How does recursion work?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

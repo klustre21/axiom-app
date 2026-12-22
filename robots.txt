@@ -1,0 +1,25 @@
+# axiomlessons.com: every public page may be crawled, including by AI search and answer engines.
+User-agent: *
+Allow: /
+
+# Search and AI crawlers, named so the intent is explicit.
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: DuckAssistBot
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: MistralAI-User
+Allow: /
+
+Sitemap: https://axiomlessons.com/sitemap.xml

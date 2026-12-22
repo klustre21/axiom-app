@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>How Does Recursion Work? | Axiom Lessons</title>
+<meta name="description" content="A recursive function calls itself on smaller problems until a base case answers. Then the stack unwinds. How answers return, and why RecursionError hits.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/how-recursion-unwinds/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="How Does Recursion Work? | Axiom Lessons">
+<meta property="og:description" content="A recursive function calls itself on smaller problems until a base case answers. Then the stack unwinds. How answers return, and why RecursionError hits.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/how-recursion-unwinds/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Does Recursion Work? | Axiom Lessons">
+<meta name="twitter:description" content="A recursive function calls itself on smaller problems until a base case answers. Then the stack unwinds. How answers return, and why RecursionError hits.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/how-recursion-unwinds/#article","headline":"How does recursion work?","name":"How does recursion work?","description":"A recursive function calls itself on smaller problems until a base case answers. Then the stack unwinds. How answers return, and why RecursionError hits.","abstract":"Recursion is a function calling itself on a smaller version of its problem. Each call waits in its own frame on the stack until a base case returns an answer without calling again. Then the stack unwinds: each waiting frame finishes its own work with the answer from below, last call first, and the result comes back out.","url":"https://axiomlessons.com/lessons/how-recursion-unwinds/","mainEntityOfPage":"https://axiomlessons.com/lessons/how-recursion-unwinds/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"how does recursion work, what is a base case in recursion, recursionerror python maximum recursion depth, recursion call stack explained","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/how-recursion-unwinds/#faq","mainEntity":[{"@type":"Question","name":"How does recursion work?","acceptedAnswer":{"@type":"Answer","text":"Recursion is a function calling itself on a smaller version of its problem. Each call waits in its own frame on the stack until a base case returns an answer without calling again. Then the stack unwinds: each waiting frame finishes its own work with the answer from below, last call first, and the result comes back out."}},{"@type":"Question","name":"What is a base case in recursion?","acceptedAnswer":{"@type":"Answer","text":"It is the case a recursive function answers directly, without calling itself again. For count(n), it is n == 0, the solid doll, which returns 0. Every call must move toward it, or the calls never stop."}},{"@type":"Question","name":"What causes RecursionError in Python?","acceptedAnswer":{"@type":"Answer","text":"Calls that never reach a base case. Each waiting call keeps a frame on the stack, and Python stops the stack at about 1,000 frames with RecursionError. It happens when a call hands on the same n, or when the steps jump over the base case, as n − 2 jumps over 0 from 5."}},{"@type":"Question","name":"How does each recursive call keep its own value of n?","acceptedAnswer":{"@type":"Answer","text":"Each call gets its own frame with its own parameter box. While fact(2) runs, the frame of fact(3) waits on the stack with its n = 3 intact, so when fact(2) returns, fact(3) resumes and multiplies by its own 3."}},{"@type":"Question","name":"If show(n) calls show(n − 2) and then prints n, what does show(7) print?","acceptedAnswer":{"@type":"Answer","text":"1, 3, 5, 7. show(7) waits on show(5), which waits on show(3), then show(1), then show(−1), which returns at once. Each print runs after its call returns, so the deepest frame prints first."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"How does recursion work?","item":"https://axiomlessons.com/lessons/how-recursion-unwinds/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">How does recursion work?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>How does recursion work?</h1>
+<p class="answer" id="answer">Recursion is a function calling itself on a smaller version of its problem. Each call waits in its own frame on the stack until a base case returns an answer without calling again. Then the stack unwinds: each waiting frame finishes its own work with the answer from below, last call first, and the result comes back out.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="22.1 12 368.9 219" role="img" aria-labelledby="dg-t"><title id="dg-t">The stack of frames for count(3) and the answers coming back</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><rect x="70" y="18" width="120" height="32" rx="6" fill="#334BDC" stroke="#302D38"/><text x="130" y="39" text-anchor="middle" font-weight="700" fill="#FFF8ED">count(0)</text><text x="206" y="39">returns 0</text><rect x="70" y="58" width="120" height="32" rx="6" fill="#FFF8ED" stroke="#302D38"/><text x="130" y="79" text-anchor="middle" font-weight="700" fill="#302D38">count(1)</text><text x="206" y="79">returns 0 + 1 = 1</text><rect x="70" y="98" width="120" height="32" rx="6" fill="#FFF8ED" stroke="#302D38"/><text x="130" y="119" text-anchor="middle" font-weight="700" fill="#302D38">count(2)</text><text x="206" y="119">returns 1 + 1 = 2</text><rect x="70" y="138" width="120" height="32" rx="6" fill="#FFF8ED" stroke="#302D38"/><text x="130" y="159" text-anchor="middle" font-weight="700" fill="#302D38">count(3)</text><text x="206" y="159">returns 2 + 1 = 3</text><rect x="70" y="178" width="120" height="32" rx="6" fill="#D6C8F0" stroke="#302D38"/><text x="130" y="199" text-anchor="middle" font-weight="700" fill="#302D38">main</text><text x="206" y="199">prints 3</text><line x1="40" y1="200" x2="40" y2="24" stroke="#302D38" stroke-width="1.5"/><path d="M43.9 32.1 L40 24 L36.1 32.1" fill="none" stroke="#302D38" stroke-width="1.5"/><text x="40" y="222" text-anchor="middle" fill="#6A6472">calls</text><line x1="364" y1="24" x2="364" y2="200" stroke="#302D38" stroke-width="1.5"/><path d="M360.1 191.9 L364 200 L367.9 191.9" fill="none" stroke="#302D38" stroke-width="1.5"/><text x="364" y="222" text-anchor="middle" fill="#6A6472">answers</text><text x="130" y="222" text-anchor="middle" fill="#6A6472">the stack</text></g></svg><figcaption>Calls pile up until the base case, count(0), answers; then each waiting frame adds its 1 as the stack unwinds.</figcaption></figure>
+<h2>A function that calls itself</h2>
+<p>To open a set of nesting dolls, you open the outer doll and find a smaller set of nesting dolls inside. You solve the problem by solving a smaller copy of the same problem, and code can do the same with a function that calls itself.</p>
+<p>Here <code>count(n)</code> counts the dolls inside doll n. It calls itself on the next doll in, n − 1, then adds 1. The calls have to stop somewhere: at n == 0, the solid doll with nothing inside, which returns 0 without calling again. That stopping point is the base case. Each call that is still waiting keeps a frame, its own workspace, on a pile called the stack.</p>
+<pre tabindex="0"><code>def count(n):
+    if n == 0:
+        return 0
+    return count(n - 1) + 1</code></pre>
+<h2>Down to the base case, then back up</h2>
+<p>Nothing is added on the way down. Each call waits, and its + 1 runs once the call it made has returned. For <code>count(2)</code>, the calls go down to <code>count(0)</code>, which returns 0. Then <code>count(1)</code> adds 1 to that, and <code>count(2)</code> adds 1 more: 2. The calls go down to the base case and the answers come back up, 0, then 1, then 2.</p>
+<p>Every call that hasn&#x27;t returned keeps its frame. At its deepest moment, <code>count(5)</code> has 6 count frames waiting at once, <code>count(5)</code> down to <code>count(0)</code>, above main&#x27;s frame.</p>
+<h2>Doing the work on the way back</h2>
+<p><code>fact(n)</code> returns n * fact(n − 1), down to <code>fact(1)</code>, which returns 1. <code>fact(3)</code> is the number of ways three dolls can stand in a row. No multiplication happens until the base case has returned its 1; then 2 × 1 = 2 and 3 × 2 = 6 flow back down the stack.</p>
+<p>All three waiting frames call their number n, yet each keeps its own: every call gets its own parameter box in its own frame, and the stack keeps those values intact until the frame resumes. Where the work sits decides the order. If <code>show(n)</code> calls <code>show(n - 2)</code> and then prints n, <code>show(7)</code> prints 1, 3, 5, 7, because the deepest frame prints first as the stack unwinds.</p>
+<pre tabindex="0"><code>def fact(n):
+    if n == 1:
+        return 1
+    return n * fact(n - 1)</code></pre>
+<h2>Why recursion fails: RecursionError</h2>
+<p>Recursion works as long as every call hands on a smaller problem, one step nearer the base case. A call that hands on the same n never gets smaller, and the frames pile up until Python stops them at about 1,000 with RecursionError, and no answer.</p>
+<p>The base case also has to be one every call can reach. If <code>countdown(n)</code> prints n, calls <code>countdown(n - 2)</code>, and stops at n == 0, then <code>countdown(5)</code> goes 5, 3, 1, −1 and jumps right over 0, so it runs until RecursionError. A base case in the wrong place gives a wrong answer instead: stop <code>count</code> at 2, and <code>count(3)</code> returns 1, leaving two dolls uncounted.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>How recursion unwinds</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-how-recursion-unwinds&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>What is a base case in recursion?</h3><p>It is the case a recursive function answers directly, without calling itself again. For count(n), it is n == 0, the solid doll, which returns 0. Every call must move toward it, or the calls never stop.</p>
+<h3>What causes RecursionError in Python?</h3><p>Calls that never reach a base case. Each waiting call keeps a frame on the stack, and Python stops the stack at about 1,000 frames with RecursionError. It happens when a call hands on the same n, or when the steps jump over the base case, as n − 2 jumps over 0 from 5.</p>
+<h3>How does each recursive call keep its own value of n?</h3><p>Each call gets its own frame with its own parameter box. While fact(2) runs, the frame of fact(3) waits on the stack with its n = 3 intact, so when fact(2) returns, fact(3) resumes and multiplies by its own 3.</p>
+<h3>If show(n) calls show(n − 2) and then prints n, what does show(7) print?</h3><p>1, 3, 5, 7. show(7) waits on show(5), which waits on show(3), then show(1), then show(−1), which returns at once. Each print runs after its call returns, so the deepest frame prints first.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../dynamic-programming-remember-dont-redo/"><span class="tag">Coding</span>What is dynamic programming?</a></li>
+<li><a href="../stacks-vs-queues-rebuilt/"><span class="tag">Coding</span>What is the difference between a stack and a queue?</a></li>
+<li><a href="../how-functions-pass-values-around/"><span class="tag">Coding</span>Why doesn&#x27;t a function change the variable you pass in?</a></li>
+<li><a href="../how-a-loop-repeats-work/"><span class="tag">Coding</span>How does a loop work in programming?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

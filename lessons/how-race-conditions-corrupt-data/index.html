@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>What Is a Race Condition? | Axiom Lessons</title>
+<meta name="description" content="A race condition lets two threads read the same value and overwrite each other&#x27;s update. How updates get lost, and how a lock stops it.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/how-race-conditions-corrupt-data/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="What Is a Race Condition? | Axiom Lessons">
+<meta property="og:description" content="A race condition lets two threads read the same value and overwrite each other&#x27;s update. How updates get lost, and how a lock stops it.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/how-race-conditions-corrupt-data/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is a Race Condition? | Axiom Lessons">
+<meta name="twitter:description" content="A race condition lets two threads read the same value and overwrite each other&#x27;s update. How updates get lost, and how a lock stops it.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/how-race-conditions-corrupt-data/#article","headline":"What is a race condition?","name":"What is a race condition?","description":"A race condition lets two threads read the same value and overwrite each other's update. How updates get lost, and how a lock stops it.","abstract":"A race condition is a bug where the result depends on the order in which two threads happen to run. Updating shared data takes three steps, read, change and write, so if another thread writes in the gap, one update is computed from stale data and erases the other. A lock makes the three steps act as one.","url":"https://axiomlessons.com/lessons/how-race-conditions-corrupt-data/","mainEntityOfPage":"https://axiomlessons.com/lessons/how-race-conditions-corrupt-data/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"what is a race condition, race condition example bank account, how does a lock prevent race conditions, lost update threads","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/how-race-conditions-corrupt-data/#faq","mainEntity":[{"@type":"Question","name":"What is a race condition?","acceptedAnswer":{"@type":"Answer","text":"A race condition is a bug where the result depends on the order in which two threads happen to run. Updating shared data takes three steps, read, change and write, so if another thread writes in the gap, one update is computed from stale data and erases the other. A lock makes the three steps act as one."}},{"@type":"Question","name":"What does a lock do in multithreaded code?","acceptedAnswer":{"@type":"Answer","text":"It makes other threads wait until the whole read-modify-write finishes. No other thread can act in the gap between the read and the write, which removes the interleavings that lose updates."}},{"@type":"Question","name":"Two ATMs withdraw $70 and $40 from $200, both reading before either writes. What balance is left?","acceptedAnswer":{"@type":"Answer","text":"$160. Both read 200. A writes 200 − 70 = 130, then B writes its stale 200 − 40 = 160 over it, erasing A's update. $110 left the bank, but just $40 came off the balance."}},{"@type":"Question","name":"Is it enough to put a lock around the write?","acceptedAnswer":{"@type":"Answer","text":"No. If each read sits outside the lock, both threads can still read before either writes, and the second write still erases the first. Of the six possible orders, four still lose a withdrawal. The lock must cover the read and the write."}},{"@type":"Question","name":"Why didn't my tests catch the race condition?","acceptedAnswer":{"@type":"Answer","text":"Races need an unlucky order, so they are rare per update. At a 1% chance per update, 25 test updates show a loss about one time in five. Live code making 1,000 updates an hour almost certainly hits one."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"What is a race condition?","item":"https://axiomlessons.com/lessons/how-race-conditions-corrupt-data/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">What is a race condition?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>What is a race condition?</h1>
+<p class="answer" id="answer">A race condition is a bug where the result depends on the order in which two threads happen to run. Updating shared data takes three steps, read, change and write, so if another thread writes in the gap, one update is computed from stale data and erases the other. A lock makes the three steps act as one.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6.4 402 182.7" role="img" aria-labelledby="dg-t"><title id="dg-t">Two ATMs interleave their reads and writes and lose a withdrawal</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><text x="14" y="62" font-weight="700">ATM A</text><text x="14" y="112" font-weight="700">ATM B</text><line x1="70" y1="42" x2="70" y2="130" stroke="#6A6472"/><line x1="119" y1="34" x2="119" y2="132" stroke="#6A6472" stroke-dasharray="3 4"/><line x1="201" y1="34" x2="201" y2="132" stroke="#6A6472" stroke-dasharray="3 4"/><line x1="283" y1="34" x2="283" y2="132" stroke="#6A6472" stroke-dasharray="3 4"/><line x1="365" y1="34" x2="365" y2="132" stroke="#6A6472" stroke-dasharray="3 4"/><text x="244" y="24" text-anchor="middle" fill="#6A6472">time →</text><rect x="80" y="47" width="78" height="30" rx="6" fill="#F4D66A" stroke="#302D38"/><text x="119" y="67" text-anchor="middle" font-weight="700">read 100</text><rect x="244" y="47" width="78" height="30" rx="6" fill="#D6C8F0" stroke="#302D38"/><text x="283" y="67" text-anchor="middle" font-weight="700">write 50</text><rect x="162" y="97" width="78" height="30" rx="6" fill="#F4D66A" stroke="#302D38"/><text x="201" y="117" text-anchor="middle" font-weight="700">read 100</text><rect x="326" y="97" width="78" height="30" rx="6" fill="#F4AC8C" stroke="#302D38"/><text x="365" y="117" text-anchor="middle" font-weight="700">write 50</text><text x="210" y="160" text-anchor="middle">B's write lands on A's: $100 paid out,</text><text x="210" y="180" text-anchor="middle">balance says $50</text></g></svg><figcaption>Both ATMs read 100 before either writes, so B&#x27;s write of 50 erases A&#x27;s and one $50 withdrawal is lost.</figcaption></figure>
+<h2>Two withdrawals, one recorded</h2>
+<p>Your account holds $100. At the same instant, two ATMs each process a $50 withdrawal. Both read the balance: 100. Both subtract 50. Both write back 50. $100 has left the bank, and your balance says $50.</p>
+<p>No line of code was wrong on its own. The second ATM read the balance before the first one wrote, so its copy was stale, and its write landed on top of the first ATM&#x27;s update and erased it. With $30 and $50 withdrawals from $100 in the same order, the balance should end at 20 but shows 50.</p>
+<h2>One line is really three steps</h2>
+<p>Adding 1 to a counter looks like one action, but the machine reads the counter into a copy, adds 1, and writes it back. Two threads, jobs running at once, A and B, each add 1 to a counter at 0. If A reads, then B reads, then both write, both read 0 and both write 1. Two increments, one recorded.</p>
+<p>The order the steps happen to run in decides the answer. Two reads and two writes can interleave in 6 orders, from AABB to BBAA. 4 of the 6 lose an update: every one where both threads read before either writes. Real timing makes races rarer, never impossible.</p>
+<pre tabindex="0"><code>counter = counter + 1
+# read, add 1, write</code></pre>
+<h2>How a lock stops lost updates</h2>
+<p>You can&#x27;t choose the order at run time, but a lock can. One thread holds it, and any other thread that asks waits until it is handed back. Wrap each read-modify-write in the lock and B waits while A reads, adds and writes; then B reads 1 and writes 2. Hardware does the same job with one atomic instruction.</p>
+<p>The lock has to cover the read and the write. Lock around the write alone and both reads can still come first: four orders, ABAB, ABBA, BAAB and BABA, still lose a withdrawal, because the lock just queues the writes. An ATM withdrawal has five steps, though: PIN, read, check, write and receipt. Lock the read through the write and both withdrawals count, 100 − 30 − 50 = 20, while the PIN and the receipt touch no balance and run outside the lock.</p>
+<pre tabindex="0"><code>with lock:
+    counter = counter + 1</code></pre>
+<h2>Why race conditions pass every test</h2>
+<p>Leave the lock out and the code can still pass every test, because a race needs an unlucky order. Say each update has a 1% chance of colliding. After 25 updates, the chance a loss has already happened is about one in five, which looks safe. After 300 it is 95%. Live code making 1,000 updates an hour stays safe with chance 0.99¹⁰⁰⁰, about 0.004%, so a loss is all but certain, and a busy server makes millions of updates a second. Protect every read-modify-write on shared data: at scale, anything that can interleave eventually will.</p>
+<p class="formula">P(a loss in n updates) = 1 − (1 − p)ⁿ</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>How race conditions corrupt data</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-how-race-conditions-corrupt-data&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>What does a lock do in multithreaded code?</h3><p>It makes other threads wait until the whole read-modify-write finishes. No other thread can act in the gap between the read and the write, which removes the interleavings that lose updates.</p>
+<h3>Two ATMs withdraw $70 and $40 from $200, both reading before either writes. What balance is left?</h3><p>$160. Both read 200. A writes 200 − 70 = 130, then B writes its stale 200 − 40 = 160 over it, erasing A&#x27;s update. $110 left the bank, but just $40 came off the balance.</p>
+<h3>Is it enough to put a lock around the write?</h3><p>No. If each read sits outside the lock, both threads can still read before either writes, and the second write still erases the first. Of the six possible orders, four still lose a withdrawal. The lock must cover the read and the write.</p>
+<h3>Why didn&#x27;t my tests catch the race condition?</h3><p>Races need an unlucky order, so they are rare per update. At a 1% chance per update, 25 test updates show a loss about one time in five. Live code making 1,000 updates an hour almost certainly hits one.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../why-swapping-needs-a-temporary/"><span class="tag">Coding</span>Why do you need a temporary variable to swap two values?</a></li>
+<li><a href="../what-a-variable-really-is/"><span class="tag">Coding</span>What is a variable in programming?</a></li>
+<li><a href="../when-to-add-or-multiply-probabilities/"><span class="tag">Math</span>When do you add probabilities and when do you multiply?</a></li>
+<li><a href="../why-caches-make-code-faster/"><span class="tag">Coding</span>Why does the CPU cache make code faster?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

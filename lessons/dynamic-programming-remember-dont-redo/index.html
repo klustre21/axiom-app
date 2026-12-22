@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>What Is Dynamic Programming? | Axiom Lessons</title>
+<meta name="description" content="Dynamic programming solves each smaller question once and stores the answer. See why recursive Fibonacci is slow and how a table fixes it.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/dynamic-programming-remember-dont-redo/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="What Is Dynamic Programming? | Axiom Lessons">
+<meta property="og:description" content="Dynamic programming solves each smaller question once and stores the answer. See why recursive Fibonacci is slow and how a table fixes it.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/dynamic-programming-remember-dont-redo/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is Dynamic Programming? | Axiom Lessons">
+<meta name="twitter:description" content="Dynamic programming solves each smaller question once and stores the answer. See why recursive Fibonacci is slow and how a table fixes it.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/dynamic-programming-remember-dont-redo/#article","headline":"What is dynamic programming?","name":"What is dynamic programming?","description":"Dynamic programming solves each smaller question once and stores the answer. See why recursive Fibonacci is slow and how a table fixes it.","abstract":"Dynamic programming solves a problem by answering each smaller version of it once, storing the answer, and building bigger answers from stored ones. Plain recursive Fibonacci makes about 40 billion calls for fib(50), yet there are just 51 different questions, so a table filled from the smallest case up needs just 49 additions.","url":"https://axiomlessons.com/lessons/dynamic-programming-remember-dont-redo/","mainEntityOfPage":"https://axiomlessons.com/lessons/dynamic-programming-remember-dont-redo/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"what is dynamic programming, dynamic programming fibonacci, memoization vs tabulation, why is recursive fibonacci slow","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/dynamic-programming-remember-dont-redo/#faq","mainEntity":[{"@type":"Question","name":"What is dynamic programming?","acceptedAnswer":{"@type":"Answer","text":"Dynamic programming solves a problem by answering each smaller version of it once, storing the answer, and building bigger answers from stored ones. Plain recursive Fibonacci makes about 40 billion calls for fib(50), yet there are just 51 different questions, so a table filled from the smallest case up needs just 49 additions."}},{"@type":"Question","name":"How many calls does recursive fib(4) make?","acceptedAnswer":{"@type":"Answer","text":"Nine, counting the first call. They ask just five different questions, fib(0) to fib(4), so four of the calls redo work already done: fib(2) is worked out twice and fib(1) three times."}},{"@type":"Question","name":"What is the difference between a memo and a table?","acceptedAnswer":{"@type":"Answer","text":"Both store each answer once. A memo keeps the recursive function and adds a dictionary that saves each answer the first time it is worked out, so a repeat question becomes a lookup. A table drops the recursion and fills answers from the smallest case up, each entry built from ones already stored."}},{"@type":"Question","name":"Why does the greedy method give the wrong change?","acceptedAnswer":{"@type":"Answer","text":"Greedy takes the biggest coin that fits and never looks back. With 10¢, 7¢ and 1¢ coins and 14¢ to pay, it takes 10¢ and then four 1¢ coins, five in all. A table of the fewest coins for every smaller amount tries every coin and finds two: 7¢ + 7¢."}},{"@type":"Question","name":"How many additions does the table need to find fib(50)?","acceptedAnswer":{"@type":"Answer","text":"49. f[0] and f[1] are given, and f[2] to f[50] each take one addition. The table asks each question once, so its work grows in step with n."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"What is dynamic programming?","item":"https://axiomlessons.com/lessons/dynamic-programming-remember-dont-redo/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">What is dynamic programming?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>What is dynamic programming?</h1>
+<p class="answer" id="answer">Dynamic programming solves a problem by answering each smaller version of it once, storing the answer, and building bigger answers from stored ones. Plain recursive Fibonacci makes about 40 billion calls for fib(50), yet there are just 51 different questions, so a table filled from the smallest case up needs just 49 additions.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="2 3 399.6 228.2" role="img" aria-labelledby="dg-t"><title id="dg-t">Call tree of recursive fib(4)</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><line x1="210" y1="35" x2="120" y2="64" stroke="#6A6472" stroke-width="1.5"/><line x1="210" y1="35" x2="310" y2="64" stroke="#6A6472" stroke-width="1.5"/><line x1="120" y1="90" x2="70" y2="119" stroke="#6A6472" stroke-width="1.5"/><line x1="120" y1="90" x2="170" y2="119" stroke="#6A6472" stroke-width="1.5"/><line x1="310" y1="90" x2="270" y2="119" stroke="#6A6472" stroke-width="1.5"/><line x1="310" y1="90" x2="350" y2="119" stroke="#6A6472" stroke-width="1.5"/><line x1="70" y1="145" x2="38" y2="174" stroke="#6A6472" stroke-width="1.5"/><line x1="70" y1="145" x2="105" y2="174" stroke="#6A6472" stroke-width="1.5"/><rect x="180" y="9" width="60" height="26" rx="6" fill="#334BDC" stroke="#302D38"/><text x="210" y="27" text-anchor="middle" fill="#FFF8ED">fib(4)</text><rect x="90" y="64" width="60" height="26" rx="6" fill="#FFF8ED" stroke="#302D38"/><text x="120" y="82" text-anchor="middle" fill="#302D38">fib(3)</text><rect x="280" y="64" width="60" height="26" rx="6" fill="#F4AC8C" stroke="#302D38"/><text x="310" y="82" text-anchor="middle" fill="#302D38">fib(2)</text><rect x="40" y="119" width="60" height="26" rx="6" fill="#F4AC8C" stroke="#302D38"/><text x="70" y="137" text-anchor="middle" fill="#302D38">fib(2)</text><rect x="140" y="119" width="60" height="26" rx="6" fill="#F4D66A" stroke="#302D38"/><text x="170" y="137" text-anchor="middle" fill="#302D38">fib(1)</text><rect x="240" y="119" width="60" height="26" rx="6" fill="#F4D66A" stroke="#302D38"/><text x="270" y="137" text-anchor="middle" fill="#302D38">fib(1)</text><rect x="320" y="119" width="60" height="26" rx="6" fill="#FFF8ED" stroke="#302D38"/><text x="350" y="137" text-anchor="middle" fill="#302D38">fib(0)</text><rect x="8" y="174" width="60" height="26" rx="6" fill="#F4D66A" stroke="#302D38"/><text x="38" y="192" text-anchor="middle" fill="#302D38">fib(1)</text><rect x="75" y="174" width="60" height="26" rx="6" fill="#FFF8ED" stroke="#302D38"/><text x="105" y="192" text-anchor="middle" fill="#302D38">fib(0)</text><rect x="190" y="176" width="16" height="16" rx="3" fill="#F4AC8C" stroke="#302D38"/><text x="212" y="189">fib(2): twice</text><rect x="300" y="176" width="16" height="16" rx="3" fill="#F4D66A" stroke="#302D38"/><text x="322" y="189">fib(1): 3 times</text><text x="210" y="222" text-anchor="middle">9 calls for 5 different questions</text></g></svg><figcaption>fib(2) appears twice and fib(1) three times: the same questions asked again, which is the waste dynamic programming removes.</figcaption></figure>
+<h2>Why recursive Fibonacci is so slow</h2>
+<p>Each Fibonacci number is the sum of the two before it: 0, 1, 1, 2, 3, 5, 8. The textbook recursive function follows that rule word for word: fib(n) calls fib(n − 1) and fib(n − 2), and each of those calls makes two more, down to fib(1) or fib(0).</p>
+<p>Trace fib(4). It needs fib(3) and fib(2), and fib(3) asks for fib(2) again. That is 9 calls in all, the first one included, for five different questions, fib(0) to fib(4). fib(2) is worked out twice and fib(1) three times. The repeats snowball: fib(8) takes 67 calls, and fib(50) takes about 40 billion, minutes to hours of computing. Nothing is wrong with the math; the slow version keeps answering questions it has already answered.</p>
+<p class="formula">fib(k) = fib(k − 1) + fib(k − 2)</p>
+<h2>Remember each answer instead of redoing it</h2>
+<p>Each question fib(50) asks is a subproblem: a smaller copy of the same question, like fib(48). The different ones run from fib(50) down to fib(0), so there are 51 of them. Billions of calls, 51 distinct questions: the naive version answers fib(2) nearly eight billion times.</p>
+<p>Dynamic programming answers each subproblem once and writes the answer down. One way keeps the recursion and adds a memo, a dictionary that stores each answer the first time it is worked out. Another fills a table f from the smallest case up: f[0] = 0 and f[1] = 1 are given, and every later entry is built from two already stored. f[8] = f[7] + f[6] = 13 + 8 = 21, after seven additions. For fib(50), f[2] to f[50] take one addition each, 49 in all. The table&#x27;s work grows in step with n, while the recursion&#x27;s calls multiply about 1.6 times with each step.</p>
+<h2>Keep just the last two answers</h2>
+<p>Each entry reads just the two before it, so two values are enough. a holds the older answer and b the newer, and each pass of a loop slides them on. Starting from 0 and 1, five passes leave a and b at 5 and 8, so b holds fib(6). Older numbers are forgotten, and the memory never grows.</p>
+<pre tabindex="0"><code>a, b = 0, 1
+i = 0
+while i &lt; 5:
+    a, b = b, a + b
+    i = i + 1
+print(b)  # 8</code></pre>
+<h2>Why grabbing the biggest coin can fail</h2>
+<p>Storing answers also beats guessing. Say a till holds 4¢, 3¢ and 1¢ coins and owes 6¢ in change. A greedy rule grabs the biggest coin that fits, 4¢, then 1¢ and 1¢: three coins. It committed to 4¢ and never compared.</p>
+<p>A table does compare. Store the fewest coins for every amount from 0¢ up, starting with 0 coins for 0¢. For each amount, try every coin: one coin plus the stored answer for what is left. For 6¢, a 3¢ coin leaves 3¢, which takes one coin, so the answer is two coins, 3¢ and 3¢. With 10¢, 7¢ and 1¢ coins and 14¢ to make, greedy takes 10¢ and then four 1¢ coins, five in all, while the table finds 7¢ + 7¢.</p>
+<h2>Counting routes with the same recipe</h2>
+<p>Walk across a 3 by 3 block of streets, corner to far corner, moving right or down. The routes to any corner are the routes to the corner above plus the routes to the corner on its left, because your last move comes from one or the other, never both. Fill the corners from the start and the far corner gets 10 + 10 = 20. A 2 by 2 block gives 3 + 3 = 6. Climbing 5 steps 1 or 2 at a time follows the same table as fib: 8 ways.</p>
+<p class="formula">g[r][c] = g[r − 1][c] + g[r][c − 1]</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>Dynamic programming: remember, don&#x27;t redo</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-dynamic-programming-remember-dont-redo&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>How many calls does recursive fib(4) make?</h3><p>Nine, counting the first call. They ask just five different questions, fib(0) to fib(4), so four of the calls redo work already done: fib(2) is worked out twice and fib(1) three times.</p>
+<h3>What is the difference between a memo and a table?</h3><p>Both store each answer once. A memo keeps the recursive function and adds a dictionary that saves each answer the first time it is worked out, so a repeat question becomes a lookup. A table drops the recursion and fills answers from the smallest case up, each entry built from ones already stored.</p>
+<h3>Why does the greedy method give the wrong change?</h3><p>Greedy takes the biggest coin that fits and never looks back. With 10¢, 7¢ and 1¢ coins and 14¢ to pay, it takes 10¢ and then four 1¢ coins, five in all. A table of the fewest coins for every smaller amount tries every coin and finds two: 7¢ + 7¢.</p>
+<h3>How many additions does the table need to find fib(50)?</h3><p>49. f[0] and f[1] are given, and f[2] to f[50] each take one addition. The table asks each question once, so its work grows in step with n.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../how-recursion-unwinds/"><span class="tag">Coding</span>How does recursion work?</a></li>
+<li><a href="../what-big-o-actually-measures/"><span class="tag">Coding</span>What does Big-O notation actually measure?</a></li>
+<li><a href="../how-a-loop-repeats-work/"><span class="tag">Coding</span>How does a loop work in programming?</a></li>
+<li><a href="../why-compound-growth-explodes/"><span class="tag">Math</span>Why does compound interest grow so fast?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

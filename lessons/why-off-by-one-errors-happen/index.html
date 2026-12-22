@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>Why Do Off-by-One Errors Happen? | Axiom Lessons</title>
+<meta name="description" content="Off-by-one errors come from mixing up items and gaps, or whether an end is included. The fence post problem, range(a, b) and i &lt; n.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/why-off-by-one-errors-happen/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="Why Do Off-by-One Errors Happen? | Axiom Lessons">
+<meta property="og:description" content="Off-by-one errors come from mixing up items and gaps, or whether an end is included. The fence post problem, range(a, b) and i &lt; n.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/why-off-by-one-errors-happen/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why Do Off-by-One Errors Happen? | Axiom Lessons">
+<meta name="twitter:description" content="Off-by-one errors come from mixing up items and gaps, or whether an end is included. The fence post problem, range(a, b) and i &lt; n.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/why-off-by-one-errors-happen/#article","headline":"What is an off-by-one error, and why does it happen?","name":"What is an off-by-one error, and why does it happen?","description":"Off-by-one errors come from mixing up items and gaps, or whether an end is included. The fence post problem, range(a, b) and i < n.","abstract":"An off-by-one error is a count that comes out wrong by exactly one, too many or too few. It happens for two honest reasons: mixing up items with the gaps between them, and not settling whether the end is included. A 100 m fence with a post every 10 m has 10 gaps but needs 11 posts.","url":"https://axiomlessons.com/lessons/why-off-by-one-errors-happen/","mainEntityOfPage":"https://axiomlessons.com/lessons/why-off-by-one-errors-happen/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"what is an off-by-one error, fence post problem, why does range stop before the end, off by one error in loops","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/why-off-by-one-errors-happen/#faq","mainEntity":[{"@type":"Question","name":"What is an off-by-one error, and why does it happen?","acceptedAnswer":{"@type":"Answer","text":"An off-by-one error is a count that comes out wrong by exactly one, too many or too few. It happens for two honest reasons: mixing up items with the gaps between them, and not settling whether the end is included. A 100 m fence with a post every 10 m has 10 gaps but needs 11 posts."}},{"@type":"Question","name":"How many times does for i in range(5, 13) run?","acceptedAnswer":{"@type":"Answer","text":"8 times. range(a, b) includes a and stops before b, so it runs b − a = 13 − 5 = 8 times, for 5 through 12."}},{"@type":"Question","name":"Which loop test visits every index of a list of n items?","acceptedAnswer":{"@type":"Answer","text":"while i < n, starting at i = 0. Indexes run from 0 to n − 1, and i < n admits exactly those. while i <= n reaches for index n, which doesn't exist."}},{"@type":"Question","name":"How many posts does a 60 m fence need with a post every 12 m?","acceptedAnswer":{"@type":"Answer","text":"6, with a post at both ends. 60 ÷ 12 counts the gaps: 5. Posts sit at both ends of every gap, so there is one more post than gaps."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"What is an off-by-one error, and why does it happen?","item":"https://axiomlessons.com/lessons/why-off-by-one-errors-happen/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">What is an off-by-one error, and why does it happen?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>What is an off-by-one error, and why does it happen?</h1>
+<p class="answer" id="answer">An off-by-one error is a count that comes out wrong by exactly one, too many or too few. It happens for two honest reasons: mixing up items with the gaps between them, and not settling whether the end is included. A 100 m fence with a post every 10 m has 10 gaps but needs 11 posts.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14.1 12 378.4 139" role="img" aria-labelledby="dg-t"><title id="dg-t">A 100 m fence with a post every 10 m</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><line x1="30" y1="60" x2="370" y2="60" stroke="#6A6472" stroke-width="2"/><rect x="35" y="86" width="24" height="10" rx="3" fill="#D6C8F0"/><rect x="69" y="86" width="24" height="10" rx="3" fill="#D6C8F0"/><rect x="103" y="86" width="24" height="10" rx="3" fill="#D6C8F0"/><rect x="137" y="86" width="24" height="10" rx="3" fill="#D6C8F0"/><rect x="171" y="86" width="24" height="10" rx="3" fill="#D6C8F0"/><rect x="205" y="86" width="24" height="10" rx="3" fill="#D6C8F0"/><rect x="239" y="86" width="24" height="10" rx="3" fill="#D6C8F0"/><rect x="273" y="86" width="24" height="10" rx="3" fill="#D6C8F0"/><rect x="307" y="86" width="24" height="10" rx="3" fill="#D6C8F0"/><rect x="341" y="86" width="24" height="10" rx="3" fill="#D6C8F0"/><rect x="26" y="40" width="8" height="40" fill="#F4D66A" stroke="#302D38"/><rect x="60" y="40" width="8" height="40" fill="#334BDC" stroke="#302D38"/><rect x="94" y="40" width="8" height="40" fill="#334BDC" stroke="#302D38"/><rect x="128" y="40" width="8" height="40" fill="#334BDC" stroke="#302D38"/><rect x="162" y="40" width="8" height="40" fill="#334BDC" stroke="#302D38"/><rect x="196" y="40" width="8" height="40" fill="#334BDC" stroke="#302D38"/><rect x="230" y="40" width="8" height="40" fill="#334BDC" stroke="#302D38"/><rect x="264" y="40" width="8" height="40" fill="#334BDC" stroke="#302D38"/><rect x="298" y="40" width="8" height="40" fill="#334BDC" stroke="#302D38"/><rect x="332" y="40" width="8" height="40" fill="#334BDC" stroke="#302D38"/><rect x="366" y="40" width="8" height="40" fill="#334BDC" stroke="#302D38"/><text x="30" y="30" text-anchor="middle">0 m</text><text x="370" y="30" text-anchor="middle">100 m</text><text x="200" y="120" text-anchor="middle" fill="#302D38">10 gaps of 10 m</text><text x="200" y="142" text-anchor="middle" font-weight="700">11 posts: posts = gaps + 1</text></g></svg><figcaption>Ten gaps of 10 m need 11 posts, because the first post has no gap before it.</figcaption></figure>
+<h2>The fence post problem</h2>
+<p>You&#x27;re building a straight 100 m fence with a post every 10 m, including both ends. How many posts do you buy? Most people say 10. But 100 m ÷ 10 m gives 10 gaps, and posts sit at both ends of every gap. There is one more post than gaps: 11.</p>
+<p>The 10 counts the gaps, the spaces between posts. The posts are the items. The first post has no gap before it, so 10 gaps need 11 posts and 4 gaps need 5. Mix the two up and a count comes out one off. A 60 m fence with a post every 12 m has 5 gaps and 6 posts.</p>
+<p class="formula">posts = gaps + 1</p>
+<h2>Why range(a, b) stops before b</h2>
+<p>Code has the same two counts. A list&#x27;s items are numbered from 0, so a list of four items has indexes 0 to 3. Start at 0 and stop before the length, and you get exactly length passes.</p>
+<p><code>range(a, b)</code> works the same way: a in, b out, b − a items. <code>range(2, 5)</code> gives 2, 3 and 4. <code>range(2, 3)</code> runs once and <code>range(2, 2)</code> never runs. <code>range(0, 5)</code> and <code>range(5, 10)</code> join with no gap and no overlap. So <code>for i in range(5, 13)</code> runs 13 − 5 = 8 times, for 5 through 12.</p>
+<p>The bug hides in the last pass. A loop meant to print 1 to 5 with <code>range(1, 5)</code> stops before 5 and prints just 1 to 4: the classic one-short loop. <code>range(1, 6)</code> stops before 6, so its last number is 5.</p>
+<p class="formula">items = b − a</p>
+<pre tabindex="0"><code>for i in range(1, 6):
+    print(i)  # prints 1 to 5</code></pre>
+<h2>&lt; versus &lt;=, and where the update goes</h2>
+<p>Indexes run from 0 to n − 1, so for a list of n items starting at i = 0, <code>while i &lt; n</code> visits every index exactly once. <code>while i &lt;= n</code> reaches for index n, which doesn&#x27;t exist: an IndexError in Python. For five cells, <code>i &lt; 5</code> is the same test as <code>i &lt;= 4</code>, but <code>i &lt; 5</code> reads better, because 5 is the length.</p>
+<p>Where the loop moves on matters too. Over <code>cells = [4, 5, 6]</code>, reading and printing first and then running <code>i = i + 1</code> prints 4, 5 and 6. Put <code>i = i + 1</code> before the read and the loop skips the 4, prints 5 and 6, then reads <code>cells[3]</code>, past the end. Read, use, then move on.</p>
+<h2>One habit that catches them</h2>
+<p>Off-by-one bugs hide in three places: items versus gaps, an end in or out, and &lt; versus &lt;=. Carelessness has little to do with it. Settle both counts with half-open ranges: <code>range(a, b)</code> has b − a items, and a loop over n items tests <code>i &lt; n</code>. Then check the edge cases, the first pass and the last.</p>
+<p>It works beyond loops. Pages 12 to 16 are five pages, because both ends count as items. A stay from the 3rd to the 7th is four nights, because nights are the gaps between days.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>Why off-by-one errors happen</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-why-off-by-one-errors-happen&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>How many times does for i in range(5, 13) run?</h3><p>8 times. <code>range(a, b)</code> includes a and stops before b, so it runs b − a = 13 − 5 = 8 times, for 5 through 12.</p>
+<h3>Which loop test visits every index of a list of n items?</h3><p><code>while i &lt; n</code>, starting at i = 0. Indexes run from 0 to n − 1, and i &lt; n admits exactly those. <code>while i &lt;= n</code> reaches for index n, which doesn&#x27;t exist.</p>
+<h3>How many posts does a 60 m fence need with a post every 12 m?</h3><p>6, with a post at both ends. 60 ÷ 12 counts the gaps: 5. Posts sit at both ends of every gap, so there is one more post than gaps.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../what-an-array-actually-stores/"><span class="tag">Coding</span>Why do arrays start at index 0?</a></li>
+<li><a href="../how-a-loop-repeats-work/"><span class="tag">Coding</span>How does a loop work in programming?</a></li>
+<li><a href="../why-binary-search-is-fast/"><span class="tag">Coding</span>Why is binary search so fast?</a></li>
+<li><a href="../why-0-1-plus-0-2-isnt-exactly-0-3/"><span class="tag">Coding</span>Why does 0.1 + 0.2 not equal 0.3?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

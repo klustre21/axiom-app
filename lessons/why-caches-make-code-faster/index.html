@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>Why Does the CPU Cache Make Code Faster? | Axiom Lessons</title>
+<meta name="description" content="A cache read takes about 1 ns and a memory read about 100 ns. Why looping over rows beats columns, and why arrays beat linked lists.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/why-caches-make-code-faster/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="Why Does the CPU Cache Make Code Faster? | Axiom Lessons">
+<meta property="og:description" content="A cache read takes about 1 ns and a memory read about 100 ns. Why looping over rows beats columns, and why arrays beat linked lists.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/why-caches-make-code-faster/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why Does the CPU Cache Make Code Faster? | Axiom Lessons">
+<meta name="twitter:description" content="A cache read takes about 1 ns and a memory read about 100 ns. Why looping over rows beats columns, and why arrays beat linked lists.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/why-caches-make-code-faster/#article","headline":"Why does the CPU cache make code faster?","name":"Why does the CPU cache make code faster?","description":"A cache read takes about 1 ns and a memory read about 100 ns. Why looping over rows beats columns, and why arrays beat linked lists.","abstract":"The CPU cache makes code faster because a read from the cache takes about 1 ns, while a read from main memory takes about 100 ns. Each miss loads a whole line of neighboring bytes, so code that walks memory in order reuses those neighbors as fast hits, while code that jumps around waits on memory again and again.","url":"https://axiomlessons.com/lessons/why-caches-make-code-faster/","mainEntityOfPage":"https://axiomlessons.com/lessons/why-caches-make-code-faster/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"why does cache make code faster, cache hit vs cache miss, why is looping over columns slower than rows, cache locality explained","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/why-caches-make-code-faster/#faq","mainEntity":[{"@type":"Question","name":"Why does the CPU cache make code faster?","acceptedAnswer":{"@type":"Answer","text":"The CPU cache makes code faster because a read from the cache takes about 1 ns, while a read from main memory takes about 100 ns. Each miss loads a whole line of neighboring bytes, so code that walks memory in order reuses those neighbors as fast hits, while code that jumps around waits on memory again and again."}},{"@type":"Question","name":"A cache holds 3 lines and throws out the oldest. Reading lines 1, 2, 3, 4, then 1 again, how many hit?","acceptedAnswer":{"@type":"Answer","text":"None. The first four are new lines, so four misses. Line 4 threw out the oldest, line 1, so the fifth read misses too. Reading line 1 again before line 4 would have hit."}},{"@type":"Question","name":"What is the average read time at a 98% cache hit rate?","acceptedAnswer":{"@type":"Answer","text":"About 3 ns, if hits cost 1 ns and misses 100 ns: 0.98 × 1 + 0.02 × 100 = 0.98 + 2 ≈ 3 ns. Two misses in 100 triple the average read."}},{"@type":"Question","name":"How many times slower is a memory read than a cache read?","acceptedAnswer":{"@type":"Answer","text":"About 100 times: a cache read takes about 1 ns and a memory read about 100 ns, so each miss stalls the CPU as long as 100 hits."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"Why does the CPU cache make code faster?","item":"https://axiomlessons.com/lessons/why-caches-make-code-faster/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">Why does the CPU cache make code faster?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>Why does the CPU cache make code faster?</h1>
+<p class="answer" id="answer">The CPU cache makes code faster because a read from the cache takes about 1 ns, while a read from main memory takes about 100 ns. Each miss loads a whole line of neighboring bytes, so code that walks memory in order reuses those neighbors as fast hits, while code that jumps around waits on memory again and again.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 2 354 217" role="img" aria-labelledby="dg-t"><title id="dg-t">Cache hits and misses summing a 4 by 3 grid two ways</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><text x="86" y="20" text-anchor="middle" font-weight="700">Row by row</text><rect x="20" y="32" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="42" y="54" text-anchor="middle">miss</text><rect x="64" y="32" width="44" height="34" fill="#FFF8ED" stroke="#302D38"/><text x="86" y="54" text-anchor="middle">hit</text><rect x="108" y="32" width="44" height="34" fill="#FFF8ED" stroke="#302D38"/><text x="130" y="54" text-anchor="middle">hit</text><rect x="20" y="66" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="42" y="88" text-anchor="middle">miss</text><rect x="64" y="66" width="44" height="34" fill="#FFF8ED" stroke="#302D38"/><text x="86" y="88" text-anchor="middle">hit</text><rect x="108" y="66" width="44" height="34" fill="#FFF8ED" stroke="#302D38"/><text x="130" y="88" text-anchor="middle">hit</text><rect x="20" y="100" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="42" y="122" text-anchor="middle">miss</text><rect x="64" y="100" width="44" height="34" fill="#FFF8ED" stroke="#302D38"/><text x="86" y="122" text-anchor="middle">hit</text><rect x="108" y="100" width="44" height="34" fill="#FFF8ED" stroke="#302D38"/><text x="130" y="122" text-anchor="middle">hit</text><rect x="20" y="134" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="42" y="156" text-anchor="middle">miss</text><rect x="64" y="134" width="44" height="34" fill="#FFF8ED" stroke="#302D38"/><text x="86" y="156" text-anchor="middle">hit</text><rect x="108" y="134" width="44" height="34" fill="#FFF8ED" stroke="#302D38"/><text x="130" y="156" text-anchor="middle">hit</text><text x="86" y="190" text-anchor="middle">4 misses, 8 hits</text><text x="296" y="20" text-anchor="middle" font-weight="700">Column by column</text><rect x="230" y="32" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="252" y="54" text-anchor="middle">miss</text><rect x="274" y="32" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="296" y="54" text-anchor="middle">miss</text><rect x="318" y="32" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="340" y="54" text-anchor="middle">miss</text><rect x="230" y="66" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="252" y="88" text-anchor="middle">miss</text><rect x="274" y="66" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="296" y="88" text-anchor="middle">miss</text><rect x="318" y="66" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="340" y="88" text-anchor="middle">miss</text><rect x="230" y="100" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="252" y="122" text-anchor="middle">miss</text><rect x="274" y="100" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="296" y="122" text-anchor="middle">miss</text><rect x="318" y="100" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="340" y="122" text-anchor="middle">miss</text><rect x="230" y="134" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="252" y="156" text-anchor="middle">miss</text><rect x="274" y="134" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="296" y="156" text-anchor="middle">miss</text><rect x="318" y="134" width="44" height="34" fill="#F4AC8C" stroke="#302D38"/><text x="340" y="156" text-anchor="middle">miss</text><text x="296" y="190" text-anchor="middle">12 misses</text><text x="200" y="210" text-anchor="middle" fill="#6A6472">each row is one cache line; the cache holds 3 lines</text></g></svg><figcaption>Row order reuses each loaded line; column order needs each line again just after the 3-line cache threw it out.</figcaption></figure>
+<h2>Same work, ten times slower</h2>
+<p>Write two loops that add up every number in the same big grid. One goes row by row; the other goes column by column. Same numbers, same additions, the same work on paper. Yet on a real machine the column loop can be ten times slower. The time goes to waiting.</p>
+<p>Reads don&#x27;t all cost the same. The cache is a small, fast memory right beside the CPU, and main memory sits far across the board. A cache read takes about 1 ns and a memory read about 100 ns, so one trip to memory lasts as long as a hundred to the cache. And a miss doesn&#x27;t fetch one number: it fetches a whole line, typically 64 neighboring bytes.</p>
+<h2>Why row order hits and column order misses</h2>
+<p>A grid is stored row after row, so here a row fills one cache line. Walk a 4 by 3 grid row by row and each row&#x27;s first read misses and loads the line; the next two reads in that row hit. That&#x27;s 4 misses and 8 hits.</p>
+<p>Walk it down a column instead and each read jumps a whole row: lines 1, 2, 3, then 4. Say the cache holds 3 lines and throws out the oldest when full, like a queue. Line 4 arrives and line 1 is thrown out, just before the next column needs it again. Loading line 1 throws out line 2, which the next read needs. The cache always holds the wrong 3 lines, so all 12 reads miss.</p>
+<p>The average read time shows the cost: 4 misses and 8 hits is 400 + 8 = 408 ns over 12 reads, 34 ns a read. Column order pays 100 ns every read, about three times slower even on this tiny grid, and more on a wide one.</p>
+<p class="formula">average read = (hits × hit time + misses × miss time) ÷ reads</p>
+<h2>How much do a few misses cost?</h2>
+<p>At 1 ns a hit and 100 ns a miss, the average read is a straight line in h, the share of reads that hit: 1·h + 100·(1 − h) = 100 − 99h. Every percent of hit rate saves about a nanosecond a read. Even a 98% hit rate gives 0.98 × 1 + 0.02 × 100 ≈ 3 ns: just 2 misses in 100 triple the average read.</p>
+<p>With bigger lines the savings grow. A 1,000 by 1,000 grid with 16 numbers to a cache line, summed row by row, misses once every 16 reads: 1,000,000 ÷ 16 = 62,500 misses. Column order would miss on nearly every read.</p>
+<p class="formula">average read = 100 − 99h ns</p>
+<h2>Why arrays beat linked lists</h2>
+<p>Adding up a million numbers in an array and in a <a href="../how-a-linked-list-chains-its-items/">linked list</a> are both O(n), yet the array finishes first by a wide margin. Its numbers sit side by side, so each miss brings the next 15 along. A list&#x27;s nodes are scattered wherever they were allocated, so nearly every step is a fresh miss.</p>
+<p>Big-O counts operations, not waits, so the same additions can run ten times faster by waiting less. Lay out data so the next thing you need sits right next to the last: arrays over lists, rows before columns.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>Why caches make code 100× faster</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-why-caches-make-code-faster&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>A cache holds 3 lines and throws out the oldest. Reading lines 1, 2, 3, 4, then 1 again, how many hit?</h3><p>None. The first four are new lines, so four misses. Line 4 threw out the oldest, line 1, so the fifth read misses too. Reading line 1 again before line 4 would have hit.</p>
+<h3>What is the average read time at a 98% cache hit rate?</h3><p>About 3 ns, if hits cost 1 ns and misses 100 ns: 0.98 × 1 + 0.02 × 100 = 0.98 + 2 ≈ 3 ns. Two misses in 100 triple the average read.</p>
+<h3>How many times slower is a memory read than a cache read?</h3><p>About 100 times: a cache read takes about 1 ns and a memory read about 100 ns, so each miss stalls the CPU as long as 100 hits.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../what-an-array-actually-stores/"><span class="tag">Coding</span>Why do arrays start at index 0?</a></li>
+<li><a href="../how-a-linked-list-chains-its-items/"><span class="tag">Coding</span>How does a linked list work?</a></li>
+<li><a href="../what-big-o-actually-measures/"><span class="tag">Coding</span>What does Big-O notation actually measure?</a></li>
+<li><a href="../dynamic-programming-remember-dont-redo/"><span class="tag">Coding</span>What is dynamic programming?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

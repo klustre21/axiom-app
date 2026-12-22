@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>How Does a Heap Work? | Axiom Lessons</title>
+<meta name="description" content="A heap keeps the smallest item at the top of a tree stored in a list. How sift-up and sift-down keep it fast without ever sorting everything.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/how-a-heap-keeps-the-smallest-on-top/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="How Does a Heap Work? | Axiom Lessons">
+<meta property="og:description" content="A heap keeps the smallest item at the top of a tree stored in a list. How sift-up and sift-down keep it fast without ever sorting everything.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/how-a-heap-keeps-the-smallest-on-top/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Does a Heap Work? | Axiom Lessons">
+<meta name="twitter:description" content="A heap keeps the smallest item at the top of a tree stored in a list. How sift-up and sift-down keep it fast without ever sorting everything.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/how-a-heap-keeps-the-smallest-on-top/#article","headline":"How does a heap work?","name":"How does a heap work?","description":"A heap keeps the smallest item at the top of a tree stored in a list. How sift-up and sift-down keep it fast without ever sorting everything.","abstract":"A heap keeps one rule: every parent is no bigger than its children, so the smallest item always sits at the root. The tree is stored in a list, level by level. Adding an item sifts it up and removing the top sifts the last item down, each along one path about log₂ n levels long.","url":"https://axiomlessons.com/lessons/how-a-heap-keeps-the-smallest-on-top/","mainEntityOfPage":"https://axiomlessons.com/lessons/how-a-heap-keeps-the-smallest-on-top/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"how does a heap work, min heap sift up sift down, heap parent index formula, priority queue heap","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/how-a-heap-keeps-the-smallest-on-top/#faq","mainEntity":[{"@type":"Question","name":"How does a heap work?","acceptedAnswer":{"@type":"Answer","text":"A heap keeps one rule: every parent is no bigger than its children, so the smallest item always sits at the root. The tree is stored in a list, level by level. Adding an item sifts it up and removing the top sifts the last item down, each along one path about log₂ n levels long."}},{"@type":"Question","name":"Is a heap a sorted list?","acceptedAnswer":{"@type":"Answer","text":"No. A heap such as [1, 3, 2, 7, 4, 9, 5] keeps the smallest at the root, and every parent is no bigger than its children, but the rest is not in order. That partial order is enough to find the smallest in one step."}},{"@type":"Question","name":"Where is the parent of index 13 in a heap stored as a list?","acceptedAnswer":{"@type":"Answer","text":"At index 6. The parent of i is (i − 1) // 2, so 12 // 2 = 6. Check it the other way: index 6's children sit at 2 × 6 + 1 = 13 and 14."}},{"@type":"Question","name":"How many swaps does adding one item to a heap of a million take?","acceptedAnswer":{"@type":"Answer","text":"At most about 20. A tree filled level by level doubles its width at each level, so a million items fit in about 20 levels, and the new item climbs at most one level per swap."}},{"@type":"Question","name":"Why does sift-down swap with the smaller child?","acceptedAnswer":{"@type":"Answer","text":"Because the child that moves up becomes the parent of the other one. Swap a 9 at the root with the smaller child, 2, and the 2 sits over the 3 and the 9. Swap with the 3 instead and the 3 ends up over the 2, breaking the rule."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"How does a heap work?","item":"https://axiomlessons.com/lessons/how-a-heap-keeps-the-smallest-on-top/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">How does a heap work?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>How does a heap work?</h1>
+<p class="answer" id="answer">A heap keeps one rule: every parent is no bigger than its children, so the smallest item always sits at the root. The tree is stored in a list, level by level. Adding an item sifts it up and removing the top sifts the last item down, each along one path about log₂ n levels long.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 0 332.6 224" role="img" aria-labelledby="dg-t"><title id="dg-t">The heap [1, 2, 3, 8, 5] as a tree and as a list</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><line x1="200" y1="28" x2="130" y2="80" stroke="#6A6472" stroke-width="1.5"/><line x1="200" y1="28" x2="270" y2="80" stroke="#6A6472" stroke-width="1.5"/><line x1="130" y1="80" x2="85" y2="132" stroke="#6A6472" stroke-width="1.5"/><line x1="130" y1="80" x2="175" y2="132" stroke="#6A6472" stroke-width="1.5"/><circle cx="200" cy="28" r="18" fill="#334BDC" stroke="#302D38"/><text x="200" y="33" text-anchor="middle" font-weight="700" fill="#FFF8ED">1</text><text x="224" y="16" fill="#6A6472" font-size="12">[0]</text><circle cx="130" cy="80" r="18" fill="#FFF8ED" stroke="#302D38"/><text x="130" y="85" text-anchor="middle" font-weight="700" fill="#302D38">2</text><text x="154" y="68" fill="#6A6472" font-size="12">[1]</text><circle cx="270" cy="80" r="18" fill="#FFF8ED" stroke="#302D38"/><text x="270" y="85" text-anchor="middle" font-weight="700" fill="#302D38">3</text><text x="294" y="68" fill="#6A6472" font-size="12">[2]</text><circle cx="85" cy="132" r="18" fill="#FFF8ED" stroke="#302D38"/><text x="85" y="137" text-anchor="middle" font-weight="700" fill="#302D38">8</text><text x="109" y="120" fill="#6A6472" font-size="12">[3]</text><circle cx="175" cy="132" r="18" fill="#FFF8ED" stroke="#302D38"/><text x="175" y="137" text-anchor="middle" font-weight="700" fill="#302D38">5</text><text x="199" y="120" fill="#6A6472" font-size="12">[4]</text><text x="20" y="190" fill="#6A6472">list</text><rect x="100" y="170" width="44" height="30" fill="#334BDC" stroke="#302D38"/><text x="122" y="190" text-anchor="middle" font-weight="700" fill="#FFF8ED">1</text><text x="122" y="216" text-anchor="middle" fill="#6A6472" font-size="12">0</text><rect x="144" y="170" width="44" height="30" fill="#FFF8ED" stroke="#302D38"/><text x="166" y="190" text-anchor="middle" font-weight="700" fill="#302D38">2</text><text x="166" y="216" text-anchor="middle" fill="#6A6472" font-size="12">1</text><rect x="188" y="170" width="44" height="30" fill="#FFF8ED" stroke="#302D38"/><text x="210" y="190" text-anchor="middle" font-weight="700" fill="#302D38">3</text><text x="210" y="216" text-anchor="middle" fill="#6A6472" font-size="12">2</text><rect x="232" y="170" width="44" height="30" fill="#FFF8ED" stroke="#302D38"/><text x="254" y="190" text-anchor="middle" font-weight="700" fill="#302D38">8</text><text x="254" y="216" text-anchor="middle" fill="#6A6472" font-size="12">3</text><rect x="276" y="170" width="44" height="30" fill="#FFF8ED" stroke="#302D38"/><text x="298" y="190" text-anchor="middle" font-weight="700" fill="#302D38">5</text><text x="298" y="216" text-anchor="middle" fill="#6A6472" font-size="12">4</text><text x="270" y="128" font-size="12" fill="#302D38"><tspan x="270" dy="0">every parent is</tspan><tspan x="270" dy="16">no bigger than</tspan><tspan x="270" dy="16">its children</tspan></text></g></svg><figcaption>The tree is stored level by level in a list: the children of index i are at 2 × i + 1 and the next index, and the smallest is always at index 0.</figcaption></figure>
+<h2>The most urgent item, without sorting</h2>
+<p>Imagine you run an emergency room. You must always treat the most urgent patient next, while new patients arrive every few minutes, and re-sorting the whole waiting list after every arrival would be far too slow. Schedulers and network routers face the same problem millions of times a second.</p>
+<p>A heap solves it. Smaller means more urgent: <code>heappush</code> adds an item and <code>heappop</code> takes the smallest. Push 5, 8 and 3, then a 1 arrives and is treated at once. A 4 arrives, and the next pop takes the 3, even though the 4 came later and the 5 waited longer. A heap gives back the smallest it holds at that moment, not the oldest or the newest.</p>
+<pre tabindex="0"><code>h = []
+for u in [5, 8, 3, 1]:
+    heappush(h, u)
+print(heappop(h))  # prints 1
+heappush(h, 4)
+print(heappop(h))  # prints 3</code></pre>
+<h2>One rule, one list</h2>
+<p>The whole trick is one rule: every parent is no bigger than its children, so the root always holds the smallest. The tree needs no pointers. It lives in a list, level by level: the root at index 0, its children at 1 and 2, the next level at 3 to 6, left to right. Each level is twice as wide as the one above, so the left child of index i sits at 2 × i + 1, and the parent of i sits at (i − 1) // 2, where // divides and drops the remainder. The parent of index 13 is 12 // 2 = 6, and index 6&#x27;s children are 13 and 14.</p>
+<p class="formula">parent(i) = (i − 1) // 2</p>
+<h2>Adding an item: sift up</h2>
+<p>A new item goes at the end of the list, then climbs. Take the heap [2, 5, 3, 8] and add a 1. It lands at index 4, and its parent, at (4 − 1) // 2 = 1, is the 5, which is bigger, so they swap. Now the 1 sits under the 2, still out of order, so it swaps again and reaches the root. The loop stops the moment the rule holds. The result is [1, 2, 3, 8, 5]: two swaps along one path, and the 3 and the 8 were never touched.</p>
+<h2>Removing the top: sift down</h2>
+<p>Taking the smallest removes the root and leaves a hole. The last item moves into it, then sinks, swapping with its smaller child until the rule holds again. It has to be the smaller child: put a 9 at the root over a 2 and a 3, and swapping with the 3 would leave the 3 above the 2. Pop the heap [1, 3, 2, 7, 4, 9, 5] and the 5 moves to the root, swaps with the 2, and stops: [2, 3, 5, 7, 4, 9].</p>
+<h2>Why a heap stays fast</h2>
+<p>Each level doubles in width, so a million items fit in about 20 levels, since 2²⁰ ≈ 1,048,576. Adding or removing an item moves along one path, so it takes at most about 20 swaps, never a pass over the whole list, and peeking at the top takes one step.</p>
+<p>The price is that the heap promises its top and nothing else. If your phone kept its alarms in a heap ordered by ring time, the next alarm would be one look away, but the last alarm would sit at some leaf and the order of the rest would never be kept. Leaving the rest unsorted is exactly why a heap is fast.</p>
+<p class="formula">most swaps ≈ log₂ n</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>How a heap keeps the smallest on top</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-how-a-heap-keeps-the-smallest-on-top&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>Is a heap a sorted list?</h3><p>No. A heap such as [1, 3, 2, 7, 4, 9, 5] keeps the smallest at the root, and every parent is no bigger than its children, but the rest is not in order. That partial order is enough to find the smallest in one step.</p>
+<h3>Where is the parent of index 13 in a heap stored as a list?</h3><p>At index 6. The parent of i is (i − 1) // 2, so 12 // 2 = 6. Check it the other way: index 6&#x27;s children sit at 2 × 6 + 1 = 13 and 14.</p>
+<h3>How many swaps does adding one item to a heap of a million take?</h3><p>At most about 20. A tree filled level by level doubles its width at each level, so a million items fit in about 20 levels, and the new item climbs at most one level per swap.</p>
+<h3>Why does sift-down swap with the smaller child?</h3><p>Because the child that moves up becomes the parent of the other one. Swap a 9 at the root with the smaller child, 2, and the 2 sits over the 3 and the 9. Swap with the 3 instead and the 3 ends up over the 2, breaking the rule.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../stacks-vs-queues-rebuilt/"><span class="tag">Coding</span>What is the difference between a stack and a queue?</a></li>
+<li><a href="../how-sorting-really-works/"><span class="tag">Coding</span>How do sorting algorithms work?</a></li>
+<li><a href="../what-big-o-actually-measures/"><span class="tag">Coding</span>What does Big-O notation actually measure?</a></li>
+<li><a href="../why-binary-search-is-fast/"><span class="tag">Coding</span>Why is binary search so fast?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

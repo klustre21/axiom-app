@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>How Do Sorting Algorithms Work? | Axiom Lessons</title>
+<meta name="description" content="Sorting is organized comparing. How bubble sort and merge sort put a list in order, and why merge sort&#x27;s n log n beats bubble sort&#x27;s n².">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/how-sorting-really-works/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="How Do Sorting Algorithms Work? | Axiom Lessons">
+<meta property="og:description" content="Sorting is organized comparing. How bubble sort and merge sort put a list in order, and why merge sort&#x27;s n log n beats bubble sort&#x27;s n².">
+<meta property="og:url" content="https://axiomlessons.com/lessons/how-sorting-really-works/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Do Sorting Algorithms Work? | Axiom Lessons">
+<meta name="twitter:description" content="Sorting is organized comparing. How bubble sort and merge sort put a list in order, and why merge sort&#x27;s n log n beats bubble sort&#x27;s n².">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/how-sorting-really-works/#article","headline":"How do sorting algorithms work?","name":"How do sorting algorithms work?","description":"Sorting is organized comparing. How bubble sort and merge sort put a list in order, and why merge sort's n log n beats bubble sort's n².","abstract":"A sorting algorithm puts a list in order by comparing two items at a time and moving them. Bubble sort compares neighbors and swaps them, which costs about n² comparisons. Merge sort splits the list down to single items, then merges sorted piles back up, which costs about n log n: far fewer on a long list.","url":"https://axiomlessons.com/lessons/how-sorting-really-works/","mainEntityOfPage":"https://axiomlessons.com/lessons/how-sorting-really-works/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"how do sorting algorithms work, bubble sort vs merge sort, why is merge sort faster than bubble sort, how many comparisons does bubble sort make","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/how-sorting-really-works/#faq","mainEntity":[{"@type":"Question","name":"How do sorting algorithms work?","acceptedAnswer":{"@type":"Answer","text":"A sorting algorithm puts a list in order by comparing two items at a time and moving them. Bubble sort compares neighbors and swaps them, which costs about n² comparisons. Merge sort splits the list down to single items, then merges sorted piles back up, which costs about n log n: far fewer on a long list."}},{"@type":"Question","name":"What does one pass of bubble sort do to [7, 3, 9, 2]?","acceptedAnswer":{"@type":"Answer","text":"It gives [3, 7, 2, 9]. The pass compares neighbors left to right: 7 and 3 swap, 7 and 9 stay, 9 and 2 swap. The largest value, 9, ends up last, but one pass doesn't sort the rest: the 2 moved one place."}},{"@type":"Question","name":"How many comparisons does bubble sort make on 6 items?","acceptedAnswer":{"@type":"Answer","text":"15, if it runs every pass to the end. Each pass compares one fewer pair than the last: 5 + 4 + 3 + 2 + 1 = 15, which is n(n − 1)/2 for n = 6, half of 6 × 5."}},{"@type":"Question","name":"How many comparisons does it take to merge [2, 5, 9] with [3, 4, 8]?","acceptedAnswer":{"@type":"Answer","text":"Five. 2 beats 3, 3 beats 5, 4 beats 5, 5 beats 8, 8 beats 9: five comparisons place five cards. Then the second pile is used up, and the 9 follows with no comparison at all."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"How do sorting algorithms work?","item":"https://axiomlessons.com/lessons/how-sorting-really-works/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">How do sorting algorithms work?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>How do sorting algorithms work?</h1>
+<p class="answer" id="answer">A sorting algorithm puts a list in order by comparing two items at a time and moving them. Bubble sort compares neighbors and swaps them, which costs about n² comparisons. Merge sort splits the list down to single items, then merges sorted piles back up, which costs about n log n: far fewer on a long list.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 4 330 220" role="img" aria-labelledby="dg-t"><title id="dg-t">Merge sort on 5, 2, 4, 1</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><line x1="190" y1="34" x2="110" y2="56" stroke="#6A6472"/><line x1="190" y1="34" x2="270" y2="56" stroke="#6A6472"/><line x1="110" y1="80" x2="50" y2="102" stroke="#6A6472"/><line x1="110" y1="80" x2="110" y2="102" stroke="#6A6472"/><line x1="270" y1="80" x2="250" y2="102" stroke="#6A6472"/><line x1="270" y1="80" x2="310" y2="102" stroke="#6A6472"/><line x1="50" y1="126" x2="110" y2="148" stroke="#6A6472"/><line x1="110" y1="126" x2="110" y2="148" stroke="#6A6472"/><line x1="250" y1="126" x2="270" y2="148" stroke="#6A6472"/><line x1="310" y1="126" x2="270" y2="148" stroke="#6A6472"/><line x1="110" y1="172" x2="190" y2="194" stroke="#6A6472"/><line x1="270" y1="172" x2="190" y2="194" stroke="#6A6472"/><rect x="140" y="10" width="100" height="24" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="190.0" y="27" text-anchor="middle">5 2 4 1</text><rect x="80" y="56" width="60" height="24" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="110.0" y="73" text-anchor="middle">5 2</text><rect x="240" y="56" width="60" height="24" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="270.0" y="73" text-anchor="middle">4 1</text><rect x="36" y="102" width="28" height="24" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="50.0" y="119" text-anchor="middle">5</text><rect x="96" y="102" width="28" height="24" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="110.0" y="119" text-anchor="middle">2</text><rect x="236" y="102" width="28" height="24" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="250.0" y="119" text-anchor="middle">4</text><rect x="296" y="102" width="28" height="24" rx="4" fill="#FFF8ED" stroke="#302D38"/><text x="310.0" y="119" text-anchor="middle">1</text><rect x="80" y="148" width="60" height="24" rx="4" fill="#D6C8F0" stroke="#302D38"/><text x="110.0" y="165" text-anchor="middle">2 5</text><rect x="240" y="148" width="60" height="24" rx="4" fill="#D6C8F0" stroke="#302D38"/><text x="270.0" y="165" text-anchor="middle">1 4</text><rect x="140" y="194" width="100" height="24" rx="4" fill="#F4D66A" stroke="#302D38"/><text x="190.0" y="211" text-anchor="middle">1 2 4 5</text><text x="6" y="68" fill="#334BDC" font-weight="700">split</text><text x="6" y="160" fill="#12815A" font-weight="700">merge</text></g></svg><figcaption>Splitting stops at single cards, which are already sorted; the merges back up do the comparing.</figcaption></figure>
+<h2>Why not just shuffle until it&#x27;s sorted?</h2>
+<p>Start with the laziest method there is: shuffle the cards and check whether they came out in order. Four cards can lie in 24 orders, so about 1 shuffle in 24 comes out sorted, and each shuffle forgets everything the last one learned. Luck won&#x27;t scale: ten cards have 3.6 million orders. A real sort has to make every step count.</p>
+<p class="formula">4 × 3 × 2 × 1 = 24</p>
+<h2>How bubble sort works</h2>
+<p>Bubble sort compares two neighbors and swaps them if they&#x27;re out of order, all along the list. That is one pass. On 5, 2, 4, 1 the 5 wins every comparison it takes part in, so each swap carries it one cell right: three comparisons, three swaps, and the largest value is parked last.</p>
+<p>One pass fixes just one item, so you pass again over the rest. Each pass fixes one more item and compares one fewer pair: for four items that is 3 + 2 + 1 = 6 comparisons. For n items it is n(n − 1)/2, which grows like n². Six items take 5 + 4 + 3 + 2 + 1 = 15.</p>
+<p class="formula">bubble sort comparisons = n(n − 1) ÷ 2</p>
+<pre tabindex="0"><code>a = [5, 2, 4, 1]
+for i in range(len(a) - 1):
+    if a[i] &gt; a[i + 1]:
+        a[i], a[i + 1] = a[i + 1], a[i]
+print(a[-1])  # 5</code></pre>
+<h2>How merge sort splits and merges</h2>
+<p>That square is what comparing neighbors costs. Merge sort splits the list in half, and the halves again, until every piece holds one card. One card is already sorted.</p>
+<p>So the merge does the real work. Both piles are sorted, so the smallest card left is always at one of the two fronts: compare the fronts and take the smaller. Merging <code>[1, 4]</code> with <code>[3]</code>, 1 beats 3, then 3 beats 4, and with the second pile used up, the 4 follows with no comparison. Two comparisons placed three cards, and each comparison placed a card for good. On 5, 2, 4, 1, merge sort makes seven calls and 5 comparisons, where bubble sort made 6.</p>
+<h2>Why the gap grows so fast</h2>
+<p>Merge sort halves n items log₂ n times, and each level&#x27;s merges touch every item once: about n log₂ n comparisons. At 1,024 items bubble sort makes 51 times as many comparisons as merge sort. At a million items it makes about 25,000 times as many: 500 billion against 20 million.</p>
+<p>Double the list from 1,000 items to 2,000 and bubble sort&#x27;s comparisons go from about 500,000 to 2 million, four times the work. Merge sort&#x27;s go from about 10,000 to 22,000: just over twice, because twice the items add one more halving.</p>
+<h2>What does Python&#x27;s sorted() do?</h2>
+<p>Computers do both: what your hands do on short runs, and something cleverer on long ones. Sorting a hand of cards, you slide each new card left past the bigger ones until it fits. Python&#x27;s <code>sorted()</code> uses Timsort, which sorts short runs that way, then merges those runs like merge sort, so it pays about n log n comparisons, not n². Every comparison sort compares two items and moves them; what each comparison accomplishes decides the cost.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>How sorting really works</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-how-sorting-really-works&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>What does one pass of bubble sort do to [7, 3, 9, 2]?</h3><p>It gives [3, 7, 2, 9]. The pass compares neighbors left to right: 7 and 3 swap, 7 and 9 stay, 9 and 2 swap. The largest value, 9, ends up last, but one pass doesn&#x27;t sort the rest: the 2 moved one place.</p>
+<h3>How many comparisons does bubble sort make on 6 items?</h3><p>15, if it runs every pass to the end. Each pass compares one fewer pair than the last: 5 + 4 + 3 + 2 + 1 = 15, which is n(n − 1)/2 for n = 6, half of 6 × 5.</p>
+<h3>How many comparisons does it take to merge [2, 5, 9] with [3, 4, 8]?</h3><p>Five. 2 beats 3, 3 beats 5, 4 beats 5, 5 beats 8, 8 beats 9: five comparisons place five cards. Then the second pile is used up, and the 9 follows with no comparison at all.</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../what-big-o-actually-measures/"><span class="tag">Coding</span>What does Big-O notation actually measure?</a></li>
+<li><a href="../why-binary-search-is-fast/"><span class="tag">Coding</span>Why is binary search so fast?</a></li>
+<li><a href="../how-recursion-unwinds/"><span class="tag">Coding</span>How does recursion work?</a></li>
+<li><a href="../why-swapping-needs-a-temporary/"><span class="tag">Coding</span>Why do you need a temporary variable to swap two values?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>

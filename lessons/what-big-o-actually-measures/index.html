@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6795968100">
+<title>What Does Big-O Notation Measure? | Axiom Lessons</title>
+<meta name="description" content="Big-O measures how a program&#x27;s work grows with the size of its input, not its speed. Why O(n²) turns one second into eleven days.">
+<meta name="theme-color" content="#FFF8ED">
+<link rel="canonical" href="https://axiomlessons.com/lessons/what-big-o-actually-measures/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="What Does Big-O Notation Measure? | Axiom Lessons">
+<meta property="og:description" content="Big-O measures how a program&#x27;s work grows with the size of its input, not its speed. Why O(n²) turns one second into eleven days.">
+<meta property="og:url" content="https://axiomlessons.com/lessons/what-big-o-actually-measures/">
+<meta property="og:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Does Big-O Notation Measure? | Axiom Lessons">
+<meta name="twitter:description" content="Big-O measures how a program&#x27;s work grows with the size of its input, not its speed. Why O(n²) turns one second into eleven days.">
+<meta name="twitter:image" content="https://axiomlessons.com/img/og-2026-12.jpg">
+<link rel="icon" href="../../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:opsz,wght@9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Article","LearningResource"],"@id":"https://axiomlessons.com/lessons/what-big-o-actually-measures/#article","headline":"What does Big-O notation actually measure?","name":"What does Big-O notation actually measure?","description":"Big-O measures how a program's work grows with the size of its input, not its speed. Why O(n²) turns one second into eleven days.","abstract":"Big-O notation measures how a program's work grows as its input size n grows, not how fast it runs today. It drops constants and small terms and keeps the shape of the growth: O(n) means twice the data is about twice the work, while O(n²) means doubling the data quadruples the work.","url":"https://axiomlessons.com/lessons/what-big-o-actually-measures/","mainEntityOfPage":"https://axiomlessons.com/lessons/what-big-o-actually-measures/","inLanguage":"en-US","datePublished":"2026-12-21","dateModified":"2026-12-21","image":"https://axiomlessons.com/img/og-2026-12.jpg","author":{"@id":"https://axiomlessons.com/#org"},"publisher":{"@type":"Organization","@id":"https://axiomlessons.com/#org","name":"AGL Labs LLC","url":"https://agl-labs.com","email":"contact@agl-labs.com","logo":{"@type":"ImageObject","url":"https://axiomlessons.com/img/icon.png","width":256,"height":256}},"about":{"@type":"Thing","name":"Coding"},"learningResourceType":"Explanation","educationalUse":"Self-study","isAccessibleForFree":true,"keywords":"what does big o notation measure, big o notation explained, what is O(n²), why drop constants in big o","isPartOf":{"@type":"CollectionPage","@id":"https://axiomlessons.com/coding/","name":"Coding concepts, explained step by step"}},{"@type":"FAQPage","@id":"https://axiomlessons.com/lessons/what-big-o-actually-measures/#faq","mainEntity":[{"@type":"Question","name":"What does Big-O notation actually measure?","acceptedAnswer":{"@type":"Answer","text":"Big-O notation measures how a program's work grows as its input size n grows, not how fast it runs today. It drops constants and small terms and keeps the shape of the growth: O(n) means twice the data is about twice the work, while O(n²) means doubling the data quadruples the work."}},{"@type":"Question","name":"What is the Big-O of 3n² + 50n + 1000?","acceptedAnswer":{"@type":"Answer","text":"O(n²). Big-O keeps the fastest-growing term and drops constants. For large n the n² term dominates, so the 3, the 50n and the 1000 stop mattering."}},{"@type":"Question","name":"If an O(n²) program takes 5 s, how long on twice the input?","acceptedAnswer":{"@type":"Answer","text":"About 20 s. Doubling n makes n² four times bigger, so the work, and the time with it, grows by about 4: 5 s × 4 = 20 s."}},{"@type":"Question","name":"Which everyday job grows like O(n²)?","acceptedAnswer":{"@type":"Answer","text":"Comparing every pair of guests on a guest list. Each guest against every other makes about n × n ÷ 2 comparisons, which still grows like n². Reading every name once is O(n), finding a name in a sorted list by halving is O(log n), and looking at the first name is O(1)."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://axiomlessons.com/"},{"@type":"ListItem","position":2,"name":"Coding","item":"https://axiomlessons.com/coding/"},{"@type":"ListItem","position":3,"name":"What does Big-O notation actually measure?","item":"https://axiomlessons.com/lessons/what-big-o-actually-measures/"}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Site"><div class="wrap">
+  <a class="logo" href="../../" aria-label="Axiom home">axiom</a>
+  <div class="links">
+    <a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a>
+    <a class="btn btn-primary btn-sm" data-store data-store-live="Get the app" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-nav&amp;mt=8">Get the app</a>
+  </div>
+</div></nav>
+
+<main id="main" class="wrap prose">
+<nav class="bc" aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../coding/">Coding</a></li><li aria-current="page">What does Big-O notation actually measure?</li></ol></nav>
+<article>
+<p class="kicker">Coding · Axiom Original</p>
+<h1>What does Big-O notation actually measure?</h1>
+<p class="answer" id="answer">Big-O notation measures how a program&#x27;s work grows as its input size n grows, not how fast it runs today. It drops constants and small terms and keeps the shape of the growth: O(n) means twice the data is about twice the work, while O(n²) means doubling the data quadruples the work.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="15.4 8.9 316.6 194.5" role="img" aria-labelledby="dg-t"><title id="dg-t">A loop in a loop for n = 4 and n = 8</title><g font-family="Source Sans 3, system-ui, sans-serif" font-size="13" fill="#302D38"><rect x="40" y="40" width="14" height="14" fill="#334BDC"/><rect x="56" y="40" width="14" height="14" fill="#334BDC"/><rect x="72" y="40" width="14" height="14" fill="#334BDC"/><rect x="88" y="40" width="14" height="14" fill="#334BDC"/><rect x="40" y="56" width="14" height="14" fill="#334BDC"/><rect x="56" y="56" width="14" height="14" fill="#334BDC"/><rect x="72" y="56" width="14" height="14" fill="#334BDC"/><rect x="88" y="56" width="14" height="14" fill="#334BDC"/><rect x="40" y="72" width="14" height="14" fill="#334BDC"/><rect x="56" y="72" width="14" height="14" fill="#334BDC"/><rect x="72" y="72" width="14" height="14" fill="#334BDC"/><rect x="88" y="72" width="14" height="14" fill="#334BDC"/><rect x="40" y="88" width="14" height="14" fill="#334BDC"/><rect x="56" y="88" width="14" height="14" fill="#334BDC"/><rect x="72" y="88" width="14" height="14" fill="#334BDC"/><rect x="88" y="88" width="14" height="14" fill="#334BDC"/><text x="71" y="26" text-anchor="middle" font-weight="700">n = 4</text><text x="71" y="128" text-anchor="middle">4 × 4 = 16</text><rect x="200" y="40" width="14" height="14" fill="#334BDC"/><rect x="216" y="40" width="14" height="14" fill="#334BDC"/><rect x="232" y="40" width="14" height="14" fill="#334BDC"/><rect x="248" y="40" width="14" height="14" fill="#334BDC"/><rect x="264" y="40" width="14" height="14" fill="#334BDC"/><rect x="280" y="40" width="14" height="14" fill="#334BDC"/><rect x="296" y="40" width="14" height="14" fill="#334BDC"/><rect x="312" y="40" width="14" height="14" fill="#334BDC"/><rect x="200" y="56" width="14" height="14" fill="#334BDC"/><rect x="216" y="56" width="14" height="14" fill="#334BDC"/><rect x="232" y="56" width="14" height="14" fill="#334BDC"/><rect x="248" y="56" width="14" height="14" fill="#334BDC"/><rect x="264" y="56" width="14" height="14" fill="#334BDC"/><rect x="280" y="56" width="14" height="14" fill="#334BDC"/><rect x="296" y="56" width="14" height="14" fill="#334BDC"/><rect x="312" y="56" width="14" height="14" fill="#334BDC"/><rect x="200" y="72" width="14" height="14" fill="#334BDC"/><rect x="216" y="72" width="14" height="14" fill="#334BDC"/><rect x="232" y="72" width="14" height="14" fill="#334BDC"/><rect x="248" y="72" width="14" height="14" fill="#334BDC"/><rect x="264" y="72" width="14" height="14" fill="#334BDC"/><rect x="280" y="72" width="14" height="14" fill="#334BDC"/><rect x="296" y="72" width="14" height="14" fill="#334BDC"/><rect x="312" y="72" width="14" height="14" fill="#334BDC"/><rect x="200" y="88" width="14" height="14" fill="#334BDC"/><rect x="216" y="88" width="14" height="14" fill="#334BDC"/><rect x="232" y="88" width="14" height="14" fill="#334BDC"/><rect x="248" y="88" width="14" height="14" fill="#334BDC"/><rect x="264" y="88" width="14" height="14" fill="#334BDC"/><rect x="280" y="88" width="14" height="14" fill="#334BDC"/><rect x="296" y="88" width="14" height="14" fill="#334BDC"/><rect x="312" y="88" width="14" height="14" fill="#334BDC"/><rect x="200" y="104" width="14" height="14" fill="#334BDC"/><rect x="216" y="104" width="14" height="14" fill="#334BDC"/><rect x="232" y="104" width="14" height="14" fill="#334BDC"/><rect x="248" y="104" width="14" height="14" fill="#334BDC"/><rect x="264" y="104" width="14" height="14" fill="#334BDC"/><rect x="280" y="104" width="14" height="14" fill="#334BDC"/><rect x="296" y="104" width="14" height="14" fill="#334BDC"/><rect x="312" y="104" width="14" height="14" fill="#334BDC"/><rect x="200" y="120" width="14" height="14" fill="#334BDC"/><rect x="216" y="120" width="14" height="14" fill="#334BDC"/><rect x="232" y="120" width="14" height="14" fill="#334BDC"/><rect x="248" y="120" width="14" height="14" fill="#334BDC"/><rect x="264" y="120" width="14" height="14" fill="#334BDC"/><rect x="280" y="120" width="14" height="14" fill="#334BDC"/><rect x="296" y="120" width="14" height="14" fill="#334BDC"/><rect x="312" y="120" width="14" height="14" fill="#334BDC"/><rect x="200" y="136" width="14" height="14" fill="#334BDC"/><rect x="216" y="136" width="14" height="14" fill="#334BDC"/><rect x="232" y="136" width="14" height="14" fill="#334BDC"/><rect x="248" y="136" width="14" height="14" fill="#334BDC"/><rect x="264" y="136" width="14" height="14" fill="#334BDC"/><rect x="280" y="136" width="14" height="14" fill="#334BDC"/><rect x="296" y="136" width="14" height="14" fill="#334BDC"/><rect x="312" y="136" width="14" height="14" fill="#334BDC"/><rect x="200" y="152" width="14" height="14" fill="#334BDC"/><rect x="216" y="152" width="14" height="14" fill="#334BDC"/><rect x="232" y="152" width="14" height="14" fill="#334BDC"/><rect x="248" y="152" width="14" height="14" fill="#334BDC"/><rect x="264" y="152" width="14" height="14" fill="#334BDC"/><rect x="280" y="152" width="14" height="14" fill="#334BDC"/><rect x="296" y="152" width="14" height="14" fill="#334BDC"/><rect x="312" y="152" width="14" height="14" fill="#334BDC"/><text x="263" y="26" text-anchor="middle" font-weight="700">n = 8</text><text x="263" y="194" text-anchor="middle">8 × 8 = 64</text><text x="71" y="160" text-anchor="middle" fill="#12815A" font-weight="700">twice the rows,</text><text x="71" y="178" text-anchor="middle" fill="#12815A" font-weight="700">each twice as long</text></g></svg><figcaption>A loop in a loop fills an n-by-n square: doubling n from 4 to 8 turns 16 steps into 64.</figcaption></figure>
+<h2>Count work, not seconds</h2>
+<p>Say your program sorts 1,000 records in one second, and next year it must handle 1,000,000. The same program now takes eleven and a half days. A rival program that was three times slower at 1,000 records finishes a million in under two hours. The slower program wins by the shape of its growth.</p>
+<p>Seconds depend on the machine, so count work instead. A function <code>count(n)</code> that pairs each item in a list of n with every item, itself included, fills an n-by-n square. <code>count(4)</code> does 16 steps, and <code>count(8)</code> does 64: twice the rows, each twice as long, four times the work.</p>
+<pre tabindex="0"><code>def count(n):
+    ops = 0
+    for i in range(n):
+        for j in range(n):
+            ops = ops + 1
+    return ops
+
+print(count(8))  # 64</code></pre>
+<h2>The common shapes</h2>
+<p>Every computer counts the same, and Big-O names how the count grows with n. One loop over the data is O(n). A loop in a loop is O(n²). A loop that halves what is left is <a href="../why-binary-search-is-fast/">O(log n)</a>. A fixed few steps is O(1). A halving loop inside a loop is O(n log n).</p>
+<p>At n = 1,000 the gap is huge: a loop in a loop makes a million steps, one loop a thousand, and a fixed job 3. Real timings follow these shapes too. If you measure 1 s at 1k items, 4 s at 2k and 9 s at 3k, the times fit time = a · n² with n in thousands and a = 1. The shape, not the constant, is the Big-O.</p>
+<p class="formula">time = a · n²</p>
+<h2>Why Big-O drops small terms and constants</h2>
+<p>Real code does several things at once. A function that runs a loop in a loop, one pass over the list and a little setup does n² + n + 5 steps. At 30 items the nested loop already does 96% of the work, so Big-O keeps just the biggest term: n² + n + 5 is O(n²). It drops constants too, so 3n² counts as n², and O(2n) is just O(n).</p>
+<p>A big constant still matters while n is small. If algorithm A takes 100 · n steps and B takes n · n, then at 50 items B does 2,500 steps to A&#x27;s 5,000. B stays cheaper until n passes 100, and after that n · n runs away. Big-O tells you who wins at scale, not who wins today.</p>
+<h2>Using Big-O to plan</h2>
+<p>Big-O lets you predict before you scale. An O(n²) program that takes 1 s on 1,000 items takes about 100 seconds on 10,000: ten times the data, a hundred times the time. That curve is what turned one second into eleven days. If an O(n²) report takes 2 s on 1,000 rows, 3,000 rows are 3 × 3 = 9 times the work, about 18 s.</p>
+<p>The rival program did about n log n work, n items times log n halvings, which barely outgrows n. That is why it survived a million records.</p>
+<aside class="cta" aria-labelledby="cta-h">
+  <h2 id="cta-h">Try it in Axiom</h2>
+  <p>This page is drawn from <b>What Big-O actually measures</b>, an Axiom Original: a hand-built lesson where you make a prediction, try it yourself and check your answer. The Axiom Originals are included with every plan and work offline. <a href="../../about/">How the Originals and these pages are made</a>.</p>
+  <a class="btn btn-light" data-store data-store-live="Try it in Axiom" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site-what-big-o-actually-measures&amp;mt=8">Try it in Axiom</a>
+  <p class="small">7-day free trial · iPhone and iPad · App Store</p>
+</aside>
+<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">More questions</h2>
+<h3>What is the Big-O of 3n² + 50n + 1000?</h3><p>O(n²). Big-O keeps the fastest-growing term and drops constants. For large n the n² term dominates, so the 3, the 50n and the 1000 stop mattering.</p>
+<h3>If an O(n²) program takes 5 s, how long on twice the input?</h3><p>About 20 s. Doubling n makes n² four times bigger, so the work, and the time with it, grows by about 4: 5 s × 4 = 20 s.</p>
+<h3>Which everyday job grows like O(n²)?</h3><p>Comparing every pair of guests on a guest list. Each guest against every other makes about n × n ÷ 2 comparisons, which still grows like n². Reading every name once is O(n), finding a name in a sorted list by halving is O(log n), and looking at the first name is O(1).</p>
+</section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Keep exploring</h2><ul class="rel">
+<li><a href="../how-sorting-really-works/"><span class="tag">Coding</span>How do sorting algorithms work?</a></li>
+<li><a href="../why-binary-search-is-fast/"><span class="tag">Coding</span>Why is binary search so fast?</a></li>
+<li><a href="../dynamic-programming-remember-dont-redo/"><span class="tag">Coding</span>What is dynamic programming?</a></li>
+<li><a href="../how-a-loop-repeats-work/"><span class="tag">Coding</span>How does a loop work in programming?</a></li>
+</ul><p><a href="../../coding/">All coding lessons</a> · <a href="../">Every lesson</a></p></section>
+</article>
+</main>
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><a class="logo" href="../../">axiom</a><p>Interactive lessons in math, physics, coding and science for iPhone and iPad.</p></div>
+    <div><h2>Lessons</h2><a href="../../physics/">Physics</a><a href="../../math/">Math</a><a href="../../coding/">Coding</a><a href="../../science/">Science</a><a href="../../lessons/">All lessons</a></div>
+    <div><h2>Axiom</h2><a href="../../">Home</a><a href="../../predict/">Try one in your browser</a><a href="../../about/">How these pages are made</a><a href="../../press.html">Press &amp; creators</a><a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a><a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a><a href="mailto:contact@agl-labs.com">Support: contact@agl-labs.com</a></div>
+  </div>
+  <p class="copy">© 2026 AGL Labs LLC · St. Petersburg, FL</p>
+</div></footer>
+<script src="../../store.js"></script>
+</body>
+</html>
