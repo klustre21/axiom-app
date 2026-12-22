@@ -7,7 +7,7 @@
 - Every page asks you to act. You predict first, then run the simulation or the code and see whether you were right.
 - Interactive pieces include simulations that run on the real equations, draggable graphs and matrices, and a Code Lab that runs Python line by line with variables and the call stack.
 - Any question you miss comes back as a two-minute review the next day, then at widening gaps (3, 7, 16 and 35 days) until it sticks.
-- 80+ hand-built Axiom Originals in math, physics, programming and science are included with every plan, work offline and never use a custom lesson.
+- 80+ ready-made Axiom Originals in math, physics, programming and science are included with every plan, work offline and never use a custom lesson.
 - Courses: Axiom can lay out a course of lessons that builds step by step. Each lesson in a course uses one custom lesson.
 - Moon Jump: film or pick a ~3-second clip of a jump (a person, or a cat or dog). The phone times how long the feet are off the ground, works out the takeoff speed and height, and replays the same jumper on the Moon, Mars, Jupiter, Pluto and comet 67P. It runs on the device, nothing is uploaded, and it doesn't use a custom lesson.
 - Learn from a photo: a camera button in the ask box. On iPhones with Apple Intelligence (iOS 27), the phone looks at the photo on the device and suggests questions about it; pick one and Axiom builds the lesson, which uses a custom lesson like any other. The photo isn't uploaded.
@@ -25,13 +25,6 @@
 ## Pricing (US)
 - New subscribers get a 7-day free trial with 3 custom lessons and every Axiom Original.
 - Starter $9.99/month or $69.99/year (10 custom lessons a month), Plus $19.99/month or $139.99/year (25), Pro $39.99/month or $279.99/year (55). Yearly plans still refill every month. Lesson packs of 3, 8 or 20 custom lessons.
-
-## Positioning
-- One line: "Ask anything. Get a lesson you can play with."
-- Versus chatbots: a chatbot answers your question. Axiom walks you through it: you guess first, try it yourself, and finish with a check that shows you got it. What you miss comes back for review.
-- Versus course apps: Axiom builds the lesson for your exact question.
-- Tone: curious, plain, confident; never "cheat", "skip the work" or "for kids".
-
 
 ## Links
 - App Store (iPhone and iPad): https://apps.apple.com/app/id6795968100
@@ -52,13 +45,13 @@ Plain-language answers drawn from each of the 89 Axiom Originals (full text: htt
 - [How does air resistance affect a projectile's path?](https://axiomlessons.com/lessons/how-air-drag-reshapes-a-trajectory/): Air drag pushes back against a projectile's motion and grows with the square of its speed through the air.
 - [How does a roller coaster turn height into speed?](https://axiomlessons.com/lessons/how-height-turns-into-speed/): A roller coaster's speed comes from its height. Hauling it up the first hill stores potential energy, mgh, and every drop turns that store into kinetic energy, ½mv².
 - [How do resistors in series share a voltage?](https://axiomlessons.com/lessons/how-resistors-share-a-voltage/): Resistors in series carry one current, so each takes a share of the supply voltage in proportion to its resistance: its share is the current times its resistance.
-- [How does time travel into the future work?](https://axiomlessons.com/lessons/how-time-travel-into-the-future-works/): Travel into the future works by moving fast and then coming home. As Earth measures it, a fast-moving clock runs slow, and so do your heartbeat and aging.
+- [How does time travel into the future work?](https://axiomlessons.com/lessons/how-time-travel-into-the-future-works/): One way to travel into the future is to move fast, then come home.
 - [How can two sound waves cancel each other out?](https://axiomlessons.com/lessons/how-two-waves-can-cancel-to-silence/): Two waves cancel when they are the same size and half a cycle out of step.
 - [How do astronomers find planets around other stars?](https://axiomlessons.com/lessons/how-we-find-planets-around-other-stars/): Astronomers find planets around other stars by reading the star's light. A planet crossing its star blocks a share of the light, and the dip's depth gives the planet's width.
 - [What does F = ma really mean?](https://axiomlessons.com/lessons/what-f-ma-really-says/): F = ma says that the net force on an object, every force on it added up, sets its acceleration: how fast its speed changes, not the speed itself.
 - [How does a rocket move in space with nothing to push against?](https://axiomlessons.com/lessons/what-pushes-a-rocket-through-empty-space/): A rocket pushes against its own exhaust. It throws mass backward, and by Newton's third law the exhaust pushes the rocket forward just as hard.
 - [How long does a capacitor take to charge?](https://axiomlessons.com/lessons/what-sets-a-capacitors-time-constant/): A capacitor charging through a resistor takes a time set by its time constant, τ = RC, the resistance times the capacitance.
-- [What is the fourth dimension?](https://axiomlessons.com/lessons/what-the-fourth-dimension-really-is/): In physics the fourth dimension is time. To pin down an event, a place at a moment, you need three numbers for where and one for when; joined this way, space and time make spacetime.
+- [What is the fourth dimension?](https://axiomlessons.com/lessons/what-the-fourth-dimension-really-is/): In physics the fourth dimension is time. To pin down an event, a place at a moment, you need three numbers for where and one for when; joined, space and time make spacetime.
 - [Where does a car's energy go in a crash?](https://axiomlessons.com/lessons/where-energy-goes-in-a-crash/): A car's kinetic energy, ½mv², turns into heat, sound and bent metal when it stops.
 - [Why does a skater spin faster with arms pulled in?](https://axiomlessons.com/lessons/why-a-spinning-skater-speeds-up/): A skater spins faster with arms pulled in because angular momentum, L = Iω, stays fixed when the ice gives no twist.
 - [Why does a vibrating string play just certain notes?](https://axiomlessons.com/lessons/why-a-string-plays-certain-notes/): A string pinned at both ends can't move at its ends, so it can hold just the vibrations that fit a whole number of half-wavelengths between them.
@@ -108,7 +101,7 @@ Plain-language answers drawn from each of the 89 Axiom Originals (full text: htt
 - [Why doesn't a function change the variable you pass in?](https://axiomlessons.com/lessons/how-functions-pass-values-around/): A function can't store into your variable because each call gets its own frame and copies the argument's value into a parameter.
 - [What is a race condition?](https://axiomlessons.com/lessons/how-race-conditions-corrupt-data/): A race condition is a bug where the result depends on the order in which two threads happen to run.
 - [How does recursion work?](https://axiomlessons.com/lessons/how-recursion-unwinds/): Recursion is a function calling itself on a smaller version of its problem. Each call waits in its own frame on the stack until a base case returns an answer without calling again.
-- [How do sorting algorithms work?](https://axiomlessons.com/lessons/how-sorting-really-works/): A sorting algorithm puts a list in order by comparing two items at a time and moving them.
+- [How do sorting algorithms work?](https://axiomlessons.com/lessons/how-sorting-really-works/): Most sorting algorithms put a list in order by comparing two items at a time and moving them.
 - [What is the difference between a stack and a queue?](https://axiomlessons.com/lessons/stacks-vs-queues-rebuilt/): A stack hands back its newest item first: last in, first out, or LIFO.
 - [What is a variable in programming?](https://axiomlessons.com/lessons/what-a-variable-really-is/): A variable is a named box that holds one value. score = 2 stores 2 in the box: in code, = means store, not equals.
 - [Why do arrays start at index 0?](https://axiomlessons.com/lessons/what-an-array-actually-stores/): Arrays start at index 0 because an index is a distance, not a count.

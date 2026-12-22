@@ -55,8 +55,7 @@
   <p class="sub">Math, physics, code and science on iPhone and iPad.</p>
 
   <nav class="links" aria-label="Axiom links">
-    <!-- store.js switches this button at launch; the script below tags it ct=links. -->
-    <a class="link store" data-store data-store-live="Get Axiom on the App Store" data-ct="links" href="../#get">Coming soon to the App Store</a>
+    <a class="link store" data-store data-store-live="Get Axiom on the App Store" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=links&amp;mt=8">Get Axiom on the App Store</a>
     <a class="link" href="https://www.tiktok.com/@axiomlessons" rel="me noopener">TikTok <span class="h">@axiomlessons</span></a>
     <a class="link" href="https://www.instagram.com/axiomlessons/" rel="me noopener">Instagram <span class="h">@axiomlessons</span></a>
     <a class="link" href="https://www.youtube.com/@axiomlessons" rel="me noopener">YouTube <span class="h">@axiomlessons</span></a>
@@ -67,18 +66,5 @@
   <footer>© 2026 AGL Labs LLC · <a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a></footer>
 </main>
 <script src="../store.js"></script>
-<script>
-  // After store.js has pointed the App Store button at the store (from launch day), tag the install as coming from
-  // this page (ct=links) instead of the site's default ct=site, so App Store Connect counts it separately.
-  (function () {
-    function tag() {
-      Array.prototype.forEach.call(document.querySelectorAll('a[data-ct]'), function (a) {
-        var h = a.getAttribute('href') || '';
-        if (/^https:\/\/apps\.apple\.com\//.test(h)) a.href = h.replace(/([?&])ct=[^&]*/, '$1ct=' + a.getAttribute('data-ct'));
-      });
-    }
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tag); else tag();
-  })();
-</script>
 </body>
 </html>

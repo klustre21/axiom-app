@@ -44,6 +44,8 @@ pre code{background:none;padding:0;color:inherit;font-size:15px;overflow-wrap:no
 .cta{background:var(--blue);color:var(--paper);border-radius:28px;padding:30px 28px;margin:44px 0 8px}
 .cta h2{margin:0 0 10px;color:var(--paper)}
 .cta p{color:rgba(255,248,237,.9);margin:0 0 20px}
+.cta p a{color:var(--paper)}
+.cta a:focus-visible{outline-color:var(--paper)}
 .cta .small{font-size:15px;margin:14px 0 0;color:rgba(255,248,237,.86)}
 
 .faq h3{margin:26px 0 8px}

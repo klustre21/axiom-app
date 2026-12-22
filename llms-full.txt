@@ -1,6 +1,6 @@
 # Axiom lessons: full text
 
-> Plain-language answers drawn from the 89 Axiom Originals, the hand-built interactive lessons in Axiom, an iPhone and iPad app for learning math, physics, coding and science by doing (App Store: https://apps.apple.com/app/id6795968100). Each lesson below is also a web page; cite its URL. Science lessons are general education, not medical advice.
+> Plain-language answers drawn from the 89 Axiom Originals, the ready-made interactive lessons in Axiom, an iPhone and iPad app for learning math, physics, coding and science by doing (App Store: https://apps.apple.com/app/id6795968100). Each lesson below is also a web page; cite its URL. Science lessons are general education, not medical advice.
 
 ## Physics
 
@@ -11,7 +11,7 @@ A battery lights a bulb by pushing on charge that already fills the whole loop o
 
 #### Why the bulb doesn't wait for the electrons
 
-Switch on a car's headlamps and they light at once. Yet the electrons in the wire drift along at about a millimeter a second, slower than a snail. Follow one electron from the battery's negative terminal to a lamp 2 m of wire away: 2 m is 2,000 mm, so the trip takes 2,000 seconds, about 33 minutes. The lamp shone the whole time. It isn't waiting for that electron.
+Switch on a car's headlamps and they light at once. Yet the electrons in the wire drift along at a millimeter a second or less, slower than a snail. Follow one electron from the battery's negative terminal to a lamp 2 m of wire away: 2 m is 2,000 mm, so even at a millimeter a second the trip takes 2,000 seconds, about 33 minutes. The lamp shone the whole time. It isn't waiting for that electron.
 
 The wire is full of charge all along, like a pipe full of water. The electric field that drives the charge spreads around the loop almost at light speed and sets every electron moving together, those in the bulb's filament too. Open a switch anywhere in the loop, even on the far side from the bulb, and every electron stops at the same instant, so the bulb goes dark at once.
 
@@ -66,7 +66,7 @@ The voltage follows how fast the flux changes, not how much there is. So it peak
 
 #### Turn faster, get more voltage
 
-The peak voltage grows with the turning rate ω, in radians a second, where each turn is 2π. A coil turning once a second peaks at 1.26 V; at 4 turns a second it peaks at 5.03 V. A quicker change makes more voltage in a dropped magnet too: one falling into a 400-turn coil, raising the flux through each turn from zero to 0.06 mWb in 0.04 s, makes an average of 400 × 0.06 mWb ÷ 0.04 s = 600 mV.
+The peak voltage grows with the turning rate ω, in radians a second, where each turn is 2π. With 50 turns of wire, that coil peaks at 1.26 V when it spins once a second and at 5.03 V when it spins 4 times a second. A quicker change makes more voltage in a dropped magnet too: one falling into a 400-turn coil, raising the flux through each turn from zero to 0.06 mWb in 0.04 s, makes an average of 400 × 0.06 mWb ÷ 0.04 s = 600 mV.
 
 V₀ = N × B × A × ω
 
@@ -97,7 +97,7 @@ The gathering starts where light meets glass. Glass slows light to about two thi
 
 A flat pane bends a ray going in and back again coming out, so parallel rays leave parallel. A convex lens is thicker in the middle, so its faces tilt more and more toward the rim. A ray through the middle goes straight on, and rays farther out are turned more, so parallel rays all cross at one point, F, the focal point. Its distance from the lens is the focal length.
 
-Sunlight arrives parallel because the Sun is so far away, which is why a magnifying glass burns its dot at one focal length, for example 20 cm above the paper. That picture is of a perfect thin lens. Real around glass bends rim rays a little too much, so they cross short of F, one reason camera lenses stack several pieces.
+Sunlight arrives parallel because the Sun is so far away, which is why a magnifying glass burns its dot at one focal length, for example 20 cm above the paper. That picture is of a perfect thin lens. Real round glass bends rim rays a little too much, so they cross short of F, one reason camera lenses stack several pieces.
 
 #### Where does the image form?
 
@@ -229,15 +229,15 @@ terminal voltage = ℰ − I × r
 ### How does time travel into the future work?
 URL: https://axiomlessons.com/lessons/how-time-travel-into-the-future-works/
 
-Travel into the future works by moving fast and then coming home. As Earth measures it, a fast-moving clock runs slow, and so do your heartbeat and aging. Fly to a star 4 light-years away and back at 80% of light speed, and Earth counts 10 years while your ship counts 6: you land 4 years in Earth's future.
+One way to travel into the future is to move fast, then come home. As Earth measures it, a fast-moving clock runs slow, and so do your heartbeat and aging. Fly to a star 4 light-years away and back at 80% of light speed, and you live 6 years but land 10 years on.
 
 #### A ten-year trip that takes six
 
-Picture twins. One flies to a star 4 light-years away (a light-year is how far light goes in a year) at 80% of light speed and comes straight back. By Earth's calendars the trip takes 10 years. The ship's clocks are as good as Earth's, yet when it lands the ship's clock has counted 6 years. It ran at 60% of Earth's pace the whole way, so the traveler comes home 4 years younger than the twin who stayed.
+Picture twins. One flies to a star 4 light-years away (a light-year is how far light goes in a year) at 80% of light speed and comes straight back. By Earth's calendars the trip takes 10 years. The ship's clocks are as good as Earth's, yet when it lands the ship's clock has counted 6 years. As Earth measures it, that clock ran at 60% of Earth's pace the whole way. The traveler comes home 4 years younger than the twin who stayed, having lived 6 years and landed 10 years on.
 
 #### Why a moving clock runs slow
 
-Picture a light clock: light bouncing between two mirrors, one tick each crossing. Seen from Earth, a moving clock's light slants, so it travels farther each tick. Light's speed is the same for everyone, so each tick takes longer. That is time dilation. At 0.8c the slanted path is about 1.67 times as long, so each tick comes 1.67 times later.
+Picture a light clock: light bouncing between two mirrors, one tick each crossing. Seen from Earth, a moving clock's light slants, so it travels farther each tick. Light's speed, c, is the same for everyone, so each tick takes longer. That is time dilation. At 0.8c the slanted path is about 1.67 times as long, so each tick comes 1.67 times later.
 
 The slowdown is the Lorentz factor, γ: the Earth seconds that pass for each second on the moving clock. It barely leaves 1 until near light speed. At a jet's 250 m/s it differs from 1 just in the 13th decimal place. At 0.6c it is 1.25, and at 0.99c about 7.1, so a year on board is about 7 years on Earth.
 
@@ -251,19 +251,19 @@ In 1971, Hafele and Keating flew atomic clocks around the world. They came back 
 
 #### Why the traveler ends up younger, not the twin at home
 
-By the ship's measurements, Earth is the one moving, so Earth's clocks run slow: the twin paradox. What breaks the symmetry is the turnaround. Turning, the traveler switches frames, and their reckoning of Earth's "now" jumps years ahead. The twin at home never turns, so the two trips aren't mirror images.
+By the ship's measurements, Earth is moving and Earth's clocks run slow, so who is younger? That's the twin paradox. What breaks the symmetry is the turnaround. As the traveler turns, their reckoning of "now" on Earth jumps years ahead. The twin at home never turns, so the two trips aren't mirror images.
 
-Draw space and time as one map, spacetime, and each twin's path through it is a worldline. The time a clock counts along its worldline is its proper time. Between two events, the straight worldline counts the most. A bent one counts less, because distance covered subtracts from time counted. On a 10-year Earth trip, the traveler counts about 4.4 years at 0.9c and about 9.5 at 0.3c. A round trip at 0.6c that lasts 25 Earth years counts 25 × 0.8 = 20 years on board.
+Draw time against distance as one map, and each twin's trip is a path on it. The time a clock counts along its own path is its proper time. Between leaving and landing, the straight path counts the most. A bent one counts less, because distance subtracts from time: at 0.8c, each leg is 5 years and 4 light-years, so the ship counts √(5² − 4²) = 3 years each way. On a 10-year Earth trip, the traveler counts about 4.4 years at 0.9c and about 9.5 at 0.3c. A round trip at 0.6c that lasts 25 Earth years counts 25 × 0.8 = 20 years on board.
 
-These figures treat the trip as steady cruising with an instant turnaround, and leave out gravity. Travel to the past is another matter: no known physics does it.
+These figures treat the trip as steady cruising with an instant turnaround, and leave out gravity. Travel to the past is another matter: nobody knows how, or whether it is possible.
 
 τ = t × √(1 − v²/c²)
 
-**Do astronauts on a space station age more slowly?** Slightly. A station orbiting at about 7.7 km/s moves at about 1/39,000 of light speed. Over six months on board, an astronaut ages about 5 thousandths of a second less than people on the ground, a little less once the station's weaker gravity is counted.
+**Do astronauts on a space station age more slowly?** Slightly. A station orbiting at about 7.7 km/s moves at about 1/39,000 of light speed. Over six months on board, an astronaut ages about 5 thousandths of a second less than people on the ground, a little less once height is counted too: clocks higher up run slightly faster.
 
 **Does going faster or going farther make a traveler younger?** Speed sets the slowdown, not distance. Two crews each away for 10 Earth years, one at 0.5c and one at 0.9c, come home with different ages: γ is about 1.15 at 0.5c and about 2.3 at 0.9c, so the faster crew's clocks count far fewer years.
 
-**Why doesn't the twin on Earth end up younger instead?** Each twin sees the other's clock run slow while they move apart, but just the traveler turns around. Turning switches frames, so their reckoning of Earth's "now" jumps years ahead. The trips aren't mirror images, and the traveler's bent worldline counts less time.
+**Why doesn't the twin on Earth end up younger instead?** Each twin measures the other's clock running slow during the cruise, but just the traveler turns around. As they turn, their reckoning of "now" on Earth jumps years ahead. The trips aren't mirror images, and the traveler's bent path counts less time.
 
 ### How can two sound waves cancel each other out?
 URL: https://axiomlessons.com/lessons/how-two-waves-can-cancel-to-silence/
@@ -305,7 +305,7 @@ Timing matters for headphones too. A 100 Hz hum repeats every 10 ms. If the flip
 ### How do astronomers find planets around other stars?
 URL: https://axiomlessons.com/lessons/how-we-find-planets-around-other-stars/
 
-Astronomers find planets around other stars by reading the star's light. A planet crossing its star blocks a share of the light, and the dip's depth gives the planet's width. The dips repeat once an orbit, which gives the orbit's size. And the planet's pull makes the star wobble, shifting its light, which gives the planet's mass.
+Astronomers find planets around other stars by reading the star's light. A planet crossing its star blocks a share of the light, and the dip's depth gives the planet's width. The dips repeat once an orbit, which gives the orbit's size. The planet's pull also makes the star wobble, which gives the planet's mass once the orbit's tilt is known.
 
 #### A star that dims like clockwork
 
@@ -451,7 +451,7 @@ V = V₀ × (1 − e^(−t/τ))
 ### What is the fourth dimension?
 URL: https://axiomlessons.com/lessons/what-the-fourth-dimension-really-is/
 
-In physics the fourth dimension is time. To pin down an event, a place at a moment, you need three numbers for where and one for when; joined this way, space and time make spacetime. But time counts with a minus sign, so no change of speed tips your path backward: you can turn around in space, never in time.
+In physics the fourth dimension is time. To pin down an event, a place at a moment, you need three numbers for where and one for when; joined, space and time make spacetime. But space and time count with opposite signs, so no change of speed tips your path backward: you can turn around in space, never in time.
 
 #### Four numbers for one event
 
@@ -463,25 +463,25 @@ To meet a friend at a rooftop café, three numbers say where: along the street, 
 
 Draw time as a direction: space across, time up, with a second as tall as a light-second, the 300,000 km or so light covers in a second. Space and time as one map is spacetime, and your path on it is your worldline. Standing still, it runs straight up. Light covers a light-second each second, so its lines run at 45°.
 
-Speed up, left or right, and your worldline leans, but it always climbs. Nothing outruns light: at 99% of light's speed you lean 44.7° from upright, never past light's lines. No signal of any kind outruns light either, so light's lines from here and now mark out your light cone. Its top holds every event you could ever reach or affect; its bottom, every event that could have affected you. A beacon 3 light-seconds away that flashes 1 s after you clap lies outside the clap's light cone: to set it off, a signal would need three times light's speed.
+Speed up, left or right, and your worldline leans, but it always climbs. Nothing outruns light: at 99% of light's speed you lean 44.7° from upright, never past light's lines. No signal outruns light either, so light's lines from here and now bound your light cone (a real cone once space has two directions). Its top holds every event you could reach or affect; its bottom, every event that could have affected you. A beacon 3 light-seconds away that flashes 1 s after you clap lies outside the clap's light cone: to set it off, a signal would need three times light's speed.
 
 #### One number everyone agrees on
 
-Everyone measures the same light speed, so it runs at 45° on every map, and a moving observer's map tilts. Observers moving past each other disagree about time gaps and distances. But one number is the same for everyone: the time gap squared less the distance squared. A friend flies past you, and a lamp 3 light-seconds away flashes 5 s later. You get 5² − 3² = 16. Flying at 60% of light's speed, the friend reaches the lamp as it flashes, so measures the events 0 apart and 4 s apart: 4² − 0² = 16.
+Everyone measures the same light speed, so it runs at 45° on every map, and a moving observer's map tilts. Observers moving past each other disagree about time gaps and distances. But everyone agrees on one number: the time gap squared less the distance squared, t² − x², with t in seconds and x in light-seconds. A friend flies past you, and a lamp 3 light-seconds away flashes 5 s after they pass. From the passing to the flash, you get 5² − 3² = 16. Flying at 60% of light's speed, the friend reaches the lamp as it flashes, so measures the two events 4 s and no distance apart: 4² − 0² = 16.
 
-Its root, τ, is what a clock carried straight between the two events reads, here 4 s. Two events 13 s and 5 light-seconds apart give 13² − 5² = 169 − 25 = 144, so a traveler going straight from one to the other counts √144 = 12 s, where you count 13.
+A clock carried steadily from one event to the other reads its root, τ, here 4 s. Two events 13 s and 5 light-seconds apart give 13² − 5² = 169 − 25 = 144, so a traveler going straight from one to the other counts √144 = 12 s, where you count 13.
 
-(cτ)² = (ct)² − x²
+τ² = t² − x²
 
 #### Why you can't turn around in time
 
-The minus sign makes all the difference. Turn a stick in space and x² + y² stays fixed: its tip circles around, even backward. Change speed, and for a 3 s clock t² − x² stays fixed instead, so the tip rides a curve that bends toward light's lines but never crosses them. At 5 light-seconds out it nears light's line, at 86% of light's speed. A circle would carry it down into the past; the minus sign never does.
+The minus sign in t² − x² makes all the difference. Turn a stick in space and x² + y² stays fixed, so its tip circles right around. Travel steadily until your clock reads 3 s, and t² − x² is always 9 instead, so your worldline's tip rides a curve that bends toward light's lines but never crosses them. At 5 light-seconds out it nears light's line, at 86% of light's speed. A circle would carry it down into the past; this curve never does.
 
-So the fourth dimension is time, joined to space in a geometry Hermann Minkowski set out in 1908. No change of speed tips your worldline past light's lines, so it stays in your light cone, always climbing. In flat spacetime you can turn around in space, never in time. Near a heavy mass, gravity curves spacetime and these straight lines bend; whether that could ever loop a path back, no known physics says.
+So the fourth dimension is time, joined to space in a geometry Hermann Minkowski set out in 1908, where space and time count with opposite signs. No change of speed tips your worldline past light's lines, so it stays in your light cone, always climbing. In flat spacetime you can turn around in space, never in time. Near a large mass spacetime curves, and these straight lines bend; whether one could ever loop back is an open question.
 
 **Can anything reach an event outside your light cone?** No. Reaching it in time would take a signal faster than light, and nothing goes that fast. A beacon 3 light-seconds away that flashes 1 s after you clap is outside the clap's light cone, for every observer, so your clap can't have set it off.
 
-**Do moving observers agree on the time between two events?** No, but they agree on the time gap squared less the distance squared. Ana measures two events 10 s and 6 light-seconds apart: 10² − 6² = 64. Ben measures them 8 s apart, so 8² − x² = 64 gives x = 0: he is at both events, flying at 60% of light's speed.
+**Do moving observers agree on the time between two events?** No, but they agree on the time gap squared less the distance squared. Ana measures two events 10 s and 8 light-seconds apart: 10² − 8² = 36. Ben measures them 6 s apart, so 6² − x² = 36 gives x = 0: he is at both events, flying at 80% of light's speed.
 
 **Could you go fast enough to tip your worldline back in time?** No. The faster you go, the more your worldline leans, but nothing outruns light, so it never tips past light's 45° lines. At 99% of light's speed it leans 44.7° from upright and still climbs.
 
@@ -551,7 +551,7 @@ I = Σ m r²
 
 #### Angular momentum stays fixed
 
-Spin rate, ω, is how fast something turns. Angular momentum, L, is I times ω, and with no torque it can't change. So as I falls, ω rises just enough to keep the product the same. For the model skater, I falls from 2.52 to 0.72 kg·m² while ω climbs from 1.50 to 5.25 turns a second, and L holds at 3.78.
+Spin rate, ω, is how fast something turns. Angular momentum, L, is I times ω, and with no torque it can't change. So as I falls, ω rises just enough to keep the product the same. For the model skater, I falls from 2.52 to 0.72 kg·m² while ω climbs from 1.50 to 5.25 turns a second, and L holds at 3.78 (in kg·m² times turns a second).
 
 At any hand distance, then, the spin rate is L ÷ I. The climb is steepest near the chest: the last 20 cm in add 1.75 turns a second, while the first 20 cm add 0.75. A diver uses the same rule. Leaving the board at 0.9 turns a second with I = 12 kg·m², a tuck to 4.0 kg·m² gives 10.8 ÷ 4.0 = 2.7 turns a second: a third of the moment of inertia, three times the spin.
 
@@ -559,7 +559,7 @@ L = Iω
 
 #### Where the extra energy comes from
 
-A faster spin holds more kinetic energy, and energy can't come from nowhere. With L fixed, spin energy equals L² ÷ 2I, so it rises as I falls. The skater's hands strain outward while turning, so pulling them in takes work. For the model skater, spin energy goes from 112 J to 392 J, and the arms supply the other 280 J.
+A faster spin holds more kinetic energy, and energy can't come from nowhere. With L fixed, spin energy equals L² ÷ 2I, so it rises as I falls. The skater's hands strain outward while turning, so pulling them in takes work. For the model skater, spin energy, worked out with ω in radians a second (2π a turn), goes from 112 J to 392 J, and the arms supply the other 280 J.
 
 Anything that draws its mass inward spins up the same way, even a star. A collapsing star's core can shrink to a neutron star about 20 km across. A ball shrunk to a tenth as wide spins 100 times faster, and although real cores shed some angular momentum, neutron stars spin up to hundreds of times a second.
 
@@ -773,7 +773,7 @@ F = ma
 
 #### Friction holds steady until the stop
 
-No real surface is perfectly slippery. Sliding friction is μ times the normal force, the floor's push up on the object, and it points against the slide. Send the same 2 kg puck along a rug where μ = 0.5 and friction is a steady 9.8 N, half the puck's weight. It doesn't fade as the puck slows: it holds at 9.8 N until the puck stops, taking 4.9 m/s off its speed every second. On real ice, where μ = 0.02, friction is just 0.4 N, and after 1.5 s that puck is still moving at 3.7 m/s.
+No real surface is perfectly slippery. Sliding friction is μ times the normal force, the floor's push up on the object, and it points against the slide. Send the same 2 kg puck along a rug where μ = 0.5 and friction is a steady 9.8 N, half the puck's weight. It doesn't fade as the puck slows: it holds at 9.8 N until the puck stops, taking 4.9 m/s off its speed every second. On real ice, where μ is about 0.08, friction is just 1.6 N, and after 1.5 s that puck is still moving at 2.8 m/s.
 
 friction = μ × normal force
 
@@ -781,7 +781,7 @@ friction = μ × normal force
 
 At 4 m/s the 2 kg puck carries ½mv² = 16 J of kinetic energy. Friction turns it into heat in the puck and the rug, the same warmth you feel when you rub your hands together. Each meter of rug turns 9.8 J into heat, so all 16 J is gone by the stop at 1.63 m. The total energy never changes.
 
-Ice takes a tiny bite. A 0.17 kg hockey puck leaving the stick at 10 m/s carries 8.5 J, and on ice with μ = 0.02 its friction is just 0.033 N. It must glide 255 m, about four rink lengths, before all 8.5 J becomes heat.
+Ice takes a smaller bite. A 0.17 kg hockey puck leaving the stick at 10 m/s carries 8.5 J, and on ice with μ of about 0.08 its friction is just 0.13 N. Ignoring air drag, it must glide about 64 m, about one rink length, before all 8.5 J becomes heat.
 
 heat = f × d
 
@@ -1175,7 +1175,7 @@ A change inside the brackets acts on the input before the function sees it, so i
 
 Graph y = x², the U-shaped curve called a parabola, then y = (x − 3)². The parabola jumps 3 units to the right, though almost everyone expects left. Then y = x² − 3 moves it down, exactly as you'd expect. Why does the same − 3 behave in opposite ways?
 
-Follow one point. y = x² reaches height 4 at x = 2. On y = (x − 3)², the squaring has to be fed 2 to give 4, and x − 3 = 2 at x = 5. So the point that was at x = 2 now sits at x = 5, and every point comes from 3 further right.
+Follow one point. y = x² reaches height 4 at x = 2. On y = (x − 3)², the squaring has to be fed 2 to give 4, and x − 3 = 2 at x = 5. So the point that was at x = 2 now sits at x = 5, and every point lands 3 further right.
 
 A plus inside runs backwards too. y = (x + 2)² is y = (x − (−2))², so it touches the axis at x = −2: 2 to the left.
 
@@ -1898,7 +1898,7 @@ g[r][c] = g[r − 1][c] + g[r][c − 1]
 ### How does a computer store text?
 URL: https://axiomlessons.com/lessons/how-a-computer-stores-text/
 
-A computer stores text as numbers. Each character gets a code from a shared table called Unicode, and a string is those codes in a row: "Hi!" is stored as 72, 105 and 33. Comparing or sorting text compares these codes, which is why every capital letter sorts before every lowercase one.
+A computer stores text as numbers. Each character gets a code from a shared table called Unicode, and a string is those codes in a row: "Hi!" is stored as 72, 105 and 33. Comparing or sorting text compares these codes, which is why every capital from A to Z sorts before every lowercase letter from a to z.
 
 #### Every character is a number
 
@@ -1924,7 +1924,7 @@ Every lowercase code is its capital's code + 32, and all the capitals (65 to 90)
 
 Text that looks like a number is still characters. You see ten; the computer sees "1" then "0" and never asks what they mean. Compare "10" with "9" and the first characters are "1" (code 49) and "9" (code 57). 49 < 57, so "10" < "9" is True.
 
-That is why file lists run file1, file10, file2, and why a number typed into a box needs int() before any sums. A price typed as "7" is stored as the code 55, which is 48 + 7, until int("7") turns it into the number 7.
+That is why some file lists run file1, file10, file2, and why a number typed into a box needs int() before any sums. A price typed as "7" is stored as the code 55, which is 48 + 7, until int("7") turns it into the number 7.
 
 code of the digit d = 48 + d
 
@@ -1938,13 +1938,13 @@ print(sorted(words))
 print(sorted(words, key=str.lower))
 ```
 
-**Why is "A" < "a" True in Python?** Python compares character codes. Capital "A" is 65 and lowercase "a" is 97, so "A" is smaller. Every lowercase code is its capital's code plus 32, so every capital sorts ahead of every lowercase letter.
+**Why is "A" < "a" True in Python?** Python compares character codes. Capital "A" is 65 and lowercase "a" is 97, so "A" is smaller. Every lowercase code is its capital's code plus 32, so every capital from A to Z sorts ahead of every lowercase letter from a to z.
 
 **Does sorted(["cat", "Car"]) put cat or Car first?** Car. Strings compare codes from index 0, and the first characters already differ: capital "C" is 67 and lowercase "c" is 99. The rest of each word is never compared.
 
 **What number does a computer store for the digit "7"?** As text, "7" is stored as the code 55. The digits "0" to "9" are codes 48 to 57 in order, so "7" is 48 + 7. It becomes the number 7 after int("7").
 
-**Why do file names sort as file1, file10, file2?** Text is compared one character at a time from the left, without reading digits as numbers. file1 and file10 match up to "1", file1 runs out first, and file10 comes before file2 because "1" has a smaller code than "2": the digit codes run in order, 48 to 57.
+**Why do some file lists run file1, file10, file2?** They compare names as plain text, one character at a time from the left, without reading digits as numbers. file1 and file10 match up to "1", file1 runs out first, and file10 comes before file2 because "1" has a smaller code than "2": the digit codes run in order, 48 to 57.
 
 ### How does a hash map work?
 URL: https://axiomlessons.com/lessons/how-a-hash-map-finds-anything-fast/
@@ -2005,6 +2005,8 @@ Imagine you run an emergency room. You must always treat the most urgent patient
 A heap solves it. Smaller means more urgent: heappush adds an item and heappop takes the smallest. Push 5, 8 and 3, then a 1 arrives and is treated at once. A 4 arrives, and the next pop takes the 3, even though the 4 came later and the 5 waited longer. A heap gives back the smallest it holds at that moment, not the oldest or the newest.
 
 ```python
+from heapq import heappush, heappop
+
 h = []
 for u in [5, 8, 3, 1]:
     heappush(h, u)
@@ -2180,7 +2182,7 @@ print(price)
 
 A cinema app was meant to give child prices to anyone 12 and under. It shipped with age <= 13. For a month, every 13-year-old got the child discount too, and nobody noticed until the takings came up short. The whole bug was one character.
 
-The correct condition is age <= 12, or the same rule written as age < 13: both include 12 and stop there. age < 12 would go wrong the other way, shutting every 12-year-old out. So check the edge values by hand: what happens at exactly 12, and at exactly 13?
+The correct condition is age <= 12. For whole-number ages, age < 13 is the same rule: both include 12 and stop there. age < 12 would go wrong the other way, shutting every 12-year-old out. So check the edge values by hand: what happens at exactly 12, and at exactly 13?
 
 #### How an elif chain picks one branch
 
@@ -2223,6 +2225,10 @@ Picture a map of junctions, called nodes, joined by roads, called edges. Breadth
 Say node 1 links to 2 and 3. 1 comes off first, then 2 and 3 join the back. 2 joined first, so it leaves first. The nodes come out in rings: 1, then 2 and 3, then 4 and 5, then 6. Each node is marked as seen the moment it is found, so 3's neighbor 4 isn't added a second time.
 
 ```python
+from collections import deque
+
+g = {1: [2, 3], 2: [1, 4], 3: [1, 4, 5],
+     4: [2, 3, 6], 5: [3], 6: [4]}
 q = deque([1])
 seen = {1}
 while q:
@@ -2285,7 +2291,7 @@ print(score, result)  # 5 10
 
 #### How to get a value back out
 
-double's frame vanishes, x and all, the moment it returns. A function talks to its caller through what it returns and nothing else. So the fix is score = double(score): the call copies 5 in, returns 10, and the caller stores that 10 back into its own box. Write double(score) on its own line and the 10 goes nowhere. Renaming the parameter to score wouldn't help either: it would still be a separate box in a separate frame.
+double's frame vanishes, x and all, the moment it returns. A function hands a result back to its caller through what it returns. So the fix is score = double(score): the call copies 5 in, returns 10, and the caller stores that 10 back into its own box. Write double(score) on its own line and the 10 goes nowhere. Renaming the parameter to score wouldn't help either: it would still be a separate box in a separate frame.
 
 #### Why print is not return
 
@@ -2412,7 +2418,7 @@ The base case also has to be one every call can reach. If countdown(n) prints n,
 ### How do sorting algorithms work?
 URL: https://axiomlessons.com/lessons/how-sorting-really-works/
 
-A sorting algorithm puts a list in order by comparing two items at a time and moving them. Bubble sort compares neighbors and swaps them, which costs about n² comparisons. Merge sort splits the list down to single items, then merges sorted piles back up, which costs about n log n: far fewer on a long list.
+Most sorting algorithms put a list in order by comparing two items at a time and moving them. Bubble sort compares neighbors and swaps them, which costs about n² comparisons. Merge sort splits the list down to single items, then merges sorted piles back up, which costs about n log n: far fewer on a long list.
 
 #### Why not just shuffle until it's sorted?
 
@@ -2869,7 +2875,7 @@ An epidemic grows when each case infects more than one other person on average, 
 
 Picture one commuter on a busy platform who catches a new virus and sneezes. In this model, each case passes the virus to about 3 others on average. That number is R₀ (R-nought), the basic reproduction number: how many people one case infects when nobody is immune.
 
-Follow patient zero and the cases go 1, then 3, 9 and 27. Each round multiplies the last by R₀; it doesn't add. So around 5 brings 3 × 3 × 3 × 3 × 3 = 243 new cases, not 15. That is exponential growth.
+Follow patient zero and the cases go 1, then 3, 9 and 27. Each round multiplies the last by R₀; it doesn't add. So round 5 brings 3 × 3 × 3 × 3 × 3 = 243 new cases, not 15. That is exponential growth.
 
 How long is a round? Here cases double about every 3 days, the doubling time. At first the numbers stay small for weeks. But 30 days is 10 doublings, so one new case a day becomes about a thousand, and most of that rise comes in the last week.
 
@@ -2910,7 +2916,7 @@ Antibiotics work by hitting parts that bacteria have and your cells lack or buil
 
 #### A clear ring around a mold
 
-In 1928 Alexander Fleming noticed a mold growing on a dish of bacteria. By the next morning, bacteria clouded the whole dish except a clear ring around the mold. The mold never touched them: it sat still in the middle of its ring. Seen through a microscope, the bacteria inside the ring lay split open, while those outside were whole. A chemical seeping from the mold had killed them. Fleming called it penicillin, and what the mold made became a medicine, an antibiotic.
+In 1928 Alexander Fleming noticed a mold growing on a dish of bacteria. Bacteria clouded the dish except for a clear ring around the mold. The mold never touched them: it sat still in the middle of its ring. Seen through a microscope, the bacteria inside the ring lay split open, while those outside were whole. A chemical seeping from the mold had killed them. Fleming called it penicillin, and what the mold made became a medicine, an antibiotic.
 
 #### How penicillin splits a bacterium open
 
@@ -3033,7 +3039,7 @@ Not every changed letter changes the protein. In one hemoglobin gene, a codon re
 
 A change to UAG would be different again. UAG is a stop codon, so in this gene the ribosome would let go after six amino acids, a stub far too short to fold into hemoglobin.
 
-**How many amino acids does a 444-letter mRNA code for?** From start codon to stop codon, 444 letters ÷ 3 = 148 codons. The stop codon calls no amino acid, so the chain has 147. That is the length of the mRNA for one of hemoglobin's chains.
+**How many amino acids do 444 letters of mRNA code for?** From start codon to stop codon, 444 letters ÷ 3 = 148 codons. The stop codon calls no amino acid, so the chain has 147. That is the coding stretch for one of hemoglobin's chains; the whole mRNA is longer.
 
 **Why are codons three letters long?** RNA has 4 letters and cells build proteins from 20 amino acids. Two-letter codons give 4 × 4 = 16, too few. Three give 4 × 4 × 4 = 64, enough for all 20 with spares and stop codons.
 
@@ -3089,7 +3095,7 @@ A nerve is not a wire, and no current of electrons streams along it. Each nerve 
 
 #### All or nothing
 
-A spike starts when something nudges the inside past about −55 mV, the threshold: a heat sensor, or a spike in the patch next door. Then the channels fling open. A 10 mV nudge fizzles out, while 15 and 30 mV nudges give the same spike, up to about +30 mV. A spike is all or nothing.
+A spike starts when something nudges the inside up to about −55 mV, the threshold: a heat sensor, or a spike in the patch next door. Then the channels fling open. A 10 mV nudge fizzles out, while 15 and 30 mV nudges give the same spike, up to about +30 mV. A spike is all or nothing.
 
 So how does your nerve tell hot from scalding? A hotter pan stimulates the sensor more strongly, and because the spikes can't grow, they come more often. Your brain reads how often they come, not how big they are.
 
@@ -3130,7 +3136,7 @@ The result is two new cells, each with a fresh nucleus and one copy of every chr
 
 #### Doubling, and knowing when to stop
 
-Every new cell can split again, and doubling grows faster than it looks. Four rounds turn one cell into 16, enough to fill a small cut. A cell in a dish that splits every 24 hours makes 32 cells in 5 days. Round 20 passes a million: 1,048,576 cells. About 45 rounds would make 35 trillion, roughly how many cells you have, and you began as one cell, a fertilized egg. Real cells split at different times, and millions of yours split every second.
+Every new cell can split again, and doubling grows faster than it looks. Four rounds turn one cell into 16, and a real cut takes many more rounds. A cell in a dish that splits every 24 hours makes 32 cells in 5 days. Round 20 passes a million: 1,048,576 cells. About 45 rounds would make 35 trillion, roughly how many cells you have, and you began as one cell, a fertilized egg. Real cells split at different times, and millions of yours split every second.
 
 Once the cut is full, healthy skin cells stop: signals from their neighbors switch splitting off. A cell whose DNA has changed can ignore them, and because it copies its DNA exactly before each split, change and all, every new cell ignores them too. Its copies pile up into a lump, a tumor; if they invade nearby tissue, that is cancer.
 
@@ -3140,7 +3146,7 @@ cells = 2^rounds
 
 **If a cell splits once a day, how many cells are there after 5 days?** 32. Every cell splits once a day, so the count doubles daily: 1, 2, 4, 8, 16, 32. That is 2 to the power 5.
 
-**Why does a cell that ignores stop signals form a tumor?** It copies its DNA exactly before each split, change and all, so every new cell inherits the change and ignores the signals too. Where healthy cells stop at 16, these reach 64 after six rounds and keep doubling.
+**Why does a cell that ignores stop signals form a tumor?** It copies its DNA exactly before each split, change and all, so every new cell inherits the change and ignores the signals too. Healthy cells stop when the gap is full; these keep doubling.
 
 ### How do plants turn sunlight into food?
 URL: https://axiomlessons.com/lessons/how-plants-turn-sunlight-into-food/
@@ -3175,7 +3181,7 @@ A plant also breaks down some sugar for energy, day and night, using oxygen as y
 
 **Where does a tree's mass come from?** Mostly from the air. Over 90% of an oak's dry wood is carbon and oxygen from carbon dioxide. Rain gives hydrogen, about 6%, soil gives minerals, about 1%, and sunlight gives energy but no mass.
 
-**How much carbon dioxide goes into 1,000 kg of dry wood?** About 1,833 kg. Dry wood is about half carbon, so 1,000 kg holds 500 kg of carbon, and every 12 kg of carbon came from 44 kg of carbon dioxide: 500 × 44 ÷ 12 ≈ 1,833. That is more than the wood weighs, because much of that gas's oxygen went back into the air.
+**How much carbon dioxide goes into 1,000 kg of dry wood?** About 1,833 kg. Dry wood is about half carbon, so 1,000 kg holds 500 kg of carbon, and every 12 kg of carbon came from 44 kg of carbon dioxide: 500 × 44 ÷ 12 ≈ 1,833. That is more than the wood weighs, because the leaves gave off oxygen, split from water: about as much as that carbon dioxide brought in.
 
 **Why do leaves look green?** Chlorophyll, the green pigment in leaves, absorbs red and blue light most and lets more green bounce off or pass through. The green light the leaf reflects is the color you see, and it is the light the leaf uses least.
 
@@ -3270,7 +3276,7 @@ Decades on, you may still see the room from your first day at school and smell t
 
 In 1953 surgeons removed much of both hippocampi of a man known as H.M., to stop his seizures. Afterwards he could no longer form new memories of events. Yet most of his older memories stayed, though the years just before the operation were patchy, and he could still learn new skills. So the hippocampus lays down new events, but it isn't where old memories live.
 
-His case splits memory three ways. New events need the hippocampus. Old ones are spread across the cortex, the brain's outer layer. Skills lean on the cerebellum and other areas H.M. kept.
+His case splits memory three ways. New events need the hippocampus. Old ones are spread across the cortex, the brain's outer layer. Skills lean on other areas, which the surgery left alone.
 
 #### A memory is a pattern, not a place
 
@@ -3500,7 +3506,7 @@ Molecule by molecule the puddle evaporates. None of the water is destroyed. Each
 
 Warm, damp air carries vapor up, into the sky or up a mountain. You might expect the air up there to be warmer, nearer the Sun, but it is colder. Higher up the pressure is lower, so rising air expands, and expanding air cools: at first about 10 °C for every kilometer it climbs.
 
-Cool the air enough and its vapor turns back into liquid water. Say a parcel of damp air from the sea condenses at 10 °C and reaches that temperature 1 km up: there it turns to cloud, with a flat base. Inside the cloud it keeps cooling as it rises, more slowly, about 6 °C a kilometer. On a hotter day, with air at 24 °C at the coast, the air must cool by 14 °C, so the cloud's base sits about 1.4 km, or 1,400 m, up.
+Cool the air enough and its vapor turns back into liquid water. Say a parcel of damp air from the sea condenses at 10 °C and reaches that temperature 1 km up: there it turns to cloud, with a flat base. Inside the cloud it keeps cooling as it rises, more slowly, about 6 °C a kilometer. On a hotter day, with air at 24 °C at the coast, the air must cool by 14 °C, so in this simple model the cloud's base sits about 1.4 km, or 1,400 m, up.
 
 cloud base height ≈ (coast temperature − condensing temperature) ÷ 10 °C per km
 
