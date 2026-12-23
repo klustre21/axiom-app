@@ -80,7 +80,7 @@ The same law slows a strong magnet dropped down a copper pipe. Copper isn't magn
 
 **Why does a generator make alternating current?** As the coil turns, the flux through it rises and falls, and half a turn on the field passes through it the other way. Rising flux drives the current one way and falling flux the other, so the voltage reverses every half turn.
 
-**Can you make electricity by swinging a wire like a skipping rope?** Yes. Swing a long wire whose ends run to a sensitive meter and the loop turns in Earth's magnetic field. The flux through it rises and falls each turn, so the needle swings to and fro. Earth's field is weak and the loop has one turn, so the voltage is tiny: millivolts.
+**Can you make electricity by swinging a wire like a jump rope?** Yes. Swing a long wire whose ends run to a sensitive meter and the loop turns in Earth's magnetic field. The flux through it rises and falls each turn, so the needle swings to and fro. Earth's field is weak and the loop has one turn, so the voltage is tiny: millivolts.
 
 ### How does a lens focus light?
 URL: https://axiomlessons.com/lessons/how-a-lens-brings-light-to-a-focus/
@@ -569,7 +569,7 @@ Between fridge and room, the force on the cork is roughly 90 to 170 N. These fig
 
 **Should you chill champagne before opening it?** Eye doctors advise it, along with pointing the bottle away from everyone, yourself included. Cold wine holds more of its gas, so less sits under the cork: about 4.7 bar at 6 °C, against about 7.5 bar at 20 °C.
 
-**Why does a bottle of fizzy water feel softer from the fridge?** Colder liquid holds more carbon dioxide, so less of it sits in the space at the top and the pressure there is lower. Let it warm up and the bottle firms again. The plastic hasn't gone soft: cold plastic is, if anything, stiffer.
+**Why does a bottle of sparkling water feel softer from the fridge?** Colder liquid holds more carbon dioxide, so less of it sits in the space at the top and the pressure there is lower. Let it warm up and the bottle firms again. The plastic hasn't gone soft: cold plastic is, if anything, stiffer.
 
 ### Why does a skater spin faster with arms pulled in?
 URL: https://axiomlessons.com/lessons/why-a-spinning-skater-speeds-up/
@@ -1953,7 +1953,7 @@ print(b)  # 8
 
 #### Why grabbing the biggest coin can fail
 
-Storing answers also beats guessing. Say a till holds 4¢, 3¢ and 1¢ coins and owes 6¢ in change. A greedy rule grabs the biggest coin that fits, 4¢, then 1¢ and 1¢: three coins. It committed to 4¢ and never compared.
+Storing answers also beats guessing. Say a cash register holds 4¢, 3¢ and 1¢ coins and owes 6¢ in change. A greedy rule grabs the biggest coin that fits, 4¢, then 1¢ and 1¢: three coins. It committed to 4¢ and never compared.
 
 A table does compare. Store the fewest coins for every amount from 0¢ up, starting with 0 coins for 0¢. For each amount, try every coin: one coin plus the stored answer for what is left. For 6¢, a 3¢ coin leaves 3¢, which takes one coin, so the answer is two coins, 3¢ and 3¢. With 10¢, 7¢ and 1¢ coins and 14¢ to make, greedy takes 10¢ and then four 1¢ coins, five in all, while the table finds 7¢ + 7¢.
 
@@ -2029,7 +2029,7 @@ A hash map turns each key into a number with a hash function, then divides by th
 
 #### A remainder picks the bucket
 
-Hand a cloakroom attendant ticket 417 and they walk straight to hook 417, without searching through the coats one by one. A hash map works the same way. It keeps its buckets in a row numbered from 0, say 8 of them, and a number key's bucket is its remainder after dividing by 8: key % 8.
+Hand a coat check attendant ticket 417 and they walk straight to hook 417, without searching through the coats one by one. A hash map works the same way. It keeps its buckets in a row numbered from 0, say 8 of them, and a number key's bucket is its remainder after dividing by 8: key % 8.
 
 Eight goes into 29 three times with 5 left over, so 29 lives in bucket 5. The key 5 lives there too, since it also leaves remainder 5. The bucket is the remainder, not how many 8s fit. Looking a key up later is the same calculation and one jump.
 
@@ -2256,7 +2256,7 @@ print(price)
 
 #### Why the boundary is where rules go wrong
 
-A cinema app was meant to give child prices to anyone 12 and under. It shipped with age <= 13. For a month, every 13-year-old got the child discount too, and nobody noticed until the takings came up short. The whole bug was one character.
+A cinema app was meant to give child prices to anyone 12 and under. It shipped with age <= 13. For a month, every 13-year-old got the child discount too, and nobody noticed until ticket sales came up short. The whole bug was one character.
 
 The correct condition is age <= 12. For whole-number ages, age < 13 is the same rule: both include 12 and stop there. age < 12 would go wrong the other way, shutting every 12-year-old out. So check the edge values by hand: what happens at exactly 12, and at exactly 13?
 
@@ -3078,7 +3078,7 @@ The start and the finish don't move. Peroxide still turns into water and oxygen,
 
 The pocket lasts as long as the protein stays folded. Warmth speeds an enzyme up, until the fold starts to go. Past that the pocket is lost, and the speed goes with it. A slice that was boiled for five minutes and left to cool barely fizzes in fresh peroxide: boiling shook the protein out of its fold, and cooling doesn't fold it back. In hot springs, some microbes' enzymes have extra links that hold the fold at 80 °C.
 
-Pineapple shows the same thing. Fresh pineapple stops a gelatin dessert setting, because one of its enzymes cuts up gelatin, the protein that makes it firm. Canned pineapple was heated in its can, so its enzyme has unfolded, and the dessert sets as usual.
+Pineapple shows the same thing. Fresh pineapple stops a gelatin dessert from setting, because one of its enzymes cuts up gelatin, the protein that makes it firm. Canned pineapple was heated in its can, so its enzyme has unfolded, and the dessert sets as usual.
 
 #### How much oxygen do the slices make?
 
@@ -3200,7 +3200,7 @@ One cell becomes two by copying first. Every chromosome is copied into two ident
 
 #### A full set in each new cell, not half
 
-Cut your finger and within a week or two the gap fills with new skin cells, each from an older cell that split in two. A cell is a tiny bag of cytoplasm, a watery jelly, inside a thin skin, its membrane. Its nucleus keeps the cell's instructions, its DNA, in 46 long threads called chromosomes.
+Cut your finger and within a week or two the gap fills with new skin cells, each from an older cell that split in two. A cell is a tiny bag of cytoplasm, a watery gel, inside a thin skin, its membrane. Its nucleus keeps the cell's instructions, its DNA, in 46 long threads called chromosomes.
 
 When the cell splits, each new cell gets all 46, not 23, so it can do every job the old one did. But sharing out 46 would leave 23 each, so the cell must first copy every chromosome.
 
@@ -3343,7 +3343,7 @@ Removing a predator can ripple down the food chain to the plants, a trophic casc
 
 **How much energy passes from one level of a food chain to the next?** About 10%. Roughly 90% is spent as heat, movement and waste at each step, so predators two levels above the plants get about 1% of the plants' energy.
 
-**Why do pests come back after a spray that kills their predators too?** If a spray kills greenfly and the ladybirds that eat them alike, the fast-breeding greenfly bounce back first and boom before the ladybirds recover, just as foxes lag rabbits. Growers call it a pest resurgence.
+**Why do pests come back after a spray that kills their predators too?** If a spray kills aphids and the ladybugs that eat them alike, the fast-breeding aphids bounce back first and boom before the ladybugs recover, just as foxes lag rabbits. Growers call it a pest resurgence.
 
 ### How does the brain store a memory?
 URL: https://axiomlessons.com/lessons/how-the-brain-stores-a-memory/
@@ -3580,7 +3580,7 @@ Rain comes from water that evaporated, mostly from the sea, and rose into the sk
 
 #### Where does a puddle go?
 
-A morning shower leaves a puddle on the pavement, and by mid-afternoon it has gone. Nobody mopped it up, and pavement soaks up very little. Zoom in tens of millions of times and the puddle is water molecules, always moving and colliding. Warmed by the Sun, the fastest ones at the surface escape into the air.
+A morning shower leaves a puddle on the sidewalk, and by mid-afternoon it has gone. Nobody mopped it up, and a sidewalk soaks up very little. Zoom in tens of millions of times and the puddle is water molecules, always moving and colliding. Warmed by the Sun, the fastest ones at the surface escape into the air.
 
 Molecule by molecule the puddle evaporates. None of the water is destroyed. Each molecule that escapes is still water, now a lone molecule among the air's: water vapor, an invisible gas. Most of the vapor that makes rain rises off the sea.
 
@@ -3744,7 +3744,7 @@ More than half of the world's active volcanoes ring the Pacific Ocean. Along mos
 
 A little rock melts, in beads between the grains of solid rock. Where a plate sinks, that's often around 100 km down. The magma is less dense than the solid rock around it, so it works its way up, as oil does through water, but far more slowly. It pools in a chamber a few kilometers under the volcano. That alone doesn't make it erupt: a chamber of magma can sit quietly for centuries.
 
-Magma has gas dissolved in it, mostly water vapor and carbon dioxide, like a sealed fizzy drink. As it rises there is less rock above it, so the pressure drops, and the gas comes out as bubbles, as it does when the cap comes off. Nearer the top the bubbles swell, and that drives the magma out of the vent.
+Magma has gas dissolved in it, mostly water vapor and carbon dioxide, like a sealed soda. As it rises there is less rock above it, so the pressure drops, and the gas comes out as bubbles, as it does when the cap comes off. Nearer the top the bubbles swell, and that drives the magma out of the vent.
 
 Each kilometer of rock adds about 260 times the pressure of the air around you. Magma that rises from 3 km down to 1 km down loses 520 of that and is left with a third of the pressure it had, so a bubble already in it swells to about three times the volume. Rising from 6 km down to 2 km down, it passes through 4 km of rock, and the pressure falls by about 1,040 times air pressure, from about 1,560 to about 520.
 
