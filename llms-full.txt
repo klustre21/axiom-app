@@ -175,7 +175,7 @@ On a frictionless slide, a 5 m drop gives 9.9 m/s at the bottom and a 20 m drop 
 
 Two frictionless slides that both drop 10 m, one steep at the start and one gentle all the way, both deliver 14.0 m/s. The steep one gets you there sooner, but the drop alone sets the speed. A water slide that winds through three turns and drops 6 m gives the same speed at the bottom as a straight one dropping the same 6 m.
 
-Mass cancels too. A 4 kg rider stores four times the energy of a 1 kg rider, but there is four times as much to move, so both reach 14.0 m/s. Even a hump on the way doesn't cost anything. A bead on a frictionless wire that dips, climbs a hump and ends 11 m below its start arrives at 14.7 m/s, the speed of a straight 11 m drop: the speed spent climbing the hump comes back on the way down.
+Mass cancels too. A 4 kg rider stores four times the energy of a 1 kg rider, but there is four times as much to move, so both reach 14.0 m/s. Even a hump on the way doesn't cost anything. A small cart on a frictionless track that dips, climbs a hump and ends 11 m below its start arrives at 14.7 m/s, the speed of a straight 11 m drop: the speed spent climbing the hump comes back on the way down.
 
 #### Why no later hill can be taller than the first
 
