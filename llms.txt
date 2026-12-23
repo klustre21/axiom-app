@@ -36,7 +36,7 @@
 - Contact: contact@agl-labs.com
 
 ## Lessons
-Plain-language answers drawn from each of the 89 Axiom Originals (full text: https://axiomlessons.com/llms-full.txt).
+Plain-language answers drawn from each of the 92 Axiom Originals (full text: https://axiomlessons.com/llms-full.txt).
 
 ### Physics (https://axiomlessons.com/physics/)
 - [How does a battery light a bulb?](https://axiomlessons.com/lessons/how-a-battery-lights-a-bulb/): A battery lights a bulb by pushing on charge that already fills the whole loop of wire.
@@ -53,6 +53,7 @@ Plain-language answers drawn from each of the 89 Axiom Originals (full text: htt
 - [How long does a capacitor take to charge?](https://axiomlessons.com/lessons/what-sets-a-capacitors-time-constant/): A capacitor charging through a resistor takes a time set by its time constant, τ = RC, the resistance times the capacitance.
 - [What is the fourth dimension?](https://axiomlessons.com/lessons/what-the-fourth-dimension-really-is/): In physics the fourth dimension is time. To pin down an event, a place at a moment, you need three numbers for where and one for when; joined, space and time make spacetime.
 - [Where does a car's energy go in a crash?](https://axiomlessons.com/lessons/where-energy-goes-in-a-crash/): A car's kinetic energy, ½mv², turns into heat, sound and bent metal when it stops.
+- [Why does a champagne cork fly?](https://axiomlessons.com/lessons/why-a-champagne-cork-flies/): A champagne cork flies because carbon dioxide gas under it presses far harder than the air outside.
 - [Why does a skater spin faster with arms pulled in?](https://axiomlessons.com/lessons/why-a-spinning-skater-speeds-up/): A skater spins faster with arms pulled in because angular momentum, L = Iω, stays fixed when the ice gives no twist.
 - [Why does a vibrating string play just certain notes?](https://axiomlessons.com/lessons/why-a-string-plays-certain-notes/): A string pinned at both ends can't move at its ends, so it can hold just the vibrations that fit a whole number of half-wavelengths between them.
 - [Why does a thrown ball follow a parabola?](https://axiomlessons.com/lessons/why-a-thrown-ball-traces-a-parabola/): A thrown ball follows a parabola because it makes two motions at once. Sideways, nothing pushes it, so it drifts at a steady speed and its distance along grows with time.
@@ -65,6 +66,7 @@ Plain-language answers drawn from each of the 89 Axiom Originals (full text: htt
 - [Why does time slow down near a black hole?](https://axiomlessons.com/lessons/why-time-slows-near-a-black-hole/): Time slows near a black hole because a clock deep in gravity really ticks slower.
 - [Why do two slightly out-of-tune notes throb?](https://axiomlessons.com/lessons/why-two-close-notes-throb/): Two slightly out-of-tune notes throb because their waves drift in and out of step.
 - [Why do we have seasons?](https://axiomlessons.com/lessons/why-we-have-seasons/): We have seasons because Earth's axis is tipped 23.4° and keeps pointing the same way all year.
+- [Why do you see fireworks before you hear them?](https://axiomlessons.com/lessons/why-you-see-fireworks-before-you-hear-them/): You see fireworks before you hear them because light crosses the field almost at once, while sound travels at about 343 m/s, nearly a million times slower.
 
 ### Math (https://axiomlessons.com/math/)
 - [What is an integral?](https://axiomlessons.com/lessons/how-an-integral-adds-up-slices/): An integral is the number that sums of thin slices close in on. To find how far something travels, cut the trip into short moments, multiply each moment's speed by its length, and add them up.
@@ -131,6 +133,7 @@ Plain-language answers drawn from each of the 89 Axiom Originals (full text: htt
 - [What does pH measure?](https://axiomlessons.com/lessons/what-ph-really-measures/): pH measures hydrogen ions, H⁺, counted in powers of ten. Each step down the scale means ten times as many H⁺, so lemon juice at pH 2 holds 100,000 times the hydrogen ions of pure water at pH 7.
 - [What's inside an atom?](https://axiomlessons.com/lessons/whats-inside-an-atom/): Inside an atom is a tiny, heavy nucleus of protons and neutrons, wrapped in a thin cloud of electrons.
 - [Where does rain come from?](https://axiomlessons.com/lessons/where-rain-comes-from/): Rain comes from water that evaporated, mostly from the sea, and rose into the sky as invisible vapor.
+- [Why do phone batteries die in the cold?](https://axiomlessons.com/lessons/why-phone-batteries-die-in-the-cold/): A phone that dies in the cold still has charge in its battery. Cold slows the lithium ions crossing the cell, so its internal resistance rises.
 - [Why does salt disappear when it dissolves in water?](https://axiomlessons.com/lessons/why-salt-disappears-in-water/): Salt doesn't disappear when it dissolves: it comes apart. Water molecules have a slightly negative end and a slightly positive end, so they pull the sodium and chloride ions off the salt crystal one by one and wrap each ion in a shell of water.
 - [Why do some reactions give off heat and others take it in?](https://axiomlessons.com/lessons/why-some-reactions-give-off-heat/): A reaction gives off heat when the bonds it makes are stronger than the bonds it breaks.
 - [Why do volcanoes erupt?](https://axiomlessons.com/lessons/why-volcanoes-erupt/): Volcanoes erupt mostly because of gas. Hot rock melts where the pressure drops or water gets in, and the less dense magma rises into a chamber.

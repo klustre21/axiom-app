@@ -1,6 +1,6 @@
 # Axiom lessons: full text
 
-> Plain-language answers drawn from the 89 Axiom Originals, the ready-made interactive lessons in Axiom, an iPhone and iPad app for learning math, physics, coding and science by doing (App Store: https://apps.apple.com/app/id6795968100). Each lesson below is also a web page; cite its URL. Science lessons are general education, not medical advice.
+> Plain-language answers drawn from the 92 Axiom Originals, the ready-made interactive lessons in Axiom, an iPhone and iPad app for learning math, physics, coding and science by doing (App Store: https://apps.apple.com/app/id6795968100). Each lesson below is also a web page; cite its URL. Science lessons are general education, not medical advice.
 
 ## Physics
 
@@ -530,6 +530,43 @@ F × d = ½mv²
 
 **How much more energy does a car have at twice the speed?** Four times as much. A 1,200 kg car carries 60 kJ at 10 m/s and 240 kJ at 20 m/s, because kinetic energy, ½mv², counts speed twice. It also takes four times the braking distance.
 
+### Why does a champagne cork fly?
+URL: https://axiomlessons.com/lessons/why-a-champagne-cork-flies/
+
+A champagne cork flies because carbon dioxide gas under it presses far harder than the air outside. At 20 °C the gas is at about 7.5 bar and the air at about 1 bar, which leaves a force of about 166 N on the cork. Ease the cork until it slips, and that force throws it out.
+
+#### Where does the force come from?
+
+Ease the wire cage off a bottle of champagne and the cork can leave the neck at around 50 km/h. There is no spring inside, just wine and a little gas. Under the cork sits a pocket of carbon dioxide, and its pressure is the force on each square centimeter.
+
+Pressure here is in bar, counted from a vacuum, so the air around you is about 1 bar. In a bottle from the fridge, at 6 °C, the pocket is at about 4.7 bar. Let the same bottle stand at 20 °C and it reaches about 7.5 bar, 60% more.
+
+#### Why does a warm bottle push harder?
+
+Warming the gas alone would add just about 5%. The rest comes from the wine. At room temperature, over 95% of the carbon dioxide is dissolved, spread through the wine. Warm wine holds less, so a little of it leaves into the small pocket above, which fills fast. Between 0 °C and 30 °C, about 3% of the gas moves, yet the pressure climbs from about 3.8 bar to about 10.2 bar, because the pocket is tiny.
+
+The rule behind this is Henry's law: the gas a liquid holds is proportional to the gas pressure above it, and colder liquid holds more for each bar. The climb is a curve, too: each 10 °C adds more than the last.
+
+#### How big is the force on the cork?
+
+Force is pressure times area, less the air's 1 bar pushing back outside. The neck's opening is about 1.8 cm across, about 2.5 cm². At 20 °C that makes about 166 N, the weight of about 17 kg. The same pressure presses on the base, roughly 8 cm across inside, with about 3.3 kN. That is twenty times more, so the glass is thick.
+
+A bottle kept in a cellar at 12 °C holds about 5.8 bar. The difference from the air outside is 4.8 bar, or 480,000 Pa, and the opening's area is π × 0.009² ≈ 0.000254 m². So the force is about 122 N, the weight of about 12 kg.
+
+force = (gas pressure − air pressure) × area
+
+#### What happens when the cork slips?
+
+Until then the cork is gripped: squeezed into the neck, held by friction and the wire cage. Take the cage off, ease the cork until it slips, and the gas takes over. As the cork rises, the gas spreads and its pressure falls, so the force drops from about 166 N to 119 N, still plenty. Rushing out, the gas cools, and you see a wisp of fog.
+
+Between fridge and room, the force on the cork is roughly 90 to 170 N. These figures treat the gas as settled and leave out the cork's grip. Eye doctors advise chilling the bottle and pointing it away from everyone, yourself included: a fast cork can hurt an eye.
+
+**Does shaking a sealed bottle raise the pressure?** Not once it settles. Shake a sealed bottle hard, leave it for an hour at the same temperature, and its pressure is the same as before: shaking adds no gas. Opened right after shaking, though, its tiny bubbles let the gas leave the wine at once. That is the gush, and eye doctors note the cork can come out faster.
+
+**Should you chill champagne before opening it?** Eye doctors advise it, along with pointing the bottle away from everyone, yourself included. Cold wine holds more of its gas, so less sits under the cork: about 4.7 bar at 6 °C, against about 7.5 bar at 20 °C.
+
+**Why does a bottle of fizzy water feel softer from the fridge?** Colder liquid holds more carbon dioxide, so less of it sits in the space at the top and the pressure there is lower. Let it warm up and the bottle firms again. The plastic hasn't gone soft: cold plastic is, if anything, stiffer.
+
 ### Why does a skater spin faster with arms pulled in?
 URL: https://axiomlessons.com/lessons/why-a-spinning-skater-speeds-up/
 
@@ -989,6 +1026,45 @@ This picture leaves out the air and the oceans, which soak up heat and make the 
 **Why is Oslo colder than the equator in March, when both get 12 hours of daylight?** With equal days, the difference is the slant. Quito's noon Sun is nearly overhead while Oslo's is 28° high, so Oslo's light spreads each beam over about twice the ground, and every square meter gets about half as much.
 
 **How high does the noon Sun get in Oslo in June?** About 53.3°. Oslo is 60° north and the mid-June Sun stands overhead at 23.3° north, so Oslo is 36.7° of latitude from it, and its noon Sun stands 90 − 36.7 = 53.3° high.
+
+### Why do you see fireworks before you hear them?
+URL: https://axiomlessons.com/lessons/why-you-see-fireworks-before-you-hear-them/
+
+You see fireworks before you hear them because light crosses the field almost at once, while sound travels at about 343 m/s, nearly a million times slower. The flash and the boom leave the burst together, but the boom needs about 3 seconds for every kilometer. The wait is the sound's travel time.
+
+#### Does the bang go off late?
+
+No. If the boom simply started late, the wait would never change. But it grows with distance. From 500 m away the boom comes about 1.5 s after the flash, the same for every burst. Walk back to 1,000 m and the wait is about 2.9 s, twice as long for twice the distance. At 1,200 m it is about 3.5 s.
+
+Light takes time too, just very little. At about 300,000 km/s, it crosses 1 km in about 3.3 millionths of a second. The speed of sound, how fast sound crosses the air, is about 343 m/s at 20 °C. So over the same 1,000 m the flash needs a few millionths of a second, and the boom about 2.9 s.
+
+#### What takes the sound so long?
+
+Sound has to be handed on. The burst shoves the air beside it, that air shoves the next, and the shove travels out as a compression: a band of squeezed air. Each layer of air moves just a little and springs back. What travels the whole way is the squeeze.
+
+A big shell booms louder, but its boom doesn't arrive sooner. A louder sound squeezes the air harder, and a higher one makes sharper squeezes. At any distance you'd stand, neither changes how fast the squeeze is handed on. That is why a show's booms and crackles reach you in step.
+
+#### Why is the wait longer on a cold night?
+
+The air's temperature sets the speed. Warmer molecules move faster, so each passes the squeeze on sooner. Each °C adds about 0.6 m/s: sound travels at about 325 m/s at −10 °C and about 349 m/s at 30 °C, so it is about 7% slower on the cold night. Denser air alone is no quicker: it is heavier to shove but pushes back harder, and the two cancel.
+
+From a seat 1,000 m from the bursts, that makes the wait about 3.08 s on a −10 °C winter night against 2.87 s on a 30 °C summer one: about 0.2 s longer in winter.
+
+speed of sound in m/s ≈ 331 + 0.6 × temperature in °C
+
+#### How far away is the burst?
+
+The wait tells you. Plotted against distance, it is a straight line through zero, about 2.9 s a kilometer on a 20 °C night. So count the seconds from flash to boom and divide by 3 to get kilometers.
+
+For a closer answer, use the temperature. On a −5 °C night sound travels at about 331 + 0.6 × (−5) = 328 m/s, so a boom that comes 2.5 s after its flash started about 328 × 2.5 = 820 m away.
+
+These figures treat the air as still and at one temperature. Real wind and layers of warmer and cooler air speed, slow and bend the sound a little, and right beside a big blast the shock front starts out faster.
+
+**How far away is lightning if you count 9 seconds?** About 3 km. Thunder is the sound of the strike, so the same rule holds: 9 s at about 343 m/s is about 3,100 m. The flash's own trip takes about 10 millionths of a second.
+
+**Does a louder firework reach you sooner?** No. A louder boom squeezes the air harder, but at any distance you'd stand, the squeeze is handed on at the same speed, about 343 m/s at 20 °C. A loud boom and a high crackle set off together arrive in step.
+
+**Does sound travel faster in warm air or cold air?** In warm air. Warmer molecules move faster, so each passes the squeeze on sooner. Sound travels at about 325 m/s at −10 °C and about 349 m/s at 30 °C, and each °C adds about 0.6 m/s.
 
 ## Math
 
@@ -3527,6 +3603,43 @@ On land, rain soaks in or runs downhill into rivers and back to the sea: runoff.
 **Why is the far side of a mountain often dry?** Past the top, air sinks down the far side. Sinking air is compressed, so it warms, and warming air takes its water back as vapor. The droplets evaporate again and the cloud clears, leaving the far side in a rain shadow.
 
 **Is the air higher up warmer because it is nearer the Sun?** No, it is colder. Air higher up is at lower pressure, so rising air expands, and expanding air cools, about 10 °C a kilometer at first.
+
+### Why do phone batteries die in the cold?
+URL: https://axiomlessons.com/lessons/why-phone-batteries-die-in-the-cold/
+
+A phone that dies in the cold still has charge in its battery. Cold slows the lithium ions crossing the cell, so its internal resistance rises. A burst of current then drags the voltage below the lowest the phone can run on, and it switches itself off. Warm it, switch it on, and the charge is there.
+
+#### Did the cold drain the battery?
+
+No. On a freezing day your phone says 40%, you open the camera, and the screen goes black. Take the phone indoors, let it warm and switch it on, and it shows about 40% again. The cold didn't take the charge; it locked it in.
+
+Apple designs iPhone for air between 0 and 35 °C and says very cold conditions can make it turn off. It also says battery life returns to normal once the phone is back in warmer air.
+
+#### What locks the charge in?
+
+Inside the cell, lithium ions cross from graphite to a metal oxide. Each is a lithium atom that has given up an electron. They cross through the electrolyte, a liquid that passes ions but not electrons, so the electrons go the long way: through the phone. Each ion that crosses sends one electron through the phone, and that flow is the current.
+
+Cold slows the ions in the electrolyte, and slows them more where they leave the graphite and enter the oxide. That drag is the cell's internal resistance, how hard it resists the current. In one model cell it is 0.10 Ω at 20 °C and about 0.60 Ω at −20 °C.
+
+#### Why does the phone switch itself off?
+
+Part of the cell's voltage, about 3.7 V, is lost inside: current times internal resistance never reaches the phone. Below its cutoff voltage, the lowest it runs on, a phone switches itself off to protect its electronics. Say the cutoff is 3.2 V. At −20 °C and 2 A, the model cell would lose 1.21 V inside, so the phone goes dark. At 0.5 A it loses just 0.30 V, and the phone runs.
+
+Now take a cold cell of 3.7 V with an internal resistance of 0.4 Ω, and a camera that draws 1.5 A. Inside, 1.5 × 0.4 = 0.6 V is lost, so the phone gets 3.7 − 0.6 = 3.1 V. That is under 3.2 V, so it switches off.
+
+volts for the phone = cell voltage − current × internal resistance
+
+#### How cold is too cold?
+
+It depends on what the phone is doing. At 2 A, the volts the model phone gets climb steeply out of the cold, then level off, and they cross the cutoff near 0 °C. Taken outside on a freezing day with the camera drawing 2 A, it goes dark just below freezing, five minutes out.
+
+Real phones differ. The model holds its cell at 3.7 V, but a real cell's voltage falls as it empties, so a low battery cuts out sooner. And charging a very cold cell can plate lithium metal onto the graphite and harm it for good, one reason phones may pause charging in the cold.
+
+**What is most likely to switch a phone off in the cold?** A job that draws a lot of current, like filming with the light on. The volts lost inside the battery are current times resistance, so in a cold cell a big current can drop the phone below its cutoff, while light jobs such as reading a message run on.
+
+**Where should you keep your phone on a cold day?** In an inner pocket, warmed by your body. A warmer cell has a lower internal resistance, so the same current loses fewer volts inside and the phone stays above its cutoff.
+
+**Can you charge a phone when it is very cold?** Your phone may pause charging until it warms up, and for good reason: charging a very cold cell can plate lithium metal onto its graphite and harm the cell for good.
 
 ### Why does salt disappear when it dissolves in water?
 URL: https://axiomlessons.com/lessons/why-salt-disappears-in-water/
