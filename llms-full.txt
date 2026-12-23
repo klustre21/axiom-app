@@ -383,35 +383,39 @@ a = net force ÷ total mass
 ### How does a rocket move in space with nothing to push against?
 URL: https://axiomlessons.com/lessons/what-pushes-a-rocket-through-empty-space/
 
-A rocket pushes against its own exhaust. It throws mass backward, and by Newton's third law the exhaust pushes the rocket forward just as hard. It needs nothing outside itself, so it works in empty space, even better than in air. Its thrust is the mass of exhaust thrown out each second times the exhaust's speed.
+A rocket pushes against its own exhaust. It throws mass backward, and by Newton's third law the exhaust pushes the rocket forward just as hard. It carries everything it pushes on, so it needs no air or ground. Air even gets in the way: a rocket engine gives more thrust in a vacuum than at sea level.
 
 #### Pushing with nothing to push on
 
-In 1920 a major newspaper mocked rocket pioneer Robert Goddard. In space, it said, a rocket would have nothing to push against, so it could never move. In 1969, as Apollo 11 flew to the Moon, the paper printed a correction.
+In 1920 a major newspaper mocked rocket pioneer Robert Goddard: in space, it said, a rocket would have nothing to push against. In 1969, as Apollo 11 flew to the Moon, the paper printed a correction.
 
-Test the idea with nothing to push on. You're a 60 kg astronaut floating beside a 15 kg crate, and you shove it away with 90 N. The crate pushes back on you with 90 N, the other way. It leaves at 1 m/s and you drift off at 0.25 m/s, four times slower, because you have four times its mass. Momentum, mass × speed, balances: 60 × 0.25 = 15 for you and 15 × 1 = 15 for the crate, in opposite directions.
+Test the idea with nothing to push on. You're a 60 kg astronaut floating beside a 15 kg crate, and you shove it away with a force of 90 newtons (N). The crate pushes you back with 90 N, the other way: you can't push something without it pushing you just as hard. It leaves at 1 m/s, and you drift the other way at 0.25 m/s. No air or ground was needed.
 
-#### A rocket throws its exhaust like the crate
+#### Why does the crate leave faster than you?
 
-A rocket works the same way: it is you, and its exhaust is the crate. It throws mass backward, and the exhaust pushes back. The thrust is the mass of exhaust thrown out each second, ṁ, times the exhaust speed, vₑ. A 2,000 kg rocket throwing out 10 kg of exhaust a second at 1,500 m/s gets 15 kN of thrust, which can't lift it. At 3,000 m/s it gets 30 kN, which beats its 19.6 kN weight and leaves 10.4 kN upward, so it climbs.
+The two pushes match and last just as long, so mass × speed matches too. That product is called momentum: 15 kg × 1 m/s for the crate and 60 kg × 0.25 m/s for you. Both are 15. Swap in a 30 kg crate and the same shove sends it off at 0.5 m/s: twice the mass, half the speed. A 60 kg crate, the same mass as you, leaves as fast as you do.
 
-Each force comes in a pair, one on each body. The thrust and the weight act on the rocket; their partners act on the exhaust and on Earth. Air plays no part. Surrounding air pressure just resists the exhaust as it leaves, so a rocket engine gives more thrust in a vacuum than at sea level. Apollo 11's Saturn V threw about 13,000 kg of exhaust a second at about 2,600 m/s, for about 34 MN of thrust.
+momentum = mass × speed
 
-thrust = ṁ × vₑ
+#### A rocket's exhaust does the crate's job
 
-#### Why a rocket has to be mostly fuel
+A rocket has no crate to shove. Its engine burns fuel into hot gas, the exhaust, and throws it out of the back at high speed. The rocket pushes the exhaust back, and the exhaust pushes the rocket forward just as hard. So a rocket brings along the very thing it pushes on.
 
-The price is fuel. A rocket must carry its fuel, and the fuel must push the fuel still aboard. The speed a rocket gains depends on its exhaust speed and on the ratio of its launch mass, m₀, to its empty mass, m₁. With a 3 km/s exhaust, a rocket that is half fuel gains 2.1 km/s and one that is 90% fuel gains 6.9 km/s, and the last few percent add the most.
+Every bit of exhaust gives another push, so the speed climbs until the engine stops. Take a rocket at rest with a full tank, far from any air or ground, that fires for a minute. In one simulation it reaches 1.5 km/s at 30 s and 4.8 km/s at 60 s. The tank empties, so the same push moves less and less mass.
 
-Reaching low orbit takes about 9.4 km/s. With that 3 km/s exhaust, a rocket that is 95% fuel runs dry at 9.0 km/s, short of orbit. It takes about 96% fuel to get there, so each extra km/s costs more than the last.
+Air wouldn't help. The rocket pushes on its exhaust, not the air, and surrounding air pressure resists the exhaust as it leaves. That is why thrust is higher in a vacuum than at sea level.
 
-Δv = vₑ × ln(m₀ ÷ m₁)
+#### How fast does one puff of gas make you?
+
+Momentum gives the answer. A 200 kg probe throws 2 kg of gas backward at 300 m/s. The gas carries 600 back, so the probe carries 600 forward: 600 ÷ 200 = 3 m/s. In 10 seconds it drifts 30 m. A 50 kg probe that throws 1 kg of gas backward at 250 m/s moves at 250 ÷ 50 = 5 m/s. Fast gas and a heavy probe make a slow drift.
+
+probe's speed = gas mass × gas speed ÷ probe's mass
 
 **Does a rocket engine work better in a vacuum or in air?** In a vacuum. The rocket pushes on its exhaust, not on the air. Surrounding air pressure resists the exhaust as it leaves, so thrust is higher in a vacuum than at sea level.
 
 **How could an astronaut get back to a space station with nothing to grab?** Throw something away from the station. Floating 10 m out holding a 15 kg crate, throw it away from the station and it pushes you back toward it just as hard, the way a rocket's exhaust pushes the rocket. Kicking and swimming push on nothing, so they move nothing.
 
-**How much does a small puff of gas move a space probe?** A 100 kg probe that throws 1 kg of gas backward at 200 m/s gets 200 kg·m/s of momentum forward, so it moves at 200 ÷ 100 = 2 m/s. In one minute it drifts 120 m, and it keeps going.
+**How much does a small puff of gas move a space probe?** A 100 kg probe that throws 1 kg of gas backward at 200 m/s gets 200 kg·m/s of momentum forward, so it moves at 200 ÷ 100 = 2 m/s. In one minute it drifts 120 m.
 
 ### How long does a capacitor take to charge?
 URL: https://axiomlessons.com/lessons/what-sets-a-capacitors-time-constant/
@@ -654,33 +658,33 @@ A thrown ball follows a parabola because it makes two motions at once. Sideways,
 
 Throw a ball straight out sideways at 10 m/s from a 4.9 m ledge. Simply dropped, it would take 1 second to fall. Thrown, it also takes 1 second, and in that second it moves 10 m out, so it lands 10 m from the ledge.
 
-Sideways speed buys no time in the air. Fire a probe sideways from 45 m up while a twin drops beside it, and both take 3.03 s to land, whatever the sideways speed. At 35 m/s the fired probe lands 35 × 3.03 ≈ 106 m out. A level line joining the two stays level all the way down. Nothing hangs in the air like a cartoon character off a cliff: gravity pulls from the instant support is gone.
+Sideways speed buys no time in the air. Fire a probe sideways from 45 m up while a twin drops beside it, and both take 3.03 s to land, however fast the probe is fired. At 35 m/s it lands 35 × 3.03 ≈ 106 m out. A line joining the two stays level all the way down. Nothing hangs in the air like a cartoon character off a cliff: gravity pulls from the instant support is gone.
 
-x = vₓt
+distance along = sideways speed × time
 
 #### Two motions that ignore each other
 
-The flight splits in two. Sideways, nothing pushes the ball, so its speed holds. Downward, gravity adds about 9.8 m/s every second. For the ledge throw, the sideways speed stays at 10 m/s while the downward speed doubles, from 2.45 m/s at 0.25 s to 4.9 m/s at 0.5 s. Each motion ignores the other.
-
-The up-and-down motion runs on its own clock. Throw a ball straight up at 20 m/s and it climbs to 20.4 m at about 2 s, then follows the same arch back down: gravity slows the climb as steadily as it speeds the fall.
+The flight splits in two. Sideways, once the ball leaves your hand, nothing pushes it if we ignore air, so its speed stays at 10 m/s. Downward, gravity adds about 9.8 m/s of speed every second: at 0.5 s the ball is falling at about 4.9 m/s. The two motions don't affect each other. Throw the ball upward instead, and gravity slows the climb at that same steady rate.
 
 #### Why the shape is a parabola
 
-After t seconds, the ball has gone vₓt along and ½gt² down. The distance along grows with t; the drop grows with t squared. For the ledge throw, at 0.5 s the ball is 5.0 m along and 1.2 m down. At 1 s it is 10.0 m along and 4.9 m down: twice as far along, four times the drop. Equal steps along with ever bigger steps down make the curve a parabola.
+Along, the ball covers the same distance in every second. Down, it keeps speeding up, so it falls farther in each second than in the last. For the ledge throw, at 0.5 s the ball is 5 m along and 1.2 m down. At 1 s it is 10 m along and 4.9 m down: twice as far along, four times the drop. It falls for twice as long, and twice as fast on average, and 2 × 2 = 4. That is a parabola.
 
-The same two rules tell you where things land, ignoring air. A stone thrown sideways at 15 m/s from a 19.6 m cliff falls for 2 s, since ½ × 9.8 × 2² = 19.6, so it lands 15 × 2 = 30 m from the foot of the cliff.
+Where air hardly matters, every throw traces that curve: a basketball arcing into the hoop, water from a hose, a stone thrown off a cliff.
 
-x = vₓt    d = ½gt²
+#### How to work out where it lands
 
-#### A satellite is a throw that never lands
+In meters and seconds, a falling thing drops 4.9 × time × time, where 4.9 is half of gravity's 9.8. Say a ball leaves a 45 m rail sideways at 20 m/s. After 2 seconds it is 20 × 2 = 40 m along and 4.9 × 2 × 2 = 19.6 m down. After 3 seconds it is 60 m along and 4.9 × 3 × 3 = 44.1 m down, almost at the ground.
 
-Throw faster and the ball lands farther out, but the fall takes just as long. Fire a cannonball fast enough, about 8 km/s, and the ground curves away as fast as it falls. That is a satellite: a throw that never lands.
+The rule works backward too. A stone thrown straight out from a sea cliff at 12 m/s splashes down 4 seconds later, so the cliff is 4.9 × 4 × 4 = 78.4 m high. The 12 m/s moves the stone 48 m out to sea and adds nothing to the fall.
+
+drop in meters = 4.9 × time × time
 
 **What forces act on a ball after you throw it?** Ignoring air, just gravity, pulling down. Once the ball leaves your hand, nothing pushes it forward: its sideways speed carries on by itself. The force of the throw doesn't travel with the ball or slowly run out.
 
 **Does a ball thrown sideways land later than a dropped one?** No. Ignoring air, a ball thrown sideways and one dropped from the same height land together, because sideways speed doesn't change the fall. From 4.9 m, both take 1 second.
 
-**Where does a crate dropped from a moving plane land?** Ignoring air, right under the plane. From 500 m up, the fall takes √(2 × 500 ÷ 9.8) ≈ 10.1 s whatever the plane's speed, and the crate keeps the plane's 100 m/s all that time, landing about 1,010 m ahead of where it was released.
+**How far from a cliff does a stone thrown sideways land?** Multiply its sideways speed by the time it takes to fall. From a 19.6 m cliff the fall takes 2 s, since 4.9 × 2 × 2 = 19.6. So a stone thrown straight out at 15 m/s lands 15 × 2 = 30 m from the foot of the cliff, ignoring air.
 
 ### Why does moving in a circle need a force?
 URL: https://axiomlessons.com/lessons/why-circles-need-a-force/
@@ -882,35 +886,33 @@ The Moon has phases because the Sun always lights half of it, and as the Moon ci
 
 #### It isn't Earth's shadow
 
-Many people think the phases are Earth's shadow creeping across the Moon. But a few evenings after new moon, look west at sunset and a thin crescent hangs low in the sky, close to the setting Sun. Earth's shadow is a long, dark cone pointing straight away from the Sun, so it can't be what hides the rest of a Moon sitting near the Sun's direction.
+You may have heard that the phases are Earth's shadow falling on the Moon. But just after sunset, a thin crescent hangs in the west, close to the Sun. Earth's shadow is a long, dark cone pointing straight away from the Sun, so it can't be what hides the rest of a Moon near the Sun's direction.
 
-Even a thin crescent is half lit, as always. The Sun lights whichever half of the Moon faces it. A crescent shows you just a sliver of that sunlit half; the rest faces away from you.
+Even a thin crescent is half lit, as always. The Sun lights whichever half of the Moon faces it. A crescent shows you just a sliver of that sunlit half; the rest faces away from you. The dark part is the Moon's own night side.
 
 #### Looking down from above the North Pole
 
-Picture the orbit from above the North Pole, with sunlight coming from the left. At new moon the Moon sits between Earth and the Sun, so you face its night side, lost in the Sun's glare. At full moon it sits opposite the Sun, so you face its whole sunlit half. In between, at the quarters, you see half the face lit. The quarters are named for a quarter of the orbit, not a quarter of the face.
+Picture the orbit from above the North Pole, with sunlight coming from the left. At new moon the Moon sits between Earth and the Sun, so its lit half faces away from you. At full moon it sits opposite the Sun, so you face its whole lit half. A quarter of the way around from new moon, you see half the face lit.
 
-Watch at sunset, evening after evening, and the Moon sits about 12° farther from the Sun each time and shows more of its lit half: half its face at 90° from the Sun, all of it at 180°, opposite the Sun.
+The sky at sunset shows the same thing, evening after evening. The farther the Moon is from the Sun, the more of its lit half you see. About a week after new moon it stands at 90° from the Sun, and half its face is lit.
 
-If θ is how far around its orbit the Moon is from new moon, the share of the face you see lit is (1 − cos θ) ÷ 2: none at new moon, half at the quarters, all at full.
+#### How many days from one phase to the next?
 
-share lit = (1 − cos θ) ÷ 2
+The Moon passes every spot on its orbit and comes back to new moon in about 29.5 days. Its place tells you the date, and the date tells you the phase. Full moon comes halfway around, on about day 14.8.
 
-#### Why the Moon rises later every day
+Cut the orbit into eight equal steps and each one takes 29.5 ÷ 8 ≈ 3.7 days. New moon to full moon is four steps: 4 × 3.7 ≈ 14.8 days. From a thin crescent one step past new moon, full moon is three steps on: 3 × 3.7 = 11.1 days. The next new moon is seven steps on, because the Moon never turns back: 7 × 29.5 ÷ 8 ≈ 25.8 days.
 
-The Moon keeps moving around its orbit, lining up with the Sun again every 29.5 days. Earth spins the same way, so each day it must turn a little further to bring the Moon over your horizon. New moon rises with the Sun, at 6 am; full moon, 14.8 days on, rises 12 hours later in the day. Moonrise slips once around the clock a month, so 29.5 days hold just 28.5 moonrises, each about 1,440 ÷ 28.5 ≈ 50.5 minutes later than the last.
-
-A week after new moon, the Moon rises about 7 ÷ 29.5 of 24 hours, roughly 5.7 hours, after the Sun: near midday. It is high in the south at sunset, at first quarter.
+days ≈ steps × 3.7, with eight steps to a full circle
 
 #### When Earth's shadow does reach the Moon
 
-Earth's shadow does sometimes fall across the Moon: that is a lunar eclipse. Because the shadow points away from the Sun, it can reach the Moon just at full moon. Most months the Moon's orbit, tipped about 5°, carries it just above or below the shadow.
+Earth's shadow does sometimes fall across the Moon: that is a lunar eclipse. The shadow points straight away from the Sun, and the Moon is on that side when it is full, so no other phase can have one. Most months the Moon's orbit, tipped about 5°, carries it just above or below the shadow.
 
-**What phase is the Moon in during a lunar eclipse?** Always full. Earth's shadow points away from the Sun, toward where the full Moon sits, so it can reach the Moon just at full moon. Most months the Moon's orbit, tipped about 5°, carries it above or below the shadow.
+**What phase is the Moon in during a lunar eclipse?** Always full. Earth's shadow points straight away from the Sun, and the full Moon is on that side. Most months the Moon's orbit, tipped about 5°, carries it just above or below the shadow, so most full moons pass without an eclipse.
+
+**How long is it from new moon to full moon?** About 14.8 days, half of the 29.5 days the Moon takes to come back to new moon. About a week after new moon, a quarter of the way around, you see half its face lit.
 
 **What does Earth look like from the Moon at new moon?** Fully lit. At new moon the Moon sits between Earth and the Sun, so the side of Earth facing it is in full sunlight. Seen from the Moon, Earth's phase is always the opposite of the Moon's.
-
-**How much later does the Moon rise each day?** About 50 minutes. Moonrise slips once around the clock a month, so 29.5 days hold just 28.5 moonrises, each about 50.5 minutes later than the last: about 24 h 50 min apart.
 
 ### Why does time slow down near a black hole?
 URL: https://axiomlessons.com/lessons/why-time-slows-near-a-black-hole/
@@ -1448,45 +1450,41 @@ v̄ = 20 + 5h
 ### Does 50% off and then another 50% off make 100% off?
 URL: https://axiomlessons.com/lessons/what-a-percentage-actually-is/
 
-No. 50% off and then another 50% off leaves you paying a quarter of the price, not nothing. A percent is always hundredths of some base. The first 50% is half of $100, so the sale price is $50; the second 50% is half of that $50. You pay $25. Percents of different bases don't add up.
+No. 50% off and then another 50% off leaves you paying a quarter of the price, not nothing. A percent is always hundredths of some base. The opening 50% is half of $100, so the sale price is $50; the extra 50% is half of that $50. You pay $25. Percents of different bases don't add up.
 
 #### A percent is hundredths of a base
 
-Take one whole and cut it into 100 equal squares. 30% is 30 of those squares: that's all a percent means, "per hundred". So 30% is 30 of every 100.
+Take one whole and cut it into 100 equal squares. 30% is 30 of those squares: "per cent" is from the Latin for "per hundred".
 
-But 30 squares of what? The square stands for the base, the whole the percent is taken from. 30% of $50 is $15, and 30% of $100 is $30. Same 30 squares, different base, different amount.
+But 30 squares of what? The whole they are cut from is called the base. If the base is $50, each square is worth 50¢ and 30% is $15. If it is $150, each square is worth $1.50 and 30% is $45. Same 30 squares, different base, different amount.
 
-30% = 30/100 = 0.3
+p% of the base = p ÷ 100 × base
 
 #### Every percent is a multiplier
 
-Since 30% is 30/100 = 0.3, taking 30% of any amount is multiplying by 0.3: 0.3 × 50 = 15, and 0.3 × 80 = 24. A discount is a multiplier too. 30% off leaves 70% to pay, so the price × 0.7. An $80 jacket at 25% off costs 75% of $80: × 0.75 gives $60, in one step instead of working out 25% and then subtracting it.
+Since 30% is 30 hundredths, 30 ÷ 100 = 0.3, taking 30% of any amount is multiplying by 0.3: 0.3 × 50 = 15. A discount is a multiplier too. Take 25% off an $80 jacket and 75% is left to pay, so 80 × 0.75 = $60, in one step instead of working out the 25% and subtracting it. With 65% off, 35% is left, and 80 × 0.35 = $28.
 
-Going up works the same way. Add a 15% tip to a $62 bill: 10% is $6.20 and 5% is half of that, $3.10, so the tip is $9.30 and you pay $71.30. In one step, that's the bill × 1.15.
-
-up p%: × (1 + p/100)   down p%: × (1 − p/100)
+Going up works the same way. Adding 10% makes 110% of the amount, so you multiply by 1.1. Adding a 15% tip makes 115%, so you multiply by 1.15.
 
 #### Why two discounts don't add
 
-Back to the jacket. The first 50% off takes half of $100, so the sale price is $50. The till's extra 50% is taken from that sale price, not from $100, so it takes half of $50. You pay $25. Two halves of different things never make a whole.
+Back to 50% off and then 50% off again. The opening 50% takes half of $100, so the sale price is $50. The extra 50% is taken from that sale price, not from $100, so it takes half of $50. You pay $25. Carry on and the price goes to $12.50, then $6.25. Each cut takes half of what's left, so it never reaches zero.
 
-The same thing happens with any repeated percent. Take 10% off a $100 item, then 10% off the new price, ten times over. Each 10% comes off a smaller price: $10, then $9, then $8.10. The drops shrink, and ten rounds still leave about $35.
-
-It catches pay changes too. A 20% raise and then a 20% cut leave you with 1.2 × 0.8 = 0.96, or 96% of where you started, because the cut is 20% of the bigger, raised pay. A 10% raise and a 10% cut do the same: $100, then $110, then $99.
+Ups and downs don't cancel for the same reason. A $100 ticket goes up by 50%, then the new price is cut by 50%. The rise is 50% of $100, but the cut is 50% of $150, so the ticket ends at $75. Up 10% and then down 10% ends at $99.
 
 100 × 0.5 × 0.5 = 25
 
-#### When percents do add up
+#### When percents follow each other, multiply
 
-Some percents do add: shares of one base. If your monthly pay is the whole square, 100%, then rent, food, savings and travel are slices of that same pay, and together they make 100%. A raise or a jacket's discount has a different base, so it doesn't belong in that sum. When you meet a percent, ask what it's a percent of.
+Two changes need two multipliers, and each one works on the latest price. A $60 pair of shoes has 20% off, with 10% tax added to the sale price. 20% off leaves 80%, so × 0.8. The tax makes it 110%, so × 1.1. You pay 60 × 0.8 × 1.1 = $52.80.
+
+A $150 coat has 40% off, with 20% tax added to the sale price. That is 150 × 0.6 = $90, then 90 × 1.2 = $108. The tax's base is the $90 sale price, and × 0.2 would give the tax alone, $18. So whenever you meet a percent, ask what it's a percent of.
 
 **What is 40% of 65?** 26. 40% means 40/100 = 0.4 of the base, and 0.4 × 65 = 26. Or: 10% of 65 is 6.5, and four of those make 26.
 
 **If your pay rises 20% and then is cut 20%, are you back where you started?** No, you earn 96% of the original. The rise makes your pay 1.2 times the original, and the cut leaves 0.8 of that bigger amount: 1.2 × 0.8 = 0.96.
 
-**How do you work out a 15% tip on a $62 bill?** Find 10% first, $6.20, then half of that for 5%, $3.10. The tip is $9.30, so you pay $71.30. In one step: $62 × 1.15.
-
-**Do ten 10% discounts add up to 100% off?** No. Each 10% comes off the new, smaller price: $10 off $100, then $9, then $8.10, and so on. After ten rounds about $35 is still left to pay.
+**How do you take 25% off a bill and then add a 15% tip?** Multiply twice. On an $80 bill, 25% off leaves 75%: 80 × 0.75 = $60. A 15% tip on the reduced bill makes 115% of that: 60 × 1.15 = $69.
 
 ### What do sine and cosine actually measure?
 URL: https://axiomlessons.com/lessons/what-sine-and-cosine-really-measure/
@@ -1727,43 +1725,45 @@ The same squaring means a pizza 3 times as wide has 3 × 3 = 9 times the area, a
 ### Why does compound interest grow so fast?
 URL: https://axiomlessons.com/lessons/why-compound-growth-explodes/
 
-Compound growth explodes because each gain is worked out on everything already grown, so the gains themselves keep growing. $100 at 10% a year adds $10, then $11, then $12.10, doubling about every 7.3 years. A penny doubled 29 times becomes $5.37 million, while $1,000 a day for 30 days makes $30,000.
+Compound growth explodes because each gain is worked out on everything already grown, so the gains themselves keep growing. $100 at 10% a year adds $10, then $11, and doubles about every 7.3 years. A penny doubled every morning reaches $5.37 million in 30 days, while $1,000 a day makes $30,000.
 
 #### A penny that doubles, or $1,000 a day?
 
-Someone offers you a choice for the next 30 days: $1,000 every morning, or one penny on day 1 that doubles every morning: 1¢, then 2¢, 4¢, 8¢. A week in, the thousands lead $7,000 to 64¢. On day 20 the penny pile is still just $5,243.
+Someone offers you $1,000 every morning for 30 days, or one penny today that doubles every morning: 1¢, 2¢, 4¢, 8¢. A week in, the thousands lead, $7,000 to 64¢. The penny doesn't take the lead until day 23, with $41,943 against $23,000.
 
-By day 30 it is $5.37 million: 29 doublings of 1¢, about 180 times the steady $30,000. Each doubling adds as much as the whole pile so far, so the last few days add more than all the days before them.
+By day 30 it is $5.37 million: 29 doublings of 1¢, about 180 times the steady $30,000. Each doubling adds as much as the whole pile so far, so the big jumps come last.
 
 #### Interest on interest
 
-No bank doubles your money daily, but the same thing happens more slowly. Put $100 in an account paying 10% a year and leave it there. Each year's 10% is worked out on everything already in the account. Year 1 adds $10, year 2 adds $11 and year 3 adds $12.10: the interest itself earns interest. That is compound growth.
-
-So each year multiplies the balance by 1.10, its growth factor, and n years multiply it by 1.10 n times. The balance crawls, then climbs: about $1,745 by year 30, over four times the $400 that a plain $10 a year gives. That leaves out fees and taxes.
-
-A = 100 × 1.1ⁿ
+No bank doubles your money daily, but the same thing happens more slowly. Put $100 in an account that pays 10% a year and leave everything in it. Each year's 10% is worked out on the whole balance. Year 1 adds $10, so the balance is $110 and year 2 adds $11. Year 4 adds $13.31, 10% of $133.10. Last year's interest is earning interest too. That is compound growth: every year multiplies the whole balance by 1.1.
 
 #### Doubling time and the rule of 70
 
-The climb has a steady rhythm. The $100 becomes $214 by year 8, $418 by year 15 and $814 by year 22: one doubling every 7.3 years, however big the balance. That span is the doubling time, and after k doublings you hold $100 doubled k times.
+The $100 passes $200 after about 7 years, and takes about 7 years again to get from $200 to $400. There is twice as much to add, but twice as much money earning it. By year 22 it is $814. The doublings come 7.3 years apart, however big the balance. That gap is the doubling time.
 
-Every rate has its own doubling time, and a shortcut reads it: divide 70 by the rate in percent. At 7% money doubles in 10.2 years and at 2% in 35, and the rule lands close at everyday rates. It makes long waits easy to judge. At 7% a year, $500 becomes about $1,000 in 10 years, so reaching $4,000 takes three doublings, about 30 years, not 8 times as long.
+Every rate has its own, and there's a shortcut: divide 70 by the rate in percent. At 10% that gives 7 years, close to the true 7.3. At 7% it gives 10, and the true time is 10.2. It stays close for rates up to about 10%.
 
-doubling time ≈ 70 ÷ r
+doubling time in years ≈ 70 ÷ rate in percent
+
+#### Decades in your head
+
+Now you can judge long waits. Put $300 in at 7% a year for 30 years. It doubles about every 10 years, so that is 3 doublings, or about $2,400. Year by year it comes to $2,284, so the shortcut is close. At 5% a year, $500 doubles every 14 years, so 56 years hold 4 doublings. That is 2 × 2 × 2 × 2 = 16 times bigger: about $8,000.
+
+Towns can compound like money, since people who are born have children too. A town of 5,000 that grows by 2% a year doubles every 35 years, so after 105 years it has about 40,000 people.
 
 #### Does paying interest more often help?
 
-Picture a bank paying 100% a year on $1. Paid once, you end with $2. Split the 100% into equal payments and interest that arrives sooner starts earning sooner: twice a year gives $2.25, 4 times gives $2.44 and 12 times gives $2.61.
+Picture a bank paying 100% a year on $1. Paid once, at the end, it makes $2. Paid in two halves it makes $2.25, because interest that arrives sooner starts earning sooner. Paid 4 times it makes $2.44, and 12 times $2.61.
 
-More payments always help, but less and less. Daily pays $2.7146, 2¢ more than weekly, and hourly pays $2.7181, a third of a cent more. The amounts close in on the number e = 2.71828 and never pass it. Compounded nonstop, each year multiplies money by e, so $1 grows to e × e = e² ≈ $7.39 in 2 years.
+More payments always help, but less and less. Weekly pays $2.6926, daily $2.7146, and hourly adds a third of a cent. The amounts close in on a number called e, about 2.71828, and never pass it.
 
-e = limit of (1 + 1/n)ⁿ as n → ∞
+$1 becomes (1 + 1/n)ⁿ dollars, with n payments a year
 
-**What is the rule of 70?** A shortcut for doubling time: divide 70 by the yearly growth rate in percent. At 7% a year money doubles in 10.2 years, and at 2% in 35. When you see a savings or loan rate, divide 70 by it to get roughly how many years until it doubles.
+**What is the rule of 70?** A shortcut for doubling time: divide 70 by the yearly growth rate in percent. At 7% a year it gives 10 years, and the true time is 10.2. At 2% it gives 35. It stays close for rates up to about 10%.
 
 **Which kinds of growth compound?** Anything that earns on what it already holds. Savings earning 3% a year, left alone, compound: each year's gain grows with the balance, like the doubling penny. A jar you add $50 to every week, or a salary that rises $1,000 every year, grows by the same amount each time, like the steady $1,000 a day.
 
-**Does compounding more often make money grow without limit?** No. At 100% a year, paying once gives $2, 12 times a year $2.61, daily $2.7146 and hourly $2.7181. The year-end amount levels off, closing in on e ≈ 2.718 and never passing it.
+**Does compounding more often make money grow without limit?** No. At 100% a year, $1 paid once becomes $2, paid 12 times a year $2.61 and paid daily $2.7146. Even a payment every second makes about $2.72. The amounts close in on e, about 2.718, and never pass it.
 
 ### Why is multiplication really area?
 URL: https://axiomlessons.com/lessons/why-multiplying-is-really-area/
@@ -2588,13 +2588,13 @@ Every list of waiting tasks needs one of these two orders. A stack returns the n
 ### What is a variable in programming?
 URL: https://axiomlessons.com/lessons/what-a-variable-really-is/
 
-A variable is a named box that holds one value. score = 2 stores 2 in the box: in code, = means store, not equals. So y = x copies x's current value into y, and storing into x later never touches y. With a list, the copied value is a reference, so in-place changes show through both names.
+A variable is a named box that holds one value. score = 2 stores 2 in the box: in code, = means store, not equals. So y = x copies x's current value into y, and storing into x later never touches y. That is true of numbers. A list is different: two names can share one.
 
 #### What does y hold after x = 5, y = x, x = 10?
 
-Many beginners say y holds 10. After all, y equals x, and x is 10. Run it and print(y) shows 5.
+It's tempting to say 10. After all, y equals x, and x is 10. Run it and print(y) shows 5.
 
-Each variable is a named box. x = 5 stores 5 in the box named x. y = x reads the value in x right now and stores a copy in y, so both boxes hold 5. Then x = 10 stores into x's box alone. y keeps the copy it got, because nothing stored into y again.
+Each variable is a named box. x = 5 stores 5 in the box named x. y = x reads the value in x right now and stores a copy in y, so both boxes hold 5. Then x = 10 stores into x's box alone. y keeps the copy it got, because y = x copied a value and left no link.
 
 ```python
 x = 5
@@ -2605,19 +2605,23 @@ print(y)  # 5
 
 #### In code, = means store
 
-An assignment stores a value in a box. score = 2 stores 2 in a box named score. A line can even read the very box it stores into: score = score + 3 reads score's 2, adds 3 and stores 5 back in the same box.
+An assignment stores a value in a box. score = 2 puts 2 in a box named score. A line can even read the very box it stores into: score = score + 3 reads score's 2, adds 3 and stores 5 back in the same box. The box holds one value, the latest.
 
-The order is always read first, then store. Run total = 1, then total = total + 3, then total = total * 2, and each line reads the latest total: 1, then 1 + 3 = 4, then 4 × 2 = 8. (In code, * means ×.) To ask whether x holds 5, most languages write x == 5, with two equals signs, because a single = already means store.
+That looks impossible as an equation, but as a step it's fine: read, then store. Run total = 1, then total = total + 3, then total = total * 2, and each line reads the latest total: 1, then 1 + 3 = 4, then 4 × 2 = 8. (In code, * means ×.)
 
 #### Why a variable isn't a spreadsheet cell
 
-A spreadsheet cell holding =A1*3 updates whenever A1 changes. A line of code doesn't: it reads its boxes once, when it runs. Run count = 4, then total = count * 3, then count = 10, and print(total) shows 12. The line that filled total ran once, while count held 4, and nothing ran it again.
+A spreadsheet cell holding =A1*3 updates when A1 changes. A line of code doesn't. Run count = 4, then total = count * 3, then count = 10, and print(total) shows 12. The line that filled total ran once, while count held 4, and changing count later doesn't run it again.
 
-The same goes for a game that copies score into a high-score box as it starts, while score is 0. If the score climbs to 40 and no other line stores into that box, it still holds 0. To track a high score, the copying line has to run again whenever score beats it.
+The same goes for a game that runs record = score as it starts, while score is 0. If the score climbs to 40 and no other line stores into record, record still holds 0. To track a high score, a line like record = score has to run again whenever score beats it.
 
-#### What about lists?
+#### How to trace a program line by line
 
-With a list, y = x copies a reference to the one list, so both names share it, and changing the list in place shows through both names. Numbers can't change in place, so they never surprise you this way: with numbers, y = x always leaves y holding its own copy of the value.
+Take one line at a time: read the right side of the =, then store on the left. Say a shop keeps the old price before it raises it. The lines are price = 20, old = price and price = price + 5. old copied 20 before the rise and kept it. price read its own 20, added 5 and stored 25. So print(price, old) shows 25 20.
+
+A game that counts coins runs coins = 3, then coins = coins + coins, then coins = coins + 4. The middle line reads the 3 twice and stores 6. The last one reads what coins holds now, which is 6, and stores 10. The 3 was overwritten a line ago.
+
+All of this is true of numbers. A list is different: two names can share one.
 
 **If a = 8, then b = a, then a = a + 6, what do a and b hold?** a holds 14 and b holds 8. b = a stored a copy of a's 8 in b. Then a = a + 6 read a's 8, added 6 and stored 14 back in a. Nothing stored into b again, so it still holds 8.
 
@@ -2766,15 +2770,15 @@ Binary search is fast because every look rules out half of what's left. Check th
 
 #### How can 20 guesses find one number in a million?
 
-A friend seals a number between 1 and 1,000,000 in an envelope and answers each guess with higher or lower. Twenty tries against a million possibilities sounds hopeless, yet 20 always do it.
+A friend seals a number between 1 and 1,000,000 in an envelope and answers each guess with higher or lower. It sounds hopeless, yet 20 guesses always find it.
 
-Guess the middle, 500,000. Higher or lower, the answer leaves a band of numbers still possible, half the size. Each look halves what's left: ten looks leave about a thousand numbers, nine more leave one, and the 20th finds it. It never checks numbers one by one; it throws half of them away at every step.
+Guess the middle, 500,000. Told higher or lower, you can rule out one side of it. Do the same with what's left, over and over, and each look rules out half: 500,000 still possible, then 250,000, then 125,000. After 10 looks about 1,000 numbers are left. At worst, look 17 leaves 7, then 3, then 1, and the 20th look finds it. No number up to a million takes more.
 
 #### Counting the halvings: log₂ n
 
-The looks count halvings until nothing is left, which is the logarithm of n in base 2, log₂ n. Ten halvings take 1,024 down to 1. So every doubling of the list adds one look, and since a thousand is about ten doublings, a thousand times more items adds just ten looks: 1,000 items need 10, a million need 20, a billion 30.
+The number of looks is the logarithm of n in base 2, written log₂ n: roughly how many times n halves before it reaches 1. Each doubling of the list adds one look. A thousand is about ten doublings, so a list a thousand times longer takes just ten more: 1,000 items need 10 looks, a million need 20 and a billion need 30.
 
-The looks pile up at the very start. A thousand numbers already take 10, and the other 999,000 up to a million add 10 more. A sorted list of 200 IDs needs at most 8 looks: 200 → 100 → 50 → 25 → 12 → 6 → 3 → 1 → 0.
+So you can count looks in your head. A library holds 4 million books, sorted by title. A million take 20 looks, and two more doublings add 2: at most 22. A shop has 32,000 receipts, sorted by number. Since 32 = 2 × 2 × 2 × 2 × 2, that is 1,000 doubled five times, so 10 + 5 = 15 looks.
 
 looks ≈ log₂ n
 
@@ -2789,21 +2793,19 @@ print(looks)  # 20
 
 #### How lo and hi close in on a list
 
-A computer searches a list the same way. Take the sorted list 3, 8, 12, 17, 23, 31, 40, 52. Two indexes, lo and hi, mark the first and last cells still in play, and mid is halfway between. Searching for 40 takes three looks: 17, then 31, then 40, at index 6. The values 3, 8, 12, 23 and 52 are never even read.
+A computer searches a list the same way. Take the sorted list 3, 8, 12, 17, 23, 31, 40, 52. Two markers, lo and hi, sit at the ends still in play, and mid is halfway between. The program reads the number at mid, then drops one side. Searching for 40 takes three looks: 17, then 31, then 40. The numbers 3, 8, 12, 23 and 52 are never even read.
 
-Throwing half away is safe because the list is sorted. Seeing 17 at index 3 proves that 3, 8 and 12 are smaller than 40 too. That's the deal: keep the data sorted, and a search costs about log₂ n looks, not n.
+Dropping half unread is safe because the list is sorted. Look 2 reads 31, which is below 40, so 23 must be too small as well.
 
 #### What happens if the list isn't sorted?
 
-The search doesn't crash or slow down. It lies. On the list 5, 2, 9, searching for 5 reads the middle first, finds 2, and since 2 is less than 5 it goes right, away from the 5 at index 0. It reports 5 missing, with no warning.
+The search doesn't crash. It quietly gets it wrong. On the list 5, 2, 9, searching for 5 reads the middle, finds 2, and goes right, away from the 5. It reports 5 missing, with no warning. The search keeps the side where the number ought to be, and that makes sense just when the list is in order. So keep it sorted.
 
-Sorted order is a promise your code has to keep. Checking it would mean reading every item, which throws away the speed-up.
-
-**What does binary search return on an unsorted list like [8, 3, 6, 1, 9] when looking for 1?** It can report the item missing. The middle, 6, is bigger than 1, so the search keeps the left side, 8 and 3. 8 is bigger too, nothing is left, and it reports -1, though 1 sits at index 3.
+**What does binary search return on an unsorted list like [8, 3, 6, 1, 9] when looking for 1?** It reports the item missing. The middle, 6, is bigger than 1, so the search keeps the left side, 8 and 3. 8 is bigger too, nothing is left, and it gives -1, though 1 sits at index 3.
 
 **How many looks would binary search need to find one person among 8 billion?** At most 33. Every doubling adds one look, and 2³³ is about 8.6 billion, so 33 halvings cover everyone. A billion takes 30; eight times more adds just three.
 
-**What happens to binary search when a sorted list grows a thousand times bigger?** The most looks it can need go up by about ten, for example from 10 at 1,000 items to 20 at 1,000,000. A thousand is about ten doublings, since 2¹⁰ = 1,024.
+**How many looks does a sorted list of 200 items need?** At most 8. Each look halves what's left, rounding down: 200 → 100 → 50 → 25 → 12 → 6 → 3 → 1 → 0. That is 8 halvings, and log₂ 200 ≈ 7.6, rounded up.
 
 ### Why does the CPU cache make code faster?
 URL: https://axiomlessons.com/lessons/why-caches-make-code-faster/
@@ -3054,37 +3056,41 @@ When repair enzymes find a mismatch, they trust the old strand, because it is th
 ### How do enzymes speed up reactions?
 URL: https://axiomlessons.com/lessons/how-enzymes-speed-up-life/
 
-Enzymes speed up reactions by giving them a lower hill to climb. To react, a molecule must get over an activation energy, and at any moment just a tiny fraction have enough. An enzyme's pocket holds its target so the bond is strained and breaks with far less energy. Then the enzyme lets go, unchanged and ready for more.
+Enzymes speed up reactions by giving them a lower hill to climb. To react, a molecule must be hit hard enough to get over an activation energy, and such hits are rare. An enzyme has a pocket where its target's bonds break far more easily. The pieces leave, and the enzyme is unchanged and ready for the next.
 
 #### Why a raw potato makes peroxide froth
 
-On its own, hydrogen peroxide breaks down into water and oxygen so slowly that a bottle of it keeps for months. Drop in a slice of raw potato and it froths within seconds. The bubbles are oxygen, freed as the peroxide breaks down, and the potato's cells hold the enzyme that does it: catalase.
+On its own, hydrogen peroxide breaks down into water and oxygen so slowly that a bottle of it keeps for months. Drop in a slice of raw potato and it froths within seconds. The bubbles are oxygen, freed as the peroxide breaks down.
+
+The potato isn't an ingredient. Once the bubbles die down, rinse the slice and move it to a fresh beaker of peroxide, and it froths again. The oxygen comes from the peroxide, not the potato. Something in the slice helps and isn't used up, so a little of it can work on a lot of peroxide.
 
 #### The hill in the way
 
-Peroxide holds more energy than water and oxygen do, so why doesn't it break down at once? To react, a molecule must first climb an energy hill. A molecule gets over just when it is hit hard enough to break its old bonds, and at room temperature that is a tiny fraction of them at any moment. That climb is the activation energy.
+Why does peroxide need help? To break down, a molecule must be hit hard enough to loosen its bonds. Picture that as a hill between peroxide on one side and water and oxygen, lower in energy, on the other. The height of the hill is the activation energy. Say it is 100 units: hits of 25 or 60 units fail, and a hit of 110 clears it. At room temperature hits that hard are rare, so the bottle keeps for months.
 
-Catalase gives the reaction a lower hill: the same start, the same finish, a lower climb, so far more molecules get over. Enzymes speed reactions up millions of times or more. Without enzymes, many reactions in your cells would take years.
+#### A pocket that lowers the hill
 
-#### A pocket that fits
+The potato's cells hold an enzyme, catalase. It is a protein: a long chain folded so that it has a pocket, the active site. Peroxide fits the pocket, and there its bonds break far more easily, so a weaker hit is enough. The pieces leave and the next molecule goes in, millions a second.
 
-An enzyme is a protein: a long chain folded into a shape with a pocket, the active site. Just its own target, the substrate, fits, like a key in a lock. Bound there, the substrate's bond is bent and strained, so it breaks with far less energy, and the substrate leaves as two products.
+The start and the finish don't move. Peroxide still turns into water and oxygen, with the same energy at each end; the enzyme changes the top of the hill and nothing else. A lower climb lets more molecules over, so the reaction runs faster.
 
-The enzyme itself is unchanged. It lets the products go and grabs the next substrate, and catalase can do this millions of times a second. That is why a cell needs just a little of each enzyme, and why a rinsed potato slice froths again in fresh peroxide: the oxygen came from the peroxide, and the catalase wasn't used up.
+#### Why heat stops an enzyme
 
-#### Heat, pH and too much substrate
+The pocket lasts as long as the protein stays folded. Warmth speeds an enzyme up, until the fold starts to go. Past that the pocket is lost, and the speed goes with it. A slice that was boiled for five minutes and left to cool barely fizzes in fresh peroxide: boiling shook the protein out of its fold, and cooling doesn't fold it back. In hot springs, some microbes' enzymes have extra links that hold the fold at 80 °C.
 
-The pocket lasts as long as the chain holds its fold. Warmth speeds molecules up, so an enzyme works faster, but for a human enzyme, past about 40 °C the chain starts to unfold. The pocket loses its shape and the enzyme stops. Cooling usually won't refold it, just as a cooked egg stays white, so a boiled and cooled potato slice barely fizzes at all. Microbes in hot springs make enzymes folded more tightly, with extra links holding the fold, so they keep their shape at 80 °C.
+Pineapple shows the same thing. Fresh pineapple stops a gelatin dessert setting, because one of its enzymes cuts up gelatin, the protein that makes it firm. Canned pineapple was heated in its can, so its enzyme has unfolded, and the dessert sets as usual.
 
-Acid and alkali bend the fold too, so each enzyme has a pH where it works fastest. Pepsin, which cuts proteins, works fastest in stomach acid near pH 2. Amylase, which cuts starch in saliva, works fastest near 7, like most enzymes.
+#### How much oxygen do the slices make?
 
-More substrate speeds things up until every pocket is busy. After that, extra substrate waits its turn and the speed levels off. Four busy enzymes that each split 50 molecules a second manage 4 × 50 = 200 a second, or 12,000 a minute, however much more substrate is waiting.
+It depends on how many slices still work, and for how long. Say each raw slice makes 12 mL of oxygen a minute, with peroxide to spare. Two slices make 2 × 12 = 24 mL a minute, so three minutes give 72 mL. Three raw slices make 36 mL a minute, so five minutes give 180 mL. But boil one of the three and two still work: 24 × 5 = 120 mL.
 
-**Does an enzyme get used up in a reaction?** No. After the products leave, the enzyme is unchanged and grabs the next substrate. Catalase can do this millions of times a second, so a rinsed potato slice froths again in fresh peroxide.
+oxygen = working slices × 12 mL × minutes
 
-**Why does a boiled potato slice stop working?** Boiling unfolds its catalase for good, so the pockets are gone. Cooling doesn't fold them back, any more than it uncooks an egg, so the slice barely fizzes in peroxide.
+**Does an enzyme get used up in a reaction?** No. The pieces leave, the enzyme is unchanged, and the next molecule goes in. Catalase does this millions of times a second, so a rinsed potato slice froths again in fresh peroxide.
 
-**Why does more substrate stop speeding the reaction up?** Once every enzyme's pocket holds a substrate, extra substrate waits its turn. The speed levels off at what the busy enzymes can do: four enzymes splitting 50 molecules a second each manage 200 a second, whatever is waiting.
+**Why does a boiled potato slice stop working?** Boiling unfolds its catalase, so the pockets are gone. Cooling doesn't fold them back, any more than it uncooks an egg, so the slice barely fizzes in peroxide.
+
+**How can a few drops of lactase work on a whole liter of milk?** Each enzyme splits one sugar after another. Lactose is the sugar in milk, and lactase is the enzyme that splits it. It comes out unchanged every time, so a few drops can split most of the lactose in a liter within a day.
 
 ### How does a gene become a protein?
 URL: https://axiomlessons.com/lessons/how-genes-become-proteins/
@@ -3533,39 +3539,39 @@ Diluting follows the same tens. To take 10 mL of acid from pH 2 to pH 4 is two s
 ### What's inside an atom?
 URL: https://axiomlessons.com/lessons/whats-inside-an-atom/
 
-Inside an atom is a tiny, heavy nucleus of protons and neutrons, wrapped in a thin cloud of electrons. The nucleus is roughly a hundred-thousandth of the atom's width yet carries nearly all its mass, so almost all the rest is empty space. The number of protons decides the element, and the outer electrons do the chemistry.
+Inside an atom is a tiny, heavy nucleus of protons and neutrons, wrapped in a thin cloud of electrons. The nucleus is roughly a hundred-thousandth of the atom's width yet holds over 99.9% of its mass, so nearly all of the atom is empty space. The number of protons decides which element it is.
 
 #### How small is an atom?
 
-Pencil lead is mostly graphite, a form of pure carbon, so every line you write is a trail of carbon atoms, over a million of them across. Graphite is flat sheets of carbon atoms, stacked like pages, and one atom is far less than a millionth of a millimeter across.
+Pencil lead is mostly graphite, a form of pure carbon, and even a thin line of it is over a million atoms wide. Graphite is flat sheets of carbon atoms, stacked like pages. One atom is less than a millionth of a millimeter across.
 
 #### A tiny nucleus in a cloud of electrons
 
-Textbooks draw a carbon atom as a nucleus in the middle with six electrons, tiny specks of negative charge, on rings around it. But electrons don't circle like planets. Each electron is spread out as a cloud: we can say where it's likely to be, not exactly where it is. Rings are a handy model for counting.
+In the middle of a carbon atom is its nucleus. Its six electrons, each with a negative charge, are spread out around it as a cloud. Drawings often put the electrons on rings, but the rings are there to help you count.
 
-Even the cloud picture draws the nucleus far too big. To scale, the nucleus is roughly a hundred-thousandth of the atom's width. If the atom were a stadium, its nucleus would be a pea on the center spot. Carbon's nucleus holds 6 protons and 6 neutrons, packed tight, and around it is thin electron cloud, almost empty space.
+Drawings also make the nucleus far too big. To scale, it is roughly a hundred-thousandth of the atom's width. If the atom were a stadium, its nucleus would be a pea on the center spot. The rest is thin electron cloud, almost empty space.
 
-That speck carries nearly all of the atom's mass. A neutron has about the same mass as a proton, while an electron has about 1/1836 of it. Strip all six electrons off a carbon atom and its mass barely changes: they come to well under a thousandth of it.
+That speck carries nearly all of the mass. It is packed with protons, each with a positive charge, and neutrons, with no charge. A neutron has almost the same mass as a proton, while it would take about 1,800 electrons to balance one proton. So the nucleus holds over 99.9% of an atom's mass.
 
 #### Protons decide the element
 
-Each proton carries a positive charge, and the number of protons decides which element the atom is. 6 protons always make carbon, and 8 always make oxygen. The periodic table lists the elements in order of their protons. Add one proton to an oxygen nucleus and you get 9 protons: fluorine, the next box along.
+An element is one basic kind of atom, such as carbon or gold. The number of protons settles which one an atom is: 6 always make carbon, 7 always make nitrogen, and 8 make oxygen. The periodic table lists the elements in order of their protons.
 
-The number of neutrons can differ from one atom to the next. Carbon-12, carbon-13 and carbon-14 have 6, 7 and 8 neutrons: one element, three masses, called isotopes. Give a carbon atom 8 neutrons and it is still carbon, because its 6 protons make it carbon. About 1 carbon atom in 100 is carbon-13, and the heavier carbon-14 is used to date old bones and wood.
+The number of neutrons can differ from one atom to the next. Carbon-12 has 6 protons and 6 neutrons, and the 12 counts them together. With 7 neutrons it is carbon-13, about 1 carbon atom in 100. With 8 it is carbon-14, used to date old bones and wood. All three are carbon, because all three have 6 protons. Forms of an element with different masses are called isotopes.
 
-#### Electrons fill shells
+#### How many electrons does an atom have?
 
-A whole atom has one electron for each proton. In the shell model, electrons fill shells: the first holds 2, the next up to 8. Helium's 2 electrons fill the first shell, and carbon's 6 leave 4 in its outer shell. Nitrogen, with 7 protons, has 7 electrons: 2 in the first shell and 5 in the outer one.
+A proton has a charge of +1, an electron −1 and a neutron 0. A whole atom adds up to 0, so it has one electron for each proton. Boron has 5 protons and 5 electrons. Leave it with 4 electrons and one + is left over. An atom that has lost or gained electrons is called an ion.
 
-Atoms share or swap outer electrons to join up, which is why the outer electrons do the chemistry. In graphite, each carbon atom joins three others in a flat sheet, and the sheets slide apart easily. That is the gray trail your pencil leaves.
+Now count one through. In your phone's battery is an atom with 7 particles in its nucleus, 4 of them neutrons. That leaves 7 − 4 = 3 protons, so it's lithium. As the battery runs, it travels with 1 electron missing: 3 − 1 = 2 electrons. The sodium in table salt has 23 particles in its nucleus, 12 of them neutrons, and has lost 1 electron. So it has 23 − 12 = 11 protons and 10 electrons, a charge of +1.
 
-electrons = protons; shells hold 2, then 8
+protons = particles in the nucleus − neutrons
 
-**What happens if you add a neutron instead of a proton?** Adding a neutron makes a heavier version of the same element, an isotope. Adding a proton changes the element: one more proton turns oxygen, with 8, into fluorine, with 9.
+**What happens if you add a neutron instead of a proton?** Adding a neutron makes a heavier version of the same element, an isotope. Adding a proton changes the element: one more proton turns oxygen, with 8, into fluorine, with 9, the next box along the periodic table.
 
-**How much of an atom's mass is in its electrons?** Very little. Each electron has about 1/1836 of a proton's mass, so a carbon atom's six electrons come to well under a thousandth of its mass. Nearly all of it sits in the nucleus.
+**How much of an atom's mass is in its electrons?** Very little. Each electron has about 1/1836 of a proton's mass, so a carbon atom's six electrons come to well under a thousandth of its mass. Strip them all off and its mass barely changes.
 
-**Do electrons orbit the nucleus like planets?** No. Each electron is spread out as a cloud, and we can say where it is likely to be. Drawing electrons on rings is a handy model for counting them in shells.
+**Do electrons sit on rings around the nucleus?** No. Electrons are spread out around the nucleus as a cloud. Rings are drawn to help you count them: 6 for a whole carbon atom, one for each of its 6 protons.
 
 ### Where does rain come from?
 URL: https://axiomlessons.com/lessons/where-rain-comes-from/
@@ -3724,31 +3730,31 @@ Volcanoes erupt mostly because of gas. Hot rock melts where the pressure drops o
 
 #### Is there a sea of molten rock under the crust?
 
-No. Pictures often show one, but the crust is just Earth's thin skin, and under it lies the mantle, almost 3,000 km thick. The mantle is solid rock. It's very hot, but the pressure of the rock above keeps it solid, since rock must expand to melt. Like a glacier's ice, it still creeps, a few centimeters a year.
+No. The crust is just Earth's thin skin, and under it lies the mantle, almost 3,000 km thick. The mantle is mostly solid rock. It's very hot, but the pressure of the rock above keeps it solid, since rock must expand to melt. Like a glacier's ice, it still creeps, a few centimeters a year.
 
-The liquid layer is the outer core, molten iron about 2,900 km down. That is far too deep to feed a volcano. So magma has to be made.
+The liquid layer is the outer core, liquid iron about 2,900 km down. That is far too deep to feed a volcano. So magma, the molten rock that does, has to be made.
 
 #### Where rock melts
 
-Hot mantle rock melts where the pressure on it drops, or where water seeps in. Where plates part, or where a hot plume rises, rock moves up into lower pressure and some of it melts. Where a plate sinks under another, it carries water down. Water breaks some of the minerals' strong chemical bonds, which lowers the rock's melting point, so some rock melts.
+Hot mantle rock melts where the pressure on it drops, or where water gets in. Where two plates, the huge slabs that make up Earth's surface, pull apart, mantle rock rises into the gap. With less rock pressing on it, some melts. Hot rock rising under Hawaii melts this way too. Where a plate sinks under another, it carries water down. Water breaks some of the strong bonds in the rock, which then melts at a lower temperature.
 
-More than half of the world's active volcanoes ring the Pacific Ocean. Along most of its edges, ocean plates sink under their neighbors, and the water they carry down melts the rock above. That ring of sinking plates is the Ring of Fire.
+More than half of the world's active volcanoes ring the Pacific Ocean. Along most of its edges, ocean plates sink under their neighbors, and the water they carry down melts some of the rock above. That ring of sinking plates is the Ring of Fire.
 
 #### Why magma rises, then erupts
 
-At first a little rock melts, between the grains of solid rock. Magma, at about 700 to 1,200 °C, is less dense than the solid rock around it, so it rises and gathers in a chamber a few kilometers under a volcano. Yet pooling alone doesn't make it erupt: a chamber of magma can sit quietly for centuries.
+A little rock melts, in beads between the grains of solid rock. Where a plate sinks, that's often around 100 km down. The magma is less dense than the solid rock around it, so it works its way up, as oil does through water, but far more slowly. It pools in a chamber a few kilometers under the volcano. That alone doesn't make it erupt: a chamber of magma can sit quietly for centuries.
 
-Magma holds gas dissolved in it, mostly water vapor and carbon dioxide, like a sealed fizzy drink. As magma rises there is less rock above it, so the pressure drops, and the gas comes out as bubbles, like a fizzy drink when the cap comes off. Each bubble swells as it rises. Gas takes up far more volume as bubbles, and swelling near the top, it drives the magma out of the vent.
+Magma has gas dissolved in it, mostly water vapor and carbon dioxide, like a sealed fizzy drink. As it rises there is less rock above it, so the pressure drops, and the gas comes out as bubbles, as it does when the cap comes off. Nearer the top the bubbles swell, and that drives the magma out of the vent.
 
-Each kilometer of rock adds a pressure of about 260 times air pressure. Magma rising from a chamber 6 km down to 2 km down passes through 4 km of rock, so the pressure on it falls by about 1,040 times air pressure, from about 1,560 to about 520.
+Each kilometer of rock adds about 260 times the pressure of the air around you. Magma that rises from 3 km down to 1 km down loses 520 of that and is left with a third of the pressure it had, so a bubble already in it swells to about three times the volume. Rising from 6 km down to 2 km down, it passes through 4 km of rock, and the pressure falls by about 1,040 times air pressure, from about 1,560 to about 520.
 
 pressure drop ≈ 260 × air pressure for each km risen
 
 #### Why some volcanoes pour and others blast
 
-Kīlauea, on Hawaii, pours out rivers of glowing lava. In 1980 Mount St Helens in the US blasted ash high into the sky. The difference is silica, the stuff of sand and glass. In magma, silica links into chains that make it more viscous: thick and sticky, slow to flow.
+Kīlauea, on Hawaii, pours out rivers of glowing lava. In 1980 Mount St Helens in the US blew ash about 24 km into the sky. The difference is silica, the stuff of sand and glass. In magma it links into chains, so the more there is, the thicker and stickier the magma. Kīlauea's lava is about 50% silica. Mount St Helens' magma in 1980 was about 63%.
 
-Runny magma lets its bubbles rise out, so lava pours or sprays. Viscous magma traps its bubbles, and they swell until the froth tears apart into ash: an explosion. So gas drives explosive eruptions, and silica decides whether a volcano pours or blasts. The whole journey runs melt, rise, pool, fizz, burst.
+Runny magma lets its bubbles rise out easily, so lava sprays and pours. Sticky magma traps them, and they swell until the froth tears apart into ash. So gas drives the eruption, and silica decides whether a volcano pours or blasts.
 
 **Is the Earth's mantle made of molten rock?** No, the mantle is mostly solid rock. It is very hot, but the pressure of the rock above keeps it solid, since rock must expand to melt. It still creeps slowly, a few centimeters a year, like a glacier's ice.
 
