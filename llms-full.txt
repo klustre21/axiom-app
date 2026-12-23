@@ -268,19 +268,19 @@ These figures treat the trip as steady cruising with an instant turnaround, and 
 ### How can two sound waves cancel each other out?
 URL: https://axiomlessons.com/lessons/how-two-waves-can-cancel-to-silence/
 
-Two waves cancel when they are the same size and half a cycle out of step. Where they overlap, the medium moves by their sum, so every crest of one lands on a trough of the other and the two add to zero. Noise-cancelling headphones use this: they play the noise back flipped, so it cancels in your ear.
+Two waves cancel when they are the same size and half a cycle out of step. Where they overlap, the medium moves by their sum, so every crest of one lands on a trough of the other and the two add to zero. Noise-canceling headphones use this: they play the noise back flipped, so it cancels in your ear.
 
 #### Waves just add up
 
-Noise-cancelling headphones have microphones on the outside. They listen to the roar of a plane's engines, then play more sound into your ears, and the result is near silence. The trick is that waves add.
+Noise-canceling headphones have microphones on the outside. They listen to the roar of a plane's engines, then play more sound into your ears, and the result is near silence. The trick is that waves add.
 
 Send two identical waves along a rope, each with a 2 cm crest. Where they overlap, the rope moves by their sum. In step, the crests stack to 4 cm. Delay one by half a cycle, 180°, and every crest lands on a trough: up 2 plus down 2 is 0.
 
-A canceller must also be the right size. Against a wave 3 cm high, a canceller half a cycle behind must be 3 cm high too. Too small leaves some wave; too big leaves a flipped one.
+A canceler must also be the right size. Against a wave 3 cm high, a canceler half a cycle behind must be 3 cm high too. Too small leaves some wave; too big leaves a flipped one.
 
 #### What happens in between?
 
-Between in step and fully out of step, the combined crest shrinks smoothly. Measure the lag in degrees, with 360° for one whole cycle. For two 2 cm waves the combined crest is 4 cm × |cos(half the lag)|: 4 cm in step, 2.8 cm at 90°, 0 at 180°, and 4 cm again at 360°. At a lag of 60°, a sixth of a cycle, it is 4 cm × cos 30° ≈ 3.5 cm, much nearer in step than cancelled.
+Between in step and fully out of step, the combined crest shrinks smoothly. Measure the lag in degrees, with 360° for one whole cycle. For two 2 cm waves the combined crest is 4 cm × |cos(half the lag)|: 4 cm in step, 2.8 cm at 90°, 0 at 180°, and 4 cm again at 360°. At a lag of 60°, a sixth of a cycle, it is 4 cm × cos 30° ≈ 3.5 cm, much nearer in step than canceled.
 
 crest = 4 cm × |cos(lag ÷ 2)|
 
@@ -290,13 +290,13 @@ You don't need a timing dial. If waves are 2 m from crest to crest, their wavele
 
 That's why two speakers playing the same note make quiet spots in a room. With a wavelength of 0.8 m, a seat 3.0 m from one speaker and 3.4 m from the other has paths that differ by 0.4 m, half a wavelength. One sound arrives half a cycle behind the other, crest meets trough, and they cancel.
 
-#### Where does the cancelled energy go?
+#### Where does the canceled energy go?
 
-Cancelled sound isn't destroyed. Ripples from two speakers make loud bands where crest meets crest and quiet lines where crest meets trough. Where crests meet, the swing doubles, and the quiet lines lose exactly what the loud ones gain. The energy moves to the loud spots; none is lost.
+Canceled sound isn't destroyed. Ripples from two speakers make loud bands where crest meets crest and quiet lines where crest meets trough. Where crests meet, the swing doubles, and the quiet lines lose exactly what the loud ones gain. The energy moves to the loud spots; none is lost.
 
-Timing matters for headphones too. A 100 Hz hum repeats every 10 ms. If the flipped anti-noise arrives 5 ms late, that delay adds another half cycle to the flip, so crest lines up with crest and the hum doubles in strength instead of cancelling.
+Timing matters for headphones too. A 100 Hz hum repeats every 10 ms. If the flipped anti-noise arrives 5 ms late, that delay adds another half cycle to the flip, so crest lines up with crest and the hum doubles in strength instead of canceling.
 
-**How do noise-cancelling headphones work?** A microphone on the outside hears the noise, then the speaker plays it flipped: the same size and half a cycle out of step. Every crest of the noise meets an equal trough, so the two add to near silence in your ear.
+**How do noise-canceling headphones work?** A microphone on the outside hears the noise, then the speaker plays it flipped: the same size and half a cycle out of step. Every crest of the noise meets an equal trough, so the two add to near silence in your ear.
 
 **Is sound energy destroyed when two waves cancel?** No. Where two sounds cancel, the energy moves to the loud spots where crest meets crest and the swing doubles. The quiet spots lose exactly what the loud ones gain, so none is lost.
 
@@ -364,7 +364,7 @@ a = F ÷ m
 
 #### The F is the net force
 
-Real things feel several forces at once, and F is the net force: all of them added, opposites cancelling. A 10 kg sled towed across packed snow feels the rope's 50 N forward and friction's 20 N back. Its weight is cancelled by the snow's push up. So the net force is 50 − 20 = 30 N, and the sled accelerates at 30 ÷ 10 = 3 m/s².
+Real things feel several forces at once, and F is the net force: all of them added, opposites canceling. A 10 kg sled towed across packed snow feels the rope's 50 N forward and friction's 20 N back. Its weight is canceled by the snow's push up. So the net force is 50 − 20 = 30 N, and the sled accelerates at 30 ÷ 10 = 3 m/s².
 
 Ease the rope's pull to 20 N, matching friction, and the net force is zero. The sled doesn't stop: it slides on steadily, because no net force means no change in speed. A 1,000 kg car cruising at a steady 25 m/s with its engine pushing 600 N feels no net force either. The engine's push just matches the air and the road holding it back.
 
@@ -1222,7 +1222,7 @@ A number is a place on the line, and adding or subtracting is a move. Adding mov
 
 Zero can sit at sea level, with the line standing on end. A climber stands on a peak 1,200 m up and a diver swims 300 m down. Their gap is 1,200 − (−300): 1,200 m up to the peak and 300 m down to the diver, so they are 1,500 m apart. Across zero, the distances add.
 
-Money works the same way. A balance of −$40 is a debt: you owe $40. Deposits move it right, toward $0, and so does a cancelled fee, because cancelling a fee takes away a move left.
+Money works the same way. A balance of −$40 is a debt: you owe $40. Deposits move it right, toward $0, and so does a canceled fee, because canceling a fee takes away a move left.
 
 #### Why taking away a negative adds
 
