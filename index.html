@@ -134,8 +134,13 @@ nav .menu{display:none}
 /* questions */
 .ask{padding-inline:var(--edge);border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 72px;align-items:start}
 .askbox{width:100%;max-width:450px;margin-top:28px}
-.qs{list-style:none;margin:0;padding:0;font:700 clamp(25px,2.9vw,38px)/1.16 var(--display);letter-spacing:-.022em}
-.qs li{padding:13px 0;text-wrap:balance}
+.made{margin:0;max-width:560px;justify-self:end;width:100%}
+.made .leaf{margin-top:0}
+.made img{width:100%}
+.made figcaption{margin-top:14px;color:var(--muted);text-wrap:balance}
+.more-q{grid-column:1/-1;margin-top:16px}
+.qs{list-style:none;margin:14px 0 0;padding:0;columns:2;column-gap:56px;font:700 clamp(24px,2.5vw,32px)/1.16 var(--display);letter-spacing:-.022em}
+.qs li{padding:11px 0;text-wrap:balance;break-inside:avoid}
 .nb{white-space:nowrap}
 .who{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:28px}
 .who p,.more p,.keep li{color:var(--muted)}
@@ -245,12 +250,14 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
  .asked{font-size:17px;top:22px;transform:none;left:max(16px,calc(50% - 270px));right:auto;width:auto}
  .under{font-size:16px;top:calc(var(--ground) + 18px);left:max(16px,calc(50% - 230px));right:auto;width:calc(100% - var(--by) - max(16px,calc(50% - 230px)) - 12px)}
  .ask,.why .wrap,.keep{grid-template-columns:minmax(0,1fr)}
+ .made{justify-self:start}
  .who,.trio{grid-template-columns:minmax(0,1fr);margin-top:40px}
  .plates{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
  .keep .phone{order:2;margin:0 auto}
  .qr{display:none}
 }
 @media (max-width:600px){
+ .qs{columns:1}
  body{font-size:17px}
  .acts .btn{width:100%}
  .story,.toc{grid-template-columns:minmax(0,1fr)}
@@ -348,18 +355,23 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
 <section class="ask"><!-- .wrap padding is on the grid -->
   <div>
     <h2>What do you want to understand?</h2>
-    <p class="lede">These are a few of the questions the app suggests. Yours can be anything you've wondered about.</p>
-    <img class="askbox" src="img/home/ask-box.webp" width="900" height="264" loading="lazy" alt="The ask box in the app, with How do imaginary numbers work? typed in and a Generate lesson button">
+    <p class="lede">Type it in your own words, then choose Generate lesson.</p>
+    <img class="askbox" src="img/home/ask-saturn.webp" width="900" height="264" loading="lazy" alt="The ask box in the app, with a question about Saturn's moons typed in and two buttons, Quick answer and Generate lesson">
   </div>
-  <ul class="qs">
-    <li>Why does coffee keep me awake?</li>
-    <li>How does a mortgage split interest and principal?</li>
-    <li>Why does a spinning top stay upright?</li>
-    <li>How does GPS know exactly where I am?</li>
-    <li>Why can't you divide by zero?</li>
-    <li>Why is the sky blue but sunsets red?</li>
-    <li>Why do 23 people probably share a birthday?</li>
-  </ul>
+  <figure class="made"><div class="leaf"><img src="img/home/saturn-page.webp" width="1126" height="1150" loading="lazy" alt="Page 1 of a lesson, titled One planet, many worlds. A drawing shows Saturn, its rings and two very different moons, marked not to scale."></div>
+    <figcaption>Page 1 of the lesson Axiom made from “Why are Saturn's moons so different from each other?”</figcaption></figure>
+  <div class="more-q">
+    <h3>Questions the app suggests</h3>
+    <ul class="qs">
+      <li>Why does coffee keep me awake?</li>
+      <li>How does a mortgage split interest and principal?</li>
+      <li>Why does a spinning top stay upright?</li>
+      <li>How does GPS know exactly where I am?</li>
+      <li>Why can't you divide by zero?</li>
+      <li>Why is the sky blue but sunsets red?</li>
+      <li>Why do 23 people probably share a birthday?</li>
+    </ul>
+  </div>
   <div class="who">
     <div><h3>Coming back to it</h3><p>Math, physics, code or science never clicked, or it's gone rusty? Start where it stopped. Pick your level, ask the exact question, and try it until it makes sense.</p></div>
     <div><h3>Learning for work, or for fun</h3><p>Need the math your job now asks for, or curious how GPS, vaccines or rockets work? Ask the exact question and learn it properly.</p></div>
@@ -371,12 +383,12 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
   <h2>80+ lessons are ready now.</h2>
   <p class="lede">Axiom Originals are ready-made lessons that come with every plan. They open right away, work offline and never use one of your custom lessons. Here are pages from six of them.</p>
   <ul class="plates">
-    <li><a href="lessons/how-your-heart-pumps-blood/"><img src="img/home/plate-heart.webp" width="740" height="616" loading="lazy" alt="A drawing of a heart in blue and coral with the left ventricle labeled"><h3>How your heart pumps blood</h3><p>Tap each chamber and follow the blood through.</p></a></li>
-    <li><a href="lessons/what-sine-and-cosine-really-measure/"><img src="img/home/plate-wheel.webp" width="740" height="616" loading="lazy" alt="A Ferris wheel 40 meters across beside a graph of one seat's height, which makes a wave"><h3>What sine and cosine really measure</h3><p>Fit a wave to one seat on a Ferris wheel.</p></a></li>
-    <li><a href="lessons/why-we-have-seasons/"><img src="img/home/plate-seasons.webp" width="740" height="616" loading="lazy" alt="Earth in January on its orbit around the Sun, labeled 147.2 million kilometers away"><h3>Why we have seasons</h3><p>Move Earth through the year and check the sunlight.</p></a></li>
-    <li><a href="lessons/why-switching-doors-wins-monty-hall/"><img src="img/home/plate-monty.webp" width="740" height="616" loading="lazy" alt="Three game show doors with goats behind two and a car behind one. After 300 games, switching won 200 and staying won 100."><h3>Why switching doors wins Monty Hall</h3><p>Play 300 games and count the wins.</p></a></li>
-    <li><a href="lessons/why-binary-search-is-fast/"><img src="img/home/plate-binary.webp" width="740" height="616" loading="lazy" alt="A Python binary search above a list of eight numbers, with pointers marking low, middle and high"><h3>Why binary search is fast</h3><p>Step through Python as it finds 40 in three looks.</p></a></li>
-    <li><a href="lessons/how-recursion-unwinds/"><img src="img/home/plate-recursion.webp" width="740" height="616" loading="lazy" alt="A Python factorial function, its three calls returning 1, 2 and 6 in turn"><h3>How recursion unwinds</h3><p>Watch each call wait, then hand its answer back.</p></a></li>
+    <li><a href="lessons/how-your-heart-pumps-blood/"><img src="img/home/plate-heart.webp" width="740" height="616" loading="lazy" alt="A drawing of a heart cut open, its right side blue and its left side coral, with the note that its right is on your left"><h3>How your heart pumps blood</h3><p>Tap each chamber and follow the blood through.</p></a></li>
+    <li><a href="lessons/what-sine-and-cosine-really-measure/"><img src="img/home/plate-wheel.webp" width="740" height="616" loading="lazy" alt="A Ferris wheel in a park beside a graph of one seat's height over 12 minutes, which makes a wave"><h3>What sine and cosine really measure</h3><p>Fit a wave to one seat on a Ferris wheel.</p></a></li>
+    <li><a href="lessons/how-we-find-planets-around-other-stars/"><img src="img/home/plate-star.webp" width="740" height="616" loading="lazy" alt="A planet crossing the face of a glowing star, above a graph of the star's light, which dips by 1.5 percent"><h3>How we find planets around other stars</h3><p>Watch a star dim, then size the planet from the dip.</p></a></li>
+    <li><a href="lessons/why-switching-doors-wins-monty-hall/"><img src="img/home/plate-monty.webp" width="740" height="616" loading="lazy" alt="A game show stage with three doors. Door 1 is picked, door 3 is open on a goat, and the host asks: Switch to door 2?"><h3>Why switching doors wins Monty Hall</h3><p>Play 300 games and count the wins.</p></a></li>
+    <li><a href="lessons/why-binary-search-is-fast/"><img src="img/home/plate-binary.webp" width="740" height="616" loading="lazy" alt="A Python binary search looking for 40 in a list of eight numbers. On its second look the middle is 31, and three pointers mark low, middle and high."><h3>Why binary search is fast</h3><p>Step through Python as it finds 40 in three looks.</p></a></li>
+    <li><a href="lessons/how-recursion-unwinds/"><img src="img/home/plate-recursion.webp" width="740" height="616" loading="lazy" alt="A Python function that calls itself, its four calls stacked up and waiting, beside a shelf of nesting dolls"><h3>How recursion unwinds</h3><p>Watch each call wait, then hand its answer back.</p></a></li>
   </ul>
   <div class="contents" id="explore">
     <h2>Read the short answers here</h2>
@@ -394,7 +406,7 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
 <section class="more" id="more">
   <div class="top">
     <div><h2>On iPad, a lesson opens like a book.</h2><p class="lede">The drawing sits on one page and the words on the other. Axiom runs in portrait and landscape on both iPhone and iPad.</p></div>
-    <div class="pad"><img src="img/home/ipad-lens.webp" width="1500" height="1125" loading="lazy" alt="Axiom on iPad. The left page draws a candle, a lens with its top half covered, and the flame's image on a screen. The right page asks what happens to the flame and checks the answer."></div>
+    <div class="pad"><img src="img/home/ipad-seasons.webp" width="1500" height="1125" loading="lazy" alt="Axiom on iPad. The left page draws sunlight falling on Earth as it leans in June, with Chicago marked. The right page asks how high the noon Sun climbs there, checks the answer, 71 degrees, and has a slider for the month."></div>
   </div>
   <div class="wrap"><div class="trio">
     <div><h3>Courses</h3><p>Want to go further than one question? Axiom can lay out a course of lessons that builds step by step, in pieces short enough to fit around a busy day. Each lesson in a course uses one of your custom lessons.</p></div>
@@ -404,7 +416,7 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
 </section>
 
 <section><div class="wrap keep">
-  <div class="phone"><div class="glass" style="aspect-ratio:720/1565"><img src="img/home/review.webp" width="720" height="1565" loading="lazy" alt="A two-question review in the app. It asks which of two sheets of the same paper lands first, one flat and one crumpled, and explains why the crumpled one does."></div></div>
+  <div class="phone"><div class="glass" style="aspect-ratio:720/1565"><img src="img/home/review.webp" width="720" height="1565" loading="lazy" alt="A review question in the app, with its picture: where would frost build up in a crater on Saturn's moon Iapetus? The answer, in permanent shade, is marked correct and explained."></div></div>
   <div>
     <h2>Finish a lesson.<br>Keep what you learned.</h2>
     <ul>
