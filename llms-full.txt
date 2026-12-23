@@ -3623,7 +3623,7 @@ Cold slows the ions in the electrolyte, and slows them more where they leave the
 
 #### Why does the phone switch itself off?
 
-Part of the cell's voltage, about 3.7 V, is lost inside: current times internal resistance never reaches the phone. Below its cutoff voltage, the lowest it runs on, a phone switches itself off to protect its electronics. Say the cutoff is 3.2 V. At −20 °C and 2 A, the model cell would lose 1.21 V inside, so the phone goes dark. At 0.5 A it loses just 0.30 V, and the phone runs.
+The cell gives about 3.7 V, and part of that is lost inside: current times internal resistance never reaches the phone. Below its cutoff voltage, the lowest it runs on, a phone switches itself off to protect its electronics. Say the cutoff is 3.2 V. At −20 °C and 2 A, the model cell would lose 1.21 V inside, so the phone goes dark. At 0.5 A it loses just 0.30 V, and the phone runs.
 
 Now take a cold cell of 3.7 V with an internal resistance of 0.4 Ω, and a camera that draws 1.5 A. Inside, 1.5 × 0.4 = 0.6 V is lost, so the phone gets 3.7 − 0.6 = 3.1 V. That is under 3.2 V, so it switches off.
 
