@@ -137,7 +137,6 @@ nav .menu{display:none}
 .qs{list-style:none;margin:0;padding:0;font:700 clamp(25px,2.9vw,38px)/1.16 var(--display);letter-spacing:-.022em}
 .qs li{padding:13px 0;text-wrap:balance}
 .nb{white-space:nowrap}
-.qs li:nth-child(3n+2){color:var(--blue)}
 .who{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:28px}
 .who p,.more p,.keep li{color:var(--muted)}
 .who p{margin-top:8px}
@@ -187,7 +186,8 @@ nav .menu{display:none}
 .plans tbody th{font:800 27px/1.1 var(--display);letter-spacing:-.02em}
 .plans tr:last-child>*{border-bottom:1px solid var(--rule)}
 .plans .num{font:700 24px/1.1 var(--display);letter-spacing:-.015em}
-.plans td span{color:var(--muted);font:400 17px/1.4 var(--body);letter-spacing:0}
+.plans td .w{display:none}
+.plans .num span{color:var(--muted);font:400 17px/1.4 var(--body);letter-spacing:0}
 .terms{font-size:16px;color:var(--muted);max-width:54em;margin-top:24px}
 
 .faq{padding-top:0}
@@ -260,8 +260,10 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
  .plans tr{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;padding:20px 0;border-top:1px solid var(--rule)}
  .plans tr:last-child{border-bottom:1px solid var(--rule)}
  .plans th,.plans td,.plans tr:last-child>*{border:0;padding:0}
- .plans td:nth-child(2){text-align:right}
- .plans td span{display:block}
+ .plans tbody th,.plans td:nth-child(2){grid-column:1/-1}
+ .plans td:nth-child(2){margin-bottom:8px}
+ .plans .num span{display:block}
+ .plans td .w{display:inline}
 }
 @media (max-width:360px){
  :root{--edge:16px}
@@ -297,7 +299,7 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
     <p class="lede">Type any question in math, physics, programming or science. In a few minutes, Axiom turns it into an interactive lesson built just for you.</p>
     <div class="acts">
       <a class="btn" data-store href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=site&amp;mt=8">Get Axiom on the App Store</a>
-      <a href="predict/">Try one in your browser</a>
+      <a href="predict/">Play a physics challenge</a>
     </div>
     <p class="fine">7-day free trial. For iPhone and iPad.</p>
   </div>
@@ -305,7 +307,7 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
     <p class="asked">Why do its leaves look like this?</p>
     <img class="plant" src="img/home/plant.webp" width="626" height="760" alt="A real potted plant with round green leaves" fetchpriority="high">
     <div class="under">
-      <p>A real plant, and a page from the lesson Axiom made about it.</p>
+      <p>A real plant, and the lesson's page on how water lifts a drooping leaf.</p>
       <button class="again" type="button">Water it again</button>
     </div>
     <div class="phone"><div class="glass">
@@ -322,7 +324,7 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
   </div>
   <div class="step">
     <h3>Ask</h3>
-    <p>Type a question, or take a photo and pick one your phone suggests.</p>
+    <p>Type a question. Or, on an iPhone with Apple Intelligence (iOS 27), take a photo and pick a question your phone suggests, as here.</p>
     <div class="leaf"><img src="img/home/ask-photo.webp" width="760" height="974" loading="lazy" alt="Learn from a photo, showing the potted plant and three suggested questions. Why do its leaves look like this? is picked."></div>
   </div>
   <div class="step">
@@ -350,7 +352,7 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
     <img class="askbox" src="img/home/ask-box.webp" width="900" height="264" loading="lazy" alt="The ask box in the app, with How do imaginary numbers work? typed in and a Generate lesson button">
   </div>
   <ul class="qs">
-    <li>Why do cats land on their feet?</li>
+    <li>Why does coffee keep me awake?</li>
     <li>How does a mortgage split interest and principal?</li>
     <li>Why does a spinning top stay upright?</li>
     <li>How does GPS know exactly where I am?</li>
@@ -418,7 +420,7 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
 <section class="why"><div class="wrap">
   <h2>Why Axiom exists</h2>
   <div>
-    <p>The person who makes Axiom likes learning things that have nothing to do with their job. A few years ago they subscribed to a library of short interactive courses, and thought it was great. Then they finished the ones they wanted, and there was nothing left to stay for.</p>
+    <p>The person who makes Axiom likes learning things outside their own job. A few years ago they subscribed to a library of short interactive courses, and thought it was great. Then they finished the ones they wanted, and there was nothing left to stay for.</p>
     <p>So they built an app that starts from your question instead of a list. Axiom is made by AGL Labs, a one-person company in Florida.</p>
   </div>
 </div></section>
@@ -430,12 +432,12 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
     <caption class="vh">Axiom plans and US prices</caption>
     <thead><tr><th scope="col">Plan</th><th scope="col">Custom lessons</th><th scope="col">Paid monthly</th><th scope="col">Paid yearly</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Starter</th><td>10 a month</td><td class="num">$9.99 <span>a month</span></td><td class="num">$69.99 <span>a year, about $5.83 a month</span></td></tr>
-      <tr><th scope="row">Plus</th><td>25 a month</td><td class="num">$19.99 <span>a month</span></td><td class="num">$139.99 <span>a year, about $11.67 a month</span></td></tr>
-      <tr><th scope="row">Pro</th><td>55 a month</td><td class="num">$39.99 <span>a month</span></td><td class="num">$279.99 <span>a year, about $23.33 a month</span></td></tr>
+      <tr><th scope="row">Starter</th><td>10 <span class="w">custom lessons</span> a month</td><td class="num">$9.99 <span>a month</span></td><td class="num">$69.99 <span>a year, about $5.83 a month</span></td></tr>
+      <tr><th scope="row">Plus</th><td>25 <span class="w">custom lessons</span> a month</td><td class="num">$19.99 <span>a month</span></td><td class="num">$139.99 <span>a year, about $11.67 a month</span></td></tr>
+      <tr><th scope="row">Pro</th><td>55 <span class="w">custom lessons</span> a month</td><td class="num">$39.99 <span>a month</span></td><td class="num">$279.99 <span>a year, about $23.33 a month</span></td></tr>
     </tbody>
   </table>
-  <p class="terms">New subscribers get a 7-day free trial with 3 custom lessons and every Axiom Original. The app shows the exact time to cancel by, and if you cancel before then you pay nothing. Yearly plans save 41% and still refill your lessons every month. US prices; your local App Store shows prices in your currency. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period; manage or cancel them in your App Store account settings. Extra lesson packs (3, 8 or 20 custom lessons) are available in the app.</p>
+  <p class="terms">New subscribers get a 7-day free trial with 3 custom lessons and every Axiom Original. The app shows the exact time to cancel by, and if you cancel before then you pay nothing. Yearly plans save 41% and still refill your lessons every month. US prices; your local App Store shows prices in your currency. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period; manage or cancel them in your App Store account settings. Extra lesson packs (3, 8 or 20 custom lessons) are available in the app.</p>
 </div></section>
 
 <section class="faq" id="faq"><div class="wrap">
