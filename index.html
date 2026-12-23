@@ -74,8 +74,7 @@ section,header{position:relative}
 section{padding-block:clamp(76px,9vw,124px)}
 
 /* top bar */
-nav{position:sticky;top:0;z-index:10;margin-bottom:-68px;transition:background .2s}
-nav.on{background:var(--paper);box-shadow:0 1px 0 rgba(48,45,56,.14)}
+nav{position:sticky;top:0;z-index:10;margin-bottom:-68px;background:var(--paper);box-shadow:0 1px 0 rgba(48,45,56,.14)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
 .mark{font:800 31px/1 Wordmark,Fraunces,Georgia,serif;letter-spacing:-.04em;color:var(--blue);text-decoration:none;padding:8px 0}
 nav ul{list-style:none;display:flex;gap:6px;align-items:center;margin:0;padding:0}
@@ -90,22 +89,28 @@ nav .menu{display:none}
 .acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:32px}
 .acts a:not(.btn){font-weight:600;padding:10px 0}
 .fine{font-size:16px;color:var(--muted);margin-top:14px}
-.scene{--pr:max(28px,calc(var(--edge)*.55));--by:calc(var(--pr) + var(--sw) + 18px);position:relative;overflow:hidden;background:linear-gradient(#E1E5FB 0,#E8EBF8 calc(var(--ground)*.6),#F4F2F5 var(--ground),#E8DDCF var(--ground),#E0D6C6 100%)}
-.scene:before{content:"";position:absolute;inset:calc(var(--ground) - 120px) 0 auto;height:120px;background:url(img/home/hills.svg) left bottom/1400px 120px repeat-x;border-bottom:3px solid var(--ink);box-sizing:content-box}
-.scene:after{content:"";position:absolute;inset:0 auto 0 0;width:46px;background:linear-gradient(90deg,rgba(48,45,56,.2),rgba(48,45,56,.06) 30%,transparent);pointer-events:none}
+.scene{--pr:max(28px,calc(var(--edge)*.55));--by:calc(var(--pr) + var(--sw) + 18px);--cx:calc(var(--by) - 9px - var(--sw)*.431);--cy:calc(var(--top) + 9px + var(--sw)*.664);position:relative;overflow:hidden;color:var(--paper);background:radial-gradient(90% 60% at 100% 22%,#232453,transparent 70%),radial-gradient(90% 55% at 0 84%,#13405C,transparent 72%),#0A1730}
+.scene:before{content:"";position:absolute;inset:0;background:url(img/home/night.svg) 0 0/800px;-webkit-mask:linear-gradient(#000 calc(var(--cy) + var(--sw)*.55),transparent calc(var(--cy) + var(--sw)*.86));mask:linear-gradient(#000 calc(var(--cy) + var(--sw)*.55),transparent calc(var(--cy) + var(--sw)*.86))}
+/* two orbits around the Saturn on the phone's screen; each carries its moon and fades out ahead of it */
+.orbit{position:absolute;right:var(--cx);top:var(--cy);width:0;height:0;transform:rotate(var(--at))}
+.orbit:before{content:"";position:absolute;inset:calc(var(--r)*-1);border-radius:50%;border:2px dashed rgba(255,248,237,.42);-webkit-mask:conic-gradient(from 270deg,#000 200deg,transparent 330deg);mask:conic-gradient(from 270deg,#000 200deg,transparent 330deg)}
+.orbit img{position:absolute;width:calc(var(--d)*2);height:calc(var(--d)*2);max-width:none;left:calc(var(--r)*-1 - var(--d));top:calc(var(--d)*-1);transform:rotate(calc(var(--at)*-1))}
+.near{--r:calc(var(--sw)*.8);--d:calc(var(--sw)*.15);--at:7deg}
+.far{--r:calc(var(--sw)*1.12);--d:calc(var(--sw)*.225);--at:-33deg}
+@media (prefers-reduced-motion:no-preference){
+ .orbit{animation:swing 2.6s cubic-bezier(.16,.8,.24,1) .25s backwards}
+ .orbit img{animation:level 2.6s cubic-bezier(.16,.8,.24,1) .25s backwards}
+ .near{--from:167deg}.far{--from:97deg}
+}
+@keyframes swing{from{transform:rotate(var(--from))}}
+@keyframes level{from{transform:rotate(calc(var(--from)*-1))}}
 .phone{position:relative;width:calc(var(--sw) + 18px);padding:9px;border-radius:calc(var(--sw)*.152 + 9px);background:#17151C;box-shadow:0 30px 60px -18px rgba(48,45,56,.5)}
 .glass{position:relative;overflow:hidden;border-radius:calc(var(--sw)*.152);aspect-ratio:1320/2868;background:#FFF7ED}
 .glass>img{width:100%;height:100%}
 .scene .phone{position:absolute;top:var(--top);right:var(--pr)}
-.lift{position:absolute;left:32.727%;top:23.082%;width:46.364%;height:17.992%;background:url(img/home/leaf-limp.webp) 0 0/100% 100%;clip-path:polygon(0 0,100% 0,100% 100%,29% 100%,29% 74%,0 74%);display:none}
-.play .lift{display:block}
-.plant{position:absolute;z-index:1;width:calc(var(--sw)*.66);right:calc(var(--by) + 14px);top:var(--ground);transform:translateY(-97.5%);filter:drop-shadow(0 5px 3px rgba(48,45,56,.26))}
-.asked{position:absolute;z-index:2;top:calc(var(--ground) - var(--sw)*.781 - 12px);transform:translateY(-100%);right:calc(var(--by) + 12px);width:calc(var(--sw)*.66);background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:10px 14px;font:700 18px/1.2 var(--display);letter-spacing:-.01em}
-.asked:after{content:"";position:absolute;left:34px;bottom:-9px;width:14px;height:14px;background:var(--paper);border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(45deg)}
-.under{position:absolute;z-index:1;top:calc(var(--ground) + 26px);right:calc(var(--by) + 14px);width:calc(var(--sw)*.66);font-size:16px;line-height:1.45}
-.again{display:none;margin-top:14px;min-height:44px;padding:8px 14px;border:2px solid var(--ink);border-radius:11px;background:none;color:var(--ink);font:600 16px/1 var(--body);cursor:pointer}
-.again:hover{background:var(--ink);color:var(--paper)}
-.play .again{display:inline-block}
+.asked{position:absolute;z-index:2;top:96px;right:calc(var(--by) + 10px);width:calc(var(--sw)*.66);background:var(--paper);color:var(--ink);border-radius:18px;padding:12px 15px;font:700 18px/1.22 var(--display);letter-spacing:-.01em;text-wrap:balance}
+.asked:after{content:"";position:absolute;left:34px;bottom:-9px;width:18px;height:18px;background:var(--paper);transform:rotate(45deg)}
+.under{position:absolute;z-index:1;top:calc(var(--cy) + var(--sw)*.9);right:calc(var(--by) + 10px);width:calc(var(--sw)*.66);font-size:16px;line-height:1.45;text-wrap:balance}
 
 /* one real lesson */
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:44px 36px;align-items:start;grid-template-rows:auto 1fr}
@@ -116,33 +121,31 @@ nav .menu{display:none}
 .leaf{margin-top:20px;padding:10px;background:#FFF7ED;border:1px solid var(--rule);border-radius:14px 14px 26px 14px}
 .try .phone{margin-top:20px}
 .try p{max-width:calc(var(--sw) + 18px)}
-.cell{position:absolute;left:27.576%;top:20.432%;width:44.848%;height:19.247%}
-.track{position:absolute;left:0;top:69.177%;width:100%;height:8.368%}
-.cell,.track{display:none;background-repeat:no-repeat}
-.live .cell,.live .track{display:block}
-.cell{background-size:600% 500%}
-.track{background-size:300% 1000%}
-.done{position:absolute;left:0;bottom:0;width:100%;height:21.13%;opacity:0}
-.glass>img.done{height:21.13%}
-.full .done{opacity:1}
-.slide{position:absolute;top:73.2%;left:calc(7.083% - 24px);width:calc(86.818% + 48px);height:48px;margin:0;opacity:0;cursor:grab;display:none;touch-action:pan-y}
+.moon{position:absolute;left:16.584%;top:14.264%;width:51.741%;height:33.41%;background-size:600% 400%}
+.track{position:absolute;left:0;top:68.116%;width:100%;height:9.382%;background-size:300% 800%}
+.moon,.track{display:none;background-repeat:no-repeat}
+.live .moon,.live .track{display:block}
+.done{position:absolute;left:0;bottom:0;width:100%;opacity:0}
+.glass>img.done{height:51.869%}
+.solved .done{opacity:1}
+.solved .track{top:66.972%}
+.solved .ring{top:69.8%}
+.slide{position:absolute;top:73.87%;left:calc(7.1% - 24px);width:calc(81.8% + 48px);height:48px;margin:-24px 0 0;opacity:0;cursor:grab;display:none;touch-action:pan-y}
+/* the handle is as wide as the finger target, so its centre sits exactly on the drawn knob */
+.slide,.slide::-webkit-slider-thumb{-webkit-appearance:none;appearance:none}
+.slide::-webkit-slider-thumb{width:48px;height:48px}
+.slide::-moz-range-thumb{width:48px;height:48px;border:0}
 .slide:active{cursor:grabbing}
 .live .slide{display:block}
-.ring{position:absolute;left:1.6%;right:1.6%;top:69.8%;height:8%;border-radius:12px;pointer-events:none}
+.ring{position:absolute;left:1.6%;right:1.6%;top:70.9%;height:7.2%;border-radius:12px;pointer-events:none}
 .slide:focus-visible~.ring{outline:3px solid var(--blue)}
 
 /* questions */
-.ask{padding-inline:var(--edge);border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 72px;align-items:start}
-.askbox{width:100%;max-width:450px;margin-top:28px}
-.made{margin:0;max-width:560px;justify-self:end;width:100%}
-.made .leaf{margin-top:0}
-.made img{width:100%}
-.made figcaption{margin-top:14px;color:var(--muted);text-wrap:balance}
-.more-q{grid-column:1/-1;margin-top:16px}
-.qs{list-style:none;margin:14px 0 0;padding:0;columns:2;column-gap:56px;font:700 clamp(24px,2.5vw,32px)/1.16 var(--display);letter-spacing:-.022em}
+.ask{padding-inline:var(--edge);border-top:1px solid var(--rule)}
+.qs{list-style:none;margin:32px 0 0;padding:0;columns:2;column-gap:56px;font:700 clamp(24px,2.5vw,32px)/1.16 var(--display);letter-spacing:-.022em}
 .qs li{padding:11px 0;text-wrap:balance;break-inside:avoid}
 .nb{white-space:nowrap}
-.who{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:28px}
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin-top:28px}
 .who p,.more p,.keep li{color:var(--muted)}
 .who p{margin-top:8px}
 
@@ -239,18 +242,17 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
  .toc{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:860px){
- .hero{grid-template-columns:minmax(0,1fr);--sw:clamp(200px,55vw,300px);--top:92px;min-height:0}
+ .hero{grid-template-columns:minmax(0,1fr);--sw:clamp(200px,55vw,300px);--top:112px;min-height:0}
  .say{padding:104px 24px 40px}
  .acts{margin-top:28px}
  .fine{margin-top:8px}
  .scene{height:calc(var(--top) + var(--sw)*2.1727 - 6px)}
  .scene:after{display:none}
  .scene{--pr:max(16px,calc(50% - 270px))}
- .plant{width:calc(var(--sw)*.72);right:calc(var(--by) + 6px)}
- .asked{font-size:17px;top:22px;transform:none;left:max(16px,calc(50% - 270px));right:auto;width:auto}
- .under{font-size:16px;top:calc(var(--ground) + 18px);left:max(16px,calc(50% - 230px));right:auto;width:calc(100% - var(--by) - max(16px,calc(50% - 230px)) - 12px)}
- .ask,.why .wrap,.keep{grid-template-columns:minmax(0,1fr)}
- .made{justify-self:start}
+ .far{--r:calc(var(--sw)*1.05);--d:calc(var(--sw)*.2)}
+ .asked{font-size:17px;top:22px;left:var(--pr);right:auto;width:auto;max-width:min(330px,calc(100% - 2*var(--pr)))}
+ .under{top:calc(var(--cy) + var(--sw)*.9);left:max(16px,calc(50% - 270px));right:auto;width:calc(100% - var(--by) - max(16px,calc(50% - 270px)) - 12px)}
+ .why .wrap,.keep{grid-template-columns:minmax(0,1fr)}
  .who,.trio{grid-template-columns:minmax(0,1fr);margin-top:40px}
  .plates{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
  .keep .phone{order:2;margin:0 auto}
@@ -278,6 +280,9 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
  .menu summary{padding-inline:10px}
  .say{padding-inline:16px}
  h1{font-size:42px}
+ .near{--r:calc(var(--sw)*.69);--d:calc(var(--sw)*.14)}
+ .far{--r:calc(var(--sw)*.78);--d:calc(var(--sw)*.185)}
+ .under{display:none}
  .story .try{--sw:264px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -286,7 +291,7 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<nav class="on" aria-label="Main"><div class="wrap">
+<nav aria-label="Main"><div class="wrap">
   <a class="mark" href="#top" aria-label="Axiom home">axiom</a>
   <div class="right">
     <ul class="links">
@@ -310,58 +315,48 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
     </div>
     <p class="fine">7-day free trial. For iPhone and iPad.</p>
   </div>
-  <div class="scene" id="scene">
-    <p class="asked">Why do its leaves look like this?</p>
-    <img class="plant" src="img/home/plant.webp" width="626" height="760" alt="A real potted plant with round green leaves" fetchpriority="high">
-    <div class="under">
-      <p>A real plant, and the lesson's page on how water lifts a drooping leaf.</p>
-      <button class="again" type="button">Water it again</button>
-    </div>
+  <div class="scene">
+    <p class="asked">Why are Saturn's moons so different from each other?</p>
+    <div class="orbit far"><img src="img/home/titan.svg" width="154" height="154" alt="Titan, an orange moon with streaks of cloud inside a dashed halo"></div>
+    <div class="orbit near"><img src="img/home/enceladus.svg" width="102" height="102" alt="Enceladus, a small white moon with blue cracks"></div>
+    <p class="under">Titan and Enceladus, not to scale.</p>
     <div class="phone"><div class="glass">
-      <img src="img/home/leaf-page.webp" width="720" height="1564" alt="The Axiom app on page 3 of 10. A drawing shows a potted plant whose drooping leaf lifts as hours pass. The page is titled The same leaf lifts." fetchpriority="high">
-      <div class="lift" id="lift"></div>
+      <img src="img/home/saturn-cover.webp" width="720" height="1565" alt="The Axiom app on page 1 of 10, titled One planet, many worlds. A drawing shows Saturn with its rings and two very different moons. Below it is a Start lesson button." fetchpriority="high">
     </div></div>
   </div>
 </header>
 
 <section id="how"><div class="wrap story">
   <div class="head">
-    <h2>This plant became a lesson.</h2>
-    <p class="lede">These are screens from one real lesson, recorded on an iPhone on December 5, 2026. The wait is cut out: a lesson usually takes a few minutes to build, and you can keep using the app meanwhile.</p>
+    <h2>That question became a lesson.</h2>
+    <p class="lede">These are real screens from it. The wait is cut out: a lesson usually takes a few minutes to build, and you can keep using the app meanwhile.</p>
   </div>
   <div class="step">
     <h3>Ask</h3>
-    <p>Type a question. Or, on an iPhone with Apple Intelligence (iOS 27), take a photo and pick a question your phone suggests, as here.</p>
-    <div class="leaf"><img src="img/home/ask-photo.webp" width="760" height="974" loading="lazy" alt="Learn from a photo, showing the potted plant and three suggested questions. Why do its leaves look like this? is picked."></div>
+    <p>Type a question in your own words, then choose Generate lesson.</p>
+    <div class="leaf"><img src="img/home/ask-home.webp" width="760" height="385" loading="lazy" alt="The app's home screen asks, What do you want to understand? A question about Saturn's moons is typed in the box, above two buttons, Quick answer and Generate lesson."></div>
   </div>
   <div class="step">
     <h3>Guess first</h3>
-    <p>You commit to an answer before the page explains. This guess was wrong, so it says why.</p>
-    <div class="leaf"><img src="img/home/guess.webp" width="760" height="600" loading="lazy" alt="A prediction, checked. The question: if water reaches this recently wilted leaf again, what can happen over the next few hours? The guess, the leaf can lift but stays limp, is marked not quite. The answer is that the same leaf can firm up."></div>
+    <p>You commit to an answer before the page explains it.</p>
+    <div class="leaf"><img src="img/home/guess-saturn.webp" width="760" height="456" loading="lazy" alt="A question from the lesson: where along Enceladus's orbit does Saturn pull hardest on it? At the closest point is picked. The other choices are at the farthest point, and the pull is the same throughout."></div>
   </div>
   <div class="try">
     <h3>Then try it</h3>
-    <p>Drag the slider to let water back into one leaf cell.</p>
-    <div class="phone"><div class="glass" id="cell">
-      <img src="img/home/cell-page.webp" width="720" height="1564" loading="lazy" alt="A lesson page titled Inside one leaf cell, with a drawing of a cell inside its green wall and a slider named Cell fullness.">
-      <div class="cell"></div><div class="track"></div>
-      <img class="done" src="img/home/cell-done.webp" width="720" height="331" loading="lazy" alt="">
-      <input class="slide" type="range" min="0" max="100" step="1" value="0" aria-label="Cell fullness">
+    <p>Drag the slider to swing the moon around Saturn, and find out if that guess holds.</p>
+    <div class="phone"><div class="glass" id="moon">
+      <img src="img/home/orbit-page.webp" width="720" height="1565" loading="lazy" alt="A lesson page with a drawing of Enceladus on its orbit around Saturn, the guess At the closest point, and a slider named Position around Saturn.">
+      <img class="done" src="img/home/orbit-done.webp" width="720" height="812" loading="lazy" alt="">
+      <div class="moon"></div><div class="track"></div>
+      <input class="slide" type="range" min="0" max="330" step="15" value="90" aria-label="Position around Saturn">
       <div class="ring"></div>
     </div></div>
   </div>
 </div></section>
 
-<section class="ask"><!-- .wrap padding is on the grid -->
-  <div>
-    <h2>What do you want to understand?</h2>
-    <p class="lede">Type it in your own words, then choose Generate lesson.</p>
-    <img class="askbox" src="img/home/ask-saturn.webp" width="900" height="264" loading="lazy" alt="The ask box in the app, with a question about Saturn's moons typed in and two buttons, Quick answer and Generate lesson">
-  </div>
-  <figure class="made"><div class="leaf"><img src="img/home/saturn-page.webp" width="1126" height="1150" loading="lazy" alt="Page 1 of a lesson, titled One planet, many worlds. A drawing shows Saturn, its rings and two very different moons, marked not to scale."></div>
-    <figcaption>Page 1 of the lesson Axiom made from “Why are Saturn's moons so different from each other?”</figcaption></figure>
-  <div class="more-q">
-    <h3>Questions the app suggests</h3>
+<section class="ask">
+    <h2>Not sure what to ask?</h2>
+    <p class="lede">These are a few of the questions the app suggests.</p>
     <ul class="qs">
       <li>Why does coffee keep me awake?</li>
       <li>How does a mortgage split interest and principal?</li>
@@ -371,7 +366,6 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
       <li>Why is the sky blue but sunsets red?</li>
       <li>Why do 23 people probably share a birthday?</li>
     </ul>
-  </div>
   <div class="who">
     <div><h3>Coming back to it</h3><p>Math, physics, code or science never clicked, or it's gone rusty? Start where it stopped. Pick your level, ask the exact question, and try it until it makes sense.</p></div>
     <div><h3>Learning for work, or for fun</h3><p>Need the math your job now asks for, or curious how GPS, vaccines or rockets work? Ask the exact question and learn it properly.</p></div>
@@ -484,53 +478,26 @@ footer a{display:inline-block;padding:9px 10px;color:var(--ink)}
 <script>
 (function () {
   'use strict';
-  var nav = document.querySelector('nav');
-  function top() { nav.classList.toggle('on', window.scrollY > 24); }
-  window.addEventListener('scroll', top, { passive: true }); top();
   var menu = document.querySelector('.menu');
   menu.addEventListener('click', function (e) { if (e.target.closest('a')) menu.open = false; });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.firstElementChild.focus(); } });
   document.addEventListener('click', function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
 
-  // The leaf rising: 48 frames of the app's own animation, played once, and again on request.
-  var lift = document.getElementById('lift'), scene = document.getElementById('scene');
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    scene.classList.add('play');
-    var run = 0, sheet = new Image();
-    sheet.src = 'img/home/leaf-lift.webp';
-    var play = function (delay) {
-      var id = ++run, began = null;
-      var at = function (n) { lift.style.backgroundPosition = (n % 8) / 7 * 100 + '% ' + Math.floor(n / 8) / 5 * 100 + '%'; };
-      lift.style.backgroundImage = 'url(img/home/leaf-lift.webp)'; lift.style.backgroundSize = '800% 600%'; at(0);
-      requestAnimationFrame(function step(t) {
-        if (id !== run) return;
-        if (began === null) began = t + delay;
-        var n = Math.min(47, Math.max(0, Math.floor((t - began) / 66.7)));
-        at(n);
-        if (n < 47) requestAnimationFrame(step);
-      });
-    };
-    sheet.decode().then(function () { play(700); }, function () { scene.classList.remove('play'); });
-    document.querySelector('.again').addEventListener('click', function () { play(150); });
-  }
-
-  // The slider page: every position is a frame of the real page. knob holds where its handle sat in each.
-  var knob = [93.5,193.5,209.5,251,275.5,295.5,319.5,349,385,413,449,467.5,515.5,523.5,589.5,639,671,705,759.5,809.5,875.5,925.5,983.5,1039.5,1077.5,1099,1129.5,1161,1187.5,1239.5];
-  var glass = document.getElementById('cell'), input = glass.querySelector('input');
-  var cell = glass.querySelector('.cell'), track = glass.querySelector('.track');
+  // The slider page: every position is a frame of the real page, 15 degrees apart.
+  var glass = document.getElementById('moon'), input = glass.querySelector('input');
+  var moon = glass.querySelector('.moon'), track = glass.querySelector('.track');
   function show() {
-    var x = 93.5 + input.value * 11.46, n = 0;
-    for (var i = 1; i < knob.length; i++) if (Math.abs(knob[i] - x) <= Math.abs(knob[n] - x)) n = i;
-    cell.style.backgroundPosition = (n % 6) / 5 * 100 + '% ' + Math.floor(n / 6) / 4 * 100 + '%';
-    track.style.backgroundPosition = (n % 3) / 2 * 100 + '% ' + Math.floor(n / 3) / 9 * 100 + '%';
-    glass.classList.toggle('full', n === knob.length - 1);
-    input.setAttribute('aria-valuetext', input.value + (n === knob.length - 1 ? ', the cell contents press against the wall' : ''));
+    var n = input.value / 15;
+    moon.style.backgroundPosition = (n % 6) / 5 * 100 + '% ' + Math.floor(n / 6) / 3 * 100 + '%';
+    track.style.backgroundPosition = (n % 3) / 2 * 100 + '% ' + Math.floor(n / 3) / 7 * 100 + '%';
+    if (n === 0) glass.classList.add('solved'); // as in the app, a right answer stays marked
+    input.setAttribute('aria-valuetext', input.value + ' degrees' + (n === 0 ? ', the closest point. Correct: gravity strengthens with decreasing distance.' : ''));
   }
   function ready() {
     var a = new Image(), b = new Image();
-    a.src = 'img/home/cell-frames.webp'; b.src = 'img/home/cell-track.webp';
+    a.src = 'img/home/orbit-frames.webp'; b.src = 'img/home/orbit-track.webp';
     Promise.all([a.decode(), b.decode()]).then(function () {
-      cell.style.backgroundImage = 'url(' + a.src + ')'; track.style.backgroundImage = 'url(' + b.src + ')';
+      moon.style.backgroundImage = 'url(' + a.src + ')'; track.style.backgroundImage = 'url(' + b.src + ')';
       show(); glass.classList.add('live');
     }, function () {});
   }
