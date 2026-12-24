@@ -63,7 +63,7 @@ a{color:var(--blue);text-underline-offset:3px}
 #lesson{flex:1;min-height:0;max-height:900px;display:flex;flex-direction:column;overflow:hidden;background:var(--paper);border:2px solid var(--ink);border-radius:18px;position:relative}
 #lesson [data-testid="scene-page-scroll"]{overscroll-behavior:contain}
 /* The picture pinned over a phone's page lets a finger scroll the page under it; what can be tapped or dragged on it still can. */
-#lesson [data-testid="scene-pinned-stage"]{pointer-events:none}
+#lesson [data-testid="scene-pinned-stage"]{pointer-events:none;/* covers a hairline of the words scrolling under its top edge */box-shadow:0 -2px 0 var(--paper)}
 #lesson [data-testid="scene-pinned-stage"] :is([role=button],[role=slider],button){pointer-events:auto}
 /* On a phone, later drawings lie over earlier ones; a browser needs the pictures to be positioned for that. */
 svg{position:relative}
