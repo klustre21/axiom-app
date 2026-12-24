@@ -403,7 +403,7 @@ A rocket has no crate to shove. Its engine burns fuel into hot gas, the exhaust,
 
 Every bit of exhaust gives another push, so the speed climbs until the engine stops. Take a rocket at rest with a full tank, far from any air or ground, that fires for a minute. In one simulation it reaches 1.5 km/s at 30 s and 4.8 km/s at 60 s. The tank empties, so the same push moves less and less mass.
 
-Air wouldn't help. The rocket pushes on its exhaust, not the air, and surrounding air pressure resists the exhaust as it leaves. That is why thrust is higher in a vacuum than at sea level.
+Air wouldn't help. The rocket pushes on its exhaust, not the air, and air pressure also presses back on the rocket itself. That is why thrust is higher in a vacuum than at sea level.
 
 #### How fast does one puff of gas make you?
 
@@ -411,7 +411,7 @@ Momentum gives the answer. A 200 kg probe throws 2 kg of gas backward at 300 m/s
 
 probe's speed = gas mass × gas speed ÷ probe's mass
 
-**Does a rocket engine work better in a vacuum or in air?** In a vacuum. The rocket pushes on its exhaust, not on the air. Surrounding air pressure resists the exhaust as it leaves, so thrust is higher in a vacuum than at sea level.
+**Does a rocket engine work better in a vacuum or in air?** In a vacuum. The rocket pushes on its exhaust, not on the air. Air pressure also presses back on the rocket itself, so thrust is higher in a vacuum than at sea level.
 
 **How could an astronaut get back to a space station with nothing to grab?** Throw something away from the station. Floating 10 m out holding a 15 kg crate, throw it away from the station and it pushes you back toward it just as hard, the way a rocket's exhaust pushes the rocket. Kicking and swimming push on nothing, so they move nothing.
 
@@ -602,7 +602,7 @@ L = Iω
 
 A faster spin holds more kinetic energy, and energy can't come from nowhere. With L fixed, spin energy equals L² ÷ 2I, so it rises as I falls. The skater's hands strain outward while turning, so pulling them in takes work. For the model skater, spin energy, worked out with ω in radians a second (2π a turn), goes from 112 J to 392 J, and the arms supply the other 280 J.
 
-Anything that draws its mass inward spins up the same way, even a star. A collapsing star's core can shrink to a neutron star about 20 km across. A ball shrunk to a tenth as wide spins 100 times faster, and although real cores shed some angular momentum, neutron stars spin up to hundreds of times a second.
+Anything that draws its mass inward spins up the same way, even a star. A collapsing star's core can shrink to a neutron star about 20 km across. A ball shrunk to a tenth as wide spins 100 times faster. Real cores shed angular momentum too, yet the young Crab pulsar, a neutron star, turns 30 times a second.
 
 The model is simple on purpose. Real arms spread their mass from shoulder to hand, and a little friction from the ice slowly winds every spin down.
 
@@ -612,7 +612,7 @@ Eₖ = ½Iω² = L² ÷ 2I
 
 **If the spin rate doubles, does the spin energy rise four times?** No, it doubles. With angular momentum fixed, spin energy goes as one over I, and doubling ω means I has halved. A child who walks from the rim of a spinning merry-go-round to its middle doubles its spin and its spin energy, and the child's legs supply that energy.
 
-**Why do neutron stars spin so fast?** When a star's core collapses, its mass moves inward, so its moment of inertia drops and its spin soars. A ball shrunk to a tenth as wide spins 100 times faster. Real cores shed some angular momentum, yet neutron stars spin up to hundreds of times a second.
+**Why do neutron stars spin so fast?** When a star's core collapses, its mass moves inward, so its moment of inertia drops and its spin soars. A ball shrunk to a tenth as wide spins 100 times faster. Real cores shed angular momentum too, yet the young Crab pulsar turns 30 times a second.
 
 ### Why does a vibrating string play just certain notes?
 URL: https://axiomlessons.com/lessons/why-a-string-plays-certain-notes/
@@ -693,7 +693,7 @@ Moving in a circle needs a force because velocity is speed plus direction, and a
 
 #### Let go, and it goes straight
 
-Whirl a ball on a string over your head and let go. Most people expect it to fly outward, away from the center, as if some outward force threw it. Filmed from above, it does something else: it carries straight on along the way it was heading when the string let go. With the string gone, nothing changes its velocity. The circle just stops bending its path.
+Whirl a ball on a string over your head and let go. It's easy to expect it to fly outward, away from the center, as if some outward force threw it. Filmed from above, it does something else: it carries straight on along the way it was heading when the string let go. With the string gone, nothing changes its velocity. The circle just stops bending its path.
 
 #### Turning is accelerating
 
@@ -791,7 +791,7 @@ T(K) = T(°C) + 273
 
 So engineers chase heat. With the cold side at 300 K, a hot side at 600 K allows 50% and 1200 K allows 75%. Each doubling gains less, and 100% would need a cold side at absolute zero. Lowering the cold side helps too, but anything colder than the air or a river costs work to make.
 
-A station whose steam leaves the boiler at 527 °C, with cooling water at 27 °C, works between 800 K and 300 K, so no engine there can top 1 − 300/800 = 62.5%. Real steam stations reach about 33 to 40%, and a car engine turns about 25 to 35% of its fuel's heat into work: friction, heat leaks and the gaps heat must cross take the rest. Combined-cycle gas plants, adding a hotter gas turbine, reach about 60%.
+A station whose steam leaves the boiler at 527 °C, with cooling water at 27 °C, works between 800 K and 300 K, so no engine there can top 1 − 300/800 = 62.5%. Real steam stations reach about 33 to 40%: much of the heat goes in while the water is cooler than 527 °C, and friction and leaks take more. A car engine turns about 25 to 35% of its fuel's heat into work. Combined-cycle gas plants, adding a hotter gas turbine, reach about 60%.
 
 **Could a frictionless engine beat the Carnot limit?** No. An engine taking in heat at 600 K and giving it out at 450 K can turn at most 1 − 450/600 = 25% of its heat into work, friction or not. A claim of 40% between those temperatures would break the second law of thermodynamics.
 
@@ -1005,9 +1005,9 @@ sunlight ∝ 1 ÷ d²
 
 #### A lean that never turns
 
-What changes is the lean. Earth's axis tips 23.4° and points at the North Star all year. In June the northern half leans toward the Sun; in December the same lean points it away. In June, Cape Town, 33.9° south, leans away from the Sun, so its seasons run opposite to Chicago's.
+What matters is the lean. Earth's axis tips 23.4° and points at the North Star all year. In June the northern half leans toward the Sun; in December the same lean points it away. In June, Santiago, 33.5° south, leans away from the Sun, so its seasons run opposite to Chicago's.
 
-Leaning raises the noon Sun. Chicago sits 41.9° north, and in mid-June the Sun stands overhead 23.3° north of the equator. Chicago is 41.9° − 23.3° = 18.6° of latitude from the overhead Sun, so its noon Sun climbs 90° − 18.6° = 71°. In December it reaches just 25°. On the same June day, the equator's noon Sun stands at 67° and Cape Town's at 33°.
+Leaning raises the noon Sun. Chicago sits 41.9° north, and in mid-June the Sun stands overhead 23.3° north of the equator. Chicago is 41.9° − 23.3° = 18.6° of latitude from the overhead Sun, so its noon Sun climbs 90° − 18.6° = 71°. In December it reaches just 25°. On the same June day, the equator's noon Sun stands at 67° and Santiago's at 33°.
 
 noon Sun height = 90° − (latitude − Sun's latitude)
 
@@ -1015,7 +1015,7 @@ noon Sun height = 90° − (latitude − Sun's latitude)
 
 Why does a high Sun warm more? Shine a flashlight straight down and you get a small, bright spot; tilt it and the same light smears thin. A low Sun does that to the ground. In December, Chicago's noon beam covers 2.4 times the ground it would from overhead. A square meter gets half the overhead share with the Sun at 30° and still 87% at 60°, so a low Sun loses the most.
 
-The loss is large. At Earth's distance, sunlight brings 1,361 W to each square meter facing it; at Mars, 1.52 AU from the Sun, it brings 589 W. Chicago's December noon gives each square meter about 570 W: the lean cuts as deep as moving to Mars.
+The loss is large. At Earth's distance, sunlight brings 1,361 W to each square meter facing it; at Mars, 1.52 AU from the Sun, it brings 589 W. Chicago's December noon gives each square meter about 570 W: the winter slant cuts as deep as moving to Mars.
 
 #### Longer days as well
 
@@ -1163,7 +1163,7 @@ A matrix rotates the plane by recording just two landing spots: where the arrows
 
 #### Four numbers, two landing spots
 
-When a character in a video game turns, the engine moves thousands of points at once. It multiplies every point by the same little grid of four numbers, called a matrix. How can four numbers know where everything goes?
+When a character in a flat, 2D video game turns, the engine moves thousands of points at once. It multiplies every point by the same little grid of four numbers, called a matrix. How can four numbers know where everything goes?
 
 The whole plane rides on two arrows: î at (1, 0) and ĵ at (0, 1). A quarter turn counterclockwise sends î to (0, 1), straight up, and ĵ turns with it to (−1, 0). The matrix with those landing spots as its columns sends every (x, y) to (−y, x): a 90° turn.
 
@@ -1218,7 +1218,7 @@ Don't subtract the digits. Put both readings on a number line, with zero in the 
 
 #### Numbers are places, sums are moves
 
-A number is a place on the line, and adding or subtracting is a move. Adding moves you right; subtracting moves you left. So 5 − 17 lands on −12, the whole night in one move, and 5 + 8 lands on 13.
+A number is a place on the line, and adding or subtracting is a move. Adding a positive number moves you right; subtracting one moves you left. So 5 − 17 lands on −12, the whole night in one move, and 5 + 8 lands on 13.
 
 Zero can sit at sea level, with the line standing on end. A climber stands on a peak 1,200 m up and a diver swims 300 m down. Their gap is 1,200 − (−300): 1,200 m up to the peak and 300 m down to the diver, so they are 1,500 m apart. Across zero, the distances add.
 
@@ -1331,7 +1331,7 @@ A derivative measures a rate of change at a single instant: the value that avera
 
 #### The 0 ÷ 0 puzzle in a speedometer
 
-A speedometer reads 60 mph at one instant. But speed is distance divided by time, and in a single instant you travel no distance in no time: 0 ÷ 0. So what is a speedometer measuring?
+A speedometer gives your speed at one instant. But speed is distance divided by time, and in a single instant you travel no distance in no time: 0 ÷ 0. So what is a speedometer measuring?
 
 Take a rock dropped off a cliff. It falls 5t² meters in t seconds, so it has fallen 20 m after 2 s. That is an average of 10 m/s, but the rock speeds up as it falls, so at exactly 2 s it is going faster than 10 m/s. How much faster?
 
@@ -1421,7 +1421,7 @@ lim (n → ∞) aₙ = L
 
 #### A tail inside every band
 
-Take the terms 1, ½, ⅓, ¼, … and draw a band reaching ε either side of 0. A tail is every term from some point on. With ε = 0.3, the first three terms escape, but from ¼ on every term stays inside. With ε = 0.1 the tail starts at n = 10, and with ε = 0.01 it starts at n = 100: N = 1/ε. A tighter band just moves where the tail starts.
+Take the terms 1, ½, ⅓, ¼, … and draw a band reaching ε either side of 0. A tail is every term from some point on. With ε = 0.3, the first three terms escape, but from ¼ on every term stays inside. With ε = 0.1 the tail starts at n = 10, and with ε = 0.01 it starts at n = 100: N is 1/ε, rounded up. A tighter band just moves where the tail starts.
 
 No term ever lands on 0. The limit is approached, never reached, and that is fine. The terms 1, −½, ⅓, −¼, … hop from side to side of 0 and never land on it either, yet their size is 1/n, so every band around 0 still holds a tail. Their limit is 0 too.
 
@@ -1429,7 +1429,7 @@ No term ever lands on 0. The limit is approached, never reached, and that is fin
 
 #### What a limit is not
 
-A limit isn't the last term, a value the terms must hit, or their average. Take 5, 7, 5, 7, … and a band of ε = 0.5. Center the band on 6 and every term escapes. Center it on 5 and every 7 escapes, forever. Any band around any number misses 5 or 7, and both keep coming back, so no band holds a tail. This sequence has no limit; 6 is just its average.
+A limit isn't the last term, a value the terms must hit, or their average. Take 5, 7, 5, 7, … and a band of ε = 0.5. Center the band on 6 and every term escapes. Center it on 5 and every 7 escapes, forever. Wherever you center it, the band misses 5 or 7, and both keep coming back, so no band this narrow holds a tail. This sequence has no limit; 6 is just its average.
 
 #### Back to 0.999…
 
@@ -1443,7 +1443,7 @@ v̄ = 20 + 5h
 
 **Isn't 0.999… the largest number just below 1?** No. 0.999… doesn't name a final total, because there is no last nine. It names the limit of 0.9, 0.99, 0.999, …, and those totals get within every tolerance of 1 and stay there. That limit is exactly 1.
 
-**Does 5, 7, 5, 7, … have a limit?** No. With a band of ε = 0.5, any band around any number misses 5 or 7, and both keep recurring forever. No band holds a tail, so there is no limit. 6 is just their average.
+**Does 5, 7, 5, 7, … have a limit?** No. With a band of ε = 0.5, any band around any number misses 5 or 7, and both keep recurring forever. No band this narrow holds a tail, so there is no limit. 6 is just their average.
 
 **Can a sequence have a limit it never reaches?** Yes. The terms 1, ½, ⅓, ¼, … never land on 0, and neither do 1, −½, ⅓, −¼, …, which hop across it. But for any ε, every term from some point on is within ε of 0, so 0 is the limit of both.
 
@@ -1634,7 +1634,7 @@ P(at least one) = 1 − P(none)
 
 #### Why six rolls don't make a sure six
 
-Gamblers made the same slip with dice. Over two rolls, 1/6 + 1/6 says 12 of the 36 outcomes hold a six, but just 11 do, because double six was counted twice. Keep adding 1/6 a roll and you reach 100% by six rolls, which can't be right.
+It's easy to make the same slip with dice. Over two rolls, 1/6 + 1/6 says 12 of the 36 outcomes hold a six, but just 11 do, because double six was counted twice. Keep adding 1/6 a roll and you reach 100% by six rolls, which can't be right.
 
 Count the opposite instead. No six on a roll is 5/6, and independent rolls multiply, so the chance of at least one six in n rolls is 1 − (5/6)ⁿ. Two rolls give 31%, three about 42%, and four beat even odds at 52%. Six give 67%, ten 84%, and 12 give 89%. The curve climbs fast, then crawls, and never reaches 100%: each roll adds just a sixth of the chance still missing.
 
@@ -1915,7 +1915,7 @@ q × 0 = 0, never 12
 
 **Is 0 ÷ 0 equal to 1?** No. 0 ÷ 0 = q would mean q × 0 = 0, and that is true for every q: 5, 1, a million. A division has to name one answer, so 0 ÷ 0 has none. It fails for the opposite reason 12 ÷ 0 does.
 
-**How many grains of sand are in two 12 g pinches if one grain weighs 0.001 g?** 24,000. One pinch is 12 ÷ 0.001 = 12,000 grains, so two pinches hold 24,000. The lighter the grain, the bigger the count, and grains weighing nothing would never add up to 12 g at all.
+**How many grains of sand are in two 12 g spoonfuls if one grain weighs 0.001 g?** 24,000. One spoonful is 12 ÷ 0.001 = 12,000 grains, so two spoonfuls hold 24,000. The lighter the grain, the bigger the count, and grains weighing nothing would never add up to 12 g at all.
 
 ## Coding
 
@@ -2432,7 +2432,7 @@ Leave the lock out and the code can still pass every test, because a race needs 
 
 P(a loss in n updates) = 1 − (1 − p)ⁿ
 
-**What does a lock do in multithreaded code?** It makes other threads wait until the whole read-modify-write finishes. No other thread can act in the gap between the read and the write, which removes the interleavings that lose updates.
+**What does a lock do in multithreaded code?** It makes other threads wait until the whole read-modify-write finishes. Threads that ask for the lock wait out the gap between the read and the write, which removes the interleavings that lose updates.
 
 **Two ATMs withdraw $70 and $40 from $200, both reading before either writes. What balance is left?** $160. Both read 200. A writes 200 − 70 = 130, then B writes its stale 200 − 40 = 160 over it, erasing A's update. $110 left the bank, but just $40 came off the balance.
 
@@ -2466,7 +2466,7 @@ Every call that hasn't returned keeps its frame. At its deepest moment, count(5)
 
 #### Doing the work on the way back
 
-fact(n) returns n * fact(n − 1), down to fact(1), which returns 1. fact(3) is the number of ways three dolls can stand in a row. No multiplication happens until the base case has returned its 1; then 2 × 1 = 2 and 3 × 2 = 6 flow back down the stack.
+fact(n) returns n * fact(n − 1), down to fact(1), which returns 1. fact(3) is the number of ways three dolls can stand in a row. No multiplication happens until the base case has returned its 1; then 2 × 1 = 2 and 3 × 2 = 6 come back up, one frame at a time.
 
 All three waiting frames call their number n, yet each keeps its own: every call gets its own parameter box in its own frame, and the stack keeps those values intact until the frame resumes. Where the work sits decides the order. If show(n) calls show(n - 2) and then prints n, show(7) prints 1, 3, 5, 7, because the deepest frame prints first as the stack unwinds.
 
@@ -2579,7 +2579,7 @@ wait = jobs ahead × time per job
 
 Every list of waiting tasks needs one of these two orders. A stack returns the newest first, so it reverses order: undo, the browser's Back button, function calls and matching brackets all work this way. A queue returns the oldest first, so it keeps order: printers, web requests and fair service. Both can be one plain list; the rule for which item leaves is the one thing that differs.
 
-**Why does the browser's Back button use a stack?** The browser pushes every page you visit onto a history stack. Visit Home, then News, then an Article, and Back pops the newest visit, the Article, and shows what's now on top: News. If history were a queue, Back would take you all the way to Home.
+**Why does the browser's Back button use a stack?** The browser pushes every page you visit onto a history stack. Visit Home, then News, then an Article, and Back takes the newest visit, the Article, off the top (Forward can put it back) and shows what's now on top: News. If history were a queue, Back would take you all the way to Home.
 
 **You push 6 and 8, pop once, push 5, then pop twice. What order comes out?** 8, 5, 6. Each pop takes the newest item still on the stack. The first pop takes 8. Then 5 goes on top of 6, so the next two pops give 5 and then 6.
 
@@ -2669,7 +2669,7 @@ You pay in two places. An index past the end isn't your array's memory, so it ha
 
 **Where does arr[5] start if an array of 4-byte numbers starts at address 2000?** At 2020. arr[5] is five whole cells past the start, and each cell takes 4 bytes: 2000 + 5 × 4 = 2020. arr[0] sits at the start itself, zero steps along.
 
-**Is reading arr[900000] slower than reading arr[0]?** No. An array stores its values side by side, so the computer calculates any cell's address directly from the start, the index and the cell size. Every index takes the same time.
+**Is reading arr[900000] slower than reading arr[0]?** No. An array stores its values side by side, so the computer calculates any cell's address directly from the start, the index and the cell size. The sum takes the same time for every index.
 
 ### What does Big-O notation actually measure?
 URL: https://axiomlessons.com/lessons/what-big-o-actually-measures/
@@ -2832,7 +2832,7 @@ average read = (hits × hit time + misses × miss time) ÷ reads
 
 At 1 ns a hit and 100 ns a miss, the average read is a straight line in h, the share of reads that hit: 1·h + 100·(1 − h) = 100 − 99h. Every percent of hit rate saves about a nanosecond a read. Even a 98% hit rate gives 0.98 × 1 + 0.02 × 100 ≈ 3 ns: just 2 misses in 100 triple the average read.
 
-With bigger lines the savings grow. A 1,000 by 1,000 grid with 16 numbers to a cache line, summed row by row, misses once every 16 reads: 1,000,000 ÷ 16 = 62,500 misses. Column order would miss on nearly every read.
+With bigger lines the savings grow. A 1,000 by 1,000 grid with 16 numbers to a cache line, summed row by row, misses once every 16 reads: 1,000,000 ÷ 16 = 62,500 misses. In a cache of under 1,000 lines, column order would miss on every read.
 
 average read = 100 − 99h ns
 
@@ -2840,7 +2840,7 @@ average read = 100 − 99h ns
 
 Adding up a million numbers in an array and in a linked list are both O(n), yet the array finishes first by a wide margin. Its numbers sit side by side, so each miss brings the next 15 along. A list's nodes are scattered wherever they were allocated, so nearly every step is a fresh miss.
 
-Big-O counts operations, not waits, so the same additions can run ten times faster by waiting less. Lay out data so the next thing you need sits right next to the last: arrays over lists, rows before columns.
+Big-O counts operations, not waits, so the same additions can run ten times faster by waiting less. Lay out data so the next thing you need sits next to the last: arrays over linked lists, and walk a grid the way it's stored.
 
 **A cache holds 3 lines and throws out the oldest. Reading lines 1, 2, 3, 4, then 1 again, how many hit?** None. The first four are new lines, so four misses. Line 4 threw out the oldest, line 1, so the fifth read misses too. Reading line 1 again before line 4 would have hit.
 
@@ -2884,7 +2884,7 @@ Where the loop moves on matters too. Over cells = [4, 5, 6], reading and printin
 
 #### One habit that catches them
 
-Off-by-one bugs hide in three places: items versus gaps, an end in or out, and < versus <=. Carelessness has little to do with it. Settle both counts with half-open ranges: range(a, b) has b − a items, and a loop over n items tests i < n. Then check the edge cases, the first pass and the last.
+Off-by-one bugs hide in four places: items versus gaps, an end in or out, < versus <=, and when i moves. You can trip on any of them while being careful. Settle both counts with half-open ranges: range(a, b) has b − a items, and a loop over n items tests i < n. Then check the edge cases, the first pass and the last.
 
 It works beyond loops. Pages 12 to 16 are five pages, because both ends count as items. A stay from the 3rd to the 7th is four nights, because nights are the gaps between days.
 
@@ -2947,7 +2947,7 @@ A rotation of [1, 2, 3], each value one cell right and the last wrapping to the 
 ### How does an epidemic grow and then fade?
 URL: https://axiomlessons.com/lessons/how-an-epidemic-grows-and-fades/
 
-An epidemic grows when each case infects more than one other person on average, so cases multiply round after round. It fades because people who recover are immune: the reproduction number R is R₀ times the share who can still catch it. Once enough are immune, R falls below 1, cases shrink, and the outbreak dies out before reaching everyone.
+An epidemic grows when each case infects more than one other person on average, so cases multiply every round. It fades because people who recover are immune: the reproduction number R is R₀ times the share who can still catch it. Once enough have caught it, R falls below 1, cases shrink, and the outbreak dies out before reaching everyone.
 
 #### Each case infects about 3 others
 
@@ -2955,7 +2955,7 @@ Picture one commuter on a busy platform who catches a new virus and sneezes. In 
 
 Follow patient zero and the cases go 1, then 3, 9 and 27. Each round multiplies the last by R₀; it doesn't add. So round 5 brings 3 × 3 × 3 × 3 × 3 = 243 new cases, not 15. That is exponential growth.
 
-How long is a round? Here cases double about every 3 days, the doubling time. At first the numbers stay small for weeks. But 30 days is 10 doublings, so one new case a day becomes about a thousand, and most of that rise comes in the last week.
+How fast is that? Here cases double about every 3 days, the doubling time. At first the numbers stay small for weeks. But 30 days is 10 doublings, so one new case a day becomes about a thousand, and most of that rise comes in the last week.
 
 N = N₀ × 2^(t/3), with t in days
 
@@ -2971,11 +2971,11 @@ R = R₀ × s
 
 Below 1 doesn't mean zero. At the peak nearly a third of the town is infected at once, and each of them still passes it on. Chains of infection keep going past the threshold before they die out. In the model about 94% of the town catches it in the end, against two thirds at the peak. That momentum past the threshold is called overshoot.
 
-Yet it still ends before it reaches everyone. On the platform, 11 of the 12 commuters caught it and one never did. The virus didn't weaken and nobody stopped it: once more than two thirds were immune, each case infected fewer than one other on average, and the chains died out, leaving about 6% of the town untouched.
+Yet it still ends before it reaches everyone. On the platform, 11 of the 12 commuters caught it and one never did. The virus didn't weaken and nobody stopped it: once more than two thirds had caught it, each case infected fewer than one other on average, and the chains died out, leaving about 6% of the town untouched.
 
 #### Herd immunity and other ways to lower R
 
-Immunity can also stop an outbreak before it grows. The share that must be immune for R to start at 1 is the herd immunity threshold. With R₀ 1.5 it is a third, with R₀ 3 two thirds, and with R₀ 15 about 93%: the more contagious the virus, the higher the bar. Measles, with an R₀ of about 12 to 18, needs about 92 to 95%.
+Immunity can also stop an outbreak before it grows. The share that must be immune for R to start at 1 is the herd immunity threshold. With R₀ 1.5 it is a third, with R₀ 3 two thirds, and with R₀ 15 about 93%: the more contagious the virus, the higher the bar. Measles, with an R₀ of about 12 to 18, needs about 92 to 94%.
 
 Immunity isn't the sole way to lower R. R₀ is people met a day, times the chance each one catches it, times the days a case is infectious. Cut any one and the curve falls. Meet fewer people and R₀ drops to 1.5: the peak falls from 30% of the town to about 6%, comes months later, and far fewer catch it. At 0.9 it never takes off. These are models, not forecasts of any real outbreak.
 
@@ -2983,7 +2983,7 @@ threshold = 1 − 1/R₀
 
 **What share of people must be immune if R₀ is 5?** 80%. The threshold is 1 − 1/R₀, and 1/5 is 20%, so 100% − 20% = 80% must be immune. Then each case meets a fifth who can catch it, and R = 5 × 1/5 = 1.
 
-**Why doesn't everyone catch it in an epidemic?** With R₀ 3, once more than two thirds were immune, each case infected fewer than one other on average. Chains of infection died out, leaving some people who never caught it: in the model, about 6% of the town.
+**Why doesn't everyone catch it in an epidemic?** With R₀ 3, once more than two thirds had caught it, each case infected fewer than one other on average. Chains of infection died out, leaving some people who never caught it: in the model, about 6% of the town.
 
 **If cases double every 3 days, how fast does that add up?** 30 days is 10 doublings, and 2 doubled 10 times is 1,024. So if 100 people fall ill today, about 100,000 a day could fall ill 30 days from now, if nothing slows it.
 
@@ -3142,7 +3142,7 @@ No moth can change its color to hide. Its wing color is set before it hatches, b
 
 #### How soot changed which moths survived
 
-Manchester's mills burned coal. Soot blackened the trunks and killed the pale lichens. On black bark the dark moth all but vanishes, and the speckled ones stand out. So year after year, birds took more speckled moths than dark ones. The survivors bred, and their young took after them.
+Manchester's mills burned coal. Soot blackened the trunks, and gas in the smoke killed the pale lichens. On black bark the dark moth all but vanishes, and the speckled ones stand out. So year after year, birds took a bigger share of the speckled moths than of the dark ones. The survivors bred, and their young took after them.
 
 A modest difference adds up. Suppose 50 dark and 50 speckled moths settle on soot-black bark, and birds eat 1 in 5 of the dark ones and 2 in 5 of the speckled. Then 40 dark and 30 speckled survive, so about 57% of the survivors are dark, and the next generation starts darker than this one did. Peppered moths breed about once a year, and over about fifty generations the share of dark moths climbed to about 98 in 100.
 
@@ -3374,7 +3374,7 @@ How does a synapse know both cells fired? The NMDA receptor opens for glutamate,
 
 **Is it better to cram or to spread out studying?** Spread it out. If two people study the same 60 words for three hours, the one doing 30 minutes on six days usually remembers more a month later than the one who crams in one evening. This is the spacing effect: each return fires the pattern again, with nights of sleep between.
 
-**What happens to learning if NMDA receptors are blocked?** Rats given a drug that blocks NMDA receptors learned where a hidden platform sat in a pool far worse, though they swam fine. The drug blocks LTP too, which is strong evidence that LTP-like changes help store memories.
+**What happens to learning if NMDA receptors are blocked?** Rats given a drug that blocks NMDA receptors learned where a hidden platform sat in a pool far worse, though they swam fine. The drug blocks LTP too, which is evidence that LTP-like changes help store memories.
 
 **Why can one smell bring back a whole memory?** A cell fires once its inside climbs from about −70 to about −55 mV, a climb of about 15 mV. If each weak synapse adds about 0.5 mV, it takes 30 of them. After LTP each adds about 0.75 mV, so 15 ÷ 0.75 = 20 are enough. Fewer cells firing can set the whole pattern going.
 
@@ -3383,7 +3383,7 @@ How does a synapse know both cells fired? The NMDA receptor opens for glutamate,
 ### How does the greenhouse effect warm Earth?
 URL: https://axiomlessons.com/lessons/how-the-greenhouse-effect-warms-earth/
 
-The greenhouse effect warms Earth by sending some of the ground's heat back down. Sunlight, mostly visible light, passes through the air and warms the ground, which gives off infrared. Carbon dioxide, water vapor and methane absorb some of that infrared and give part of it back down, so the surface averages about 15 °C instead of about −18 °C.
+The greenhouse effect warms Earth by sending some of the ground's heat back down. Sunlight, brightest as visible light, passes through the air and warms the ground, which gives off infrared. Carbon dioxide, water vapor and methane absorb most of that infrared and give part of it back down, so the surface averages about 15 °C instead of −18 °C.
 
 #### How much warmer do greenhouse gases keep Earth?
 
@@ -3391,9 +3391,9 @@ Earth's surface averages about 15 °C today. Sunlight brings energy in and Earth
 
 #### Sunlight comes in, infrared goes out
 
-Sunlight is mostly visible light, and the air lets it straight through to the ground. The ground warms up, and anything warm glows with light too red for our eyes to see: infrared. A thermal camera sees it. The warmer the ground, the more infrared it gives off, and it glows day and night, carrying heat back up.
+Sunlight is brightest as visible light, and the air lets most of that through. The ground warms up, and anything warm glows with light too red for our eyes to see: infrared. A thermal camera sees it. The warmer the ground, the more infrared it gives off, and it glows day and night, carrying heat back up.
 
-So energy arrives as visible light and leaves as infrared. The journey runs in order: sunlight passes through the air, the ground warms, the ground glows infrared, greenhouse gases absorb some of it, and they send part of it back down.
+So energy arrives as sunlight and leaves as infrared. The journey runs in order: sunlight passes through the air, the ground warms, the ground glows infrared, greenhouse gases absorb most of it, and they send part of it back down.
 
 #### Which gases trap the heat?
 
@@ -3487,7 +3487,7 @@ So on one lap of your body a drop passes through your heart twice: through the r
 
 Each beat pushes out about 70 mL, and a resting heart often beats about 72 times a minute. That is just over 5 liters a minute, at rest. An adult has about 5 liters of blood, so on average all of it goes around once a minute.
 
-Run for a bus and your muscles need far more oxygen. Your heart can't grow bigger, so it beats faster. At 144 beats a minute, twice the beats move twice the blood: about 10 liters a minute. In hard exercise each beat also pumps more, for about four times the resting flow. On a fast walk uphill, a heart beating 120 times a minute and pushing out 100 mL each beat moves 12,000 mL, or 12 liters, a minute.
+Run for a bus and your muscles need far more oxygen. Your heart pumps a bit more with each beat, but mostly it beats faster. At 144 beats a minute, twice the beats move twice the blood: about 10 liters a minute. In hard exercise each beat also pumps more, for about four times the resting flow. On a fast walk uphill, a heart beating 120 times a minute and pushing out 100 mL each beat moves 12,000 mL, or 12 liters, a minute.
 
 blood per minute = beats per minute × blood per beat
 
@@ -3697,7 +3697,7 @@ CH₄ + 2 O₂ → CO₂ + 2 H₂O
 
 #### Breaking bonds costs energy, making bonds pays it back
 
-First the old bonds must break: four C-H bonds in methane, and an O=O bond in each oxygen. A bond holds atoms together, so pulling them apart always costs energy. Breaking a bond never gives energy out. For each mole of methane burned (16 g of methane), breaking these bonds takes about 2,648 kJ in.
+To add up the energy, picture breaking every old bond first: four C-H bonds in methane, and an O=O bond in each oxygen. A bond holds atoms together, so pulling them apart always costs energy. Breaking a bond never gives energy out. For each mole of methane burned (16 g of methane), breaking these bonds takes about 2,648 kJ in.
 
 But the loose atoms don't stay apart. They snap into new bonds, and making a bond gives energy out. Here two C=O bonds and four O-H bonds form, giving out about 3,450 kJ, more than the 2,648 kJ that went in. So burning methane ends 802 kJ lower than it started, and that drop leaves as heat. The reaction is exothermic.
 

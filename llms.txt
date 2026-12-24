@@ -31,6 +31,7 @@
 - Website: https://axiomlessons.com/
 - Press & creator kit (facts, footage, brand): https://axiomlessons.com/press.html
 - Browser mini-lesson, no signup ("Predict where it lands"): https://axiomlessons.com/predict/
+- One whole ready-made lesson in the browser, no signup ("What pushes a rocket through empty space?"): https://axiomlessons.com/play/
 - Privacy: https://axiom-backend-agl.fly.dev/api/legal/privacy
 - Terms: https://axiom-backend-agl.fly.dev/api/legal/terms
 - Contact: contact@agl-labs.com
@@ -115,7 +116,7 @@ Plain-language answers drawn from each of the 92 Axiom Originals (full text: htt
 - [Why do you need a temporary variable to swap two values?](https://axiomlessons.com/lessons/why-swapping-needs-a-temporary/): Swapping needs a temporary variable because assignment overwrites: once a = b runs, a's old value is gone, so b = a can't put it back.
 
 ### Science (https://axiomlessons.com/science/)
-- [How does an epidemic grow and then fade?](https://axiomlessons.com/lessons/how-an-epidemic-grows-and-fades/): An epidemic grows when each case infects more than one other person on average, so cases multiply round after round.
+- [How does an epidemic grow and then fade?](https://axiomlessons.com/lessons/how-an-epidemic-grows-and-fades/): An epidemic grows when each case infects more than one other person on average, so cases multiply every round.
 - [How do antibiotics kill bacteria but not your cells?](https://axiomlessons.com/lessons/how-antibiotics-kill-bacteria/): Antibiotics work by hitting parts that bacteria have and your cells lack or build differently.
 - [How does DNA copy itself?](https://axiomlessons.com/lessons/how-dna-copies-itself/): DNA copies itself by unzipping. An enzyme, helicase, splits the two strands apart, and each open letter grabs just its partner: A with T, G with C.
 - [How do enzymes speed up reactions?](https://axiomlessons.com/lessons/how-enzymes-speed-up-life/): Enzymes speed up reactions by giving them a lower hill to climb. To react, a molecule must be hit hard enough to get over an activation energy, and such hits are rare.

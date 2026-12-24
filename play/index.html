@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What pushes a rocket through empty space? Play the lesson · Axiom</title>
+<meta name="description" content="There is no air up there and no ground to kick. Play one whole Axiom lesson in your browser: guess, try it, and see what a rocket really pushes on.">
+<meta name="theme-color" content="#FFF8ED">
+<!-- Nothing on this page may call another site: the browser itself refuses. Links still work. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://axiomlessons.com/play/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Axiom Lessons">
+<meta property="og:title" content="What pushes a rocket through empty space?">
+<meta property="og:description" content="No air to push on, no ground to kick. Play the whole lesson in your browser: guess first, then try it.">
+<meta property="og:url" content="https://axiomlessons.com/play/">
+<meta property="og:image" content="https://axiomlessons.com/play/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A rocket firing its engine among the stars, next to the question: what pushes a rocket through empty space?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What pushes a rocket through empty space?">
+<meta name="twitter:description" content="No air to push on, no ground to kick. Play the whole lesson in your browser: guess first, then try it.">
+<meta name="twitter:image" content="https://axiomlessons.com/play/share.jpg">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../img/icon.png">
+<link rel="preload" href="fonts/BricolageGrotesque_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/SourceSans3_400Regular.woff" as="font" type="font/woff" crossorigin>
+<style>
+/* The site's own type and colours (index.html), and the app's fonts under the names the lesson uses. */
+@font-face{font-family:Wordmark;src:url(../assets/fonts/fraunces-axiom.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:BricolageGrotesque_700Bold;src:url(fonts/BricolageGrotesque_700Bold.woff) format("woff");font-display:swap}
+@font-face{font-family:SourceSans3_400Regular;src:url(fonts/SourceSans3_400Regular.woff) format("woff");font-display:swap}
+@font-face{font-family:SourceSans3_500Medium;src:url(fonts/SourceSans3_500Medium.woff) format("woff");font-display:swap}
+@font-face{font-family:SourceSans3_600SemiBold;src:url(fonts/SourceSans3_600SemiBold.woff) format("woff");font-display:swap}
+@font-face{font-family:SourceSans3_700Bold;src:url(fonts/SourceSans3_700Bold.woff) format("woff");font-display:swap}
+@font-face{font-family:IBMPlexMono_500Medium;src:url(fonts/IBMPlexMono_500Medium.woff) format("woff");font-display:swap}
+@font-face{font-family:IBMPlexMono_600SemiBold;src:url(fonts/IBMPlexMono_600SemiBold.woff) format("woff");font-display:swap}
+:root{--paper:#FFF8ED;--tint:#F1ECE3;--ink:#302D38;--muted:#575260;--blue:#334BDC;--rule:#B6ADAA;--display:BricolageGrotesque_700Bold,"Avenir Next",system-ui,sans-serif;--body:SourceSans3_400Regular,system-ui,sans-serif;--strong:SourceSans3_600SemiBold,system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+/* Pulling down on a phone must not reload the page: the lesson would start again. */
+html{-webkit-text-size-adjust:100%;overscroll-behavior:none}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.45 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue)!important;outline-offset:3px}
+.say{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 24px}
+
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px}
+.logo{font:800 31px/1 Wordmark,Georgia,serif;color:var(--blue);letter-spacing:-.04em;text-decoration:none;padding:8px 0}
+.top .about{font-family:var(--strong);font-size:16px;color:var(--ink);text-decoration:none;padding:10px 0}
+.top .about:hover{text-decoration:underline}
+
+/* While the lesson plays, the page is one screen and the lesson scrolls inside it. */
+.playing{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.playing main{flex:1;min-height:0;display:flex;flex-direction:column;padding-bottom:20px}
+.playing footer{display:none}
+.intro{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 18px;padding:4px 0 14px}
+.intro h1{font:400 28px/1.15 var(--display);letter-spacing:-.02em;margin:0}
+.intro p{margin:0;color:var(--muted)}
+#lesson{flex:1;min-height:0;max-height:900px;display:flex;flex-direction:column;overflow:hidden;background:var(--paper);border:2px solid var(--ink);border-radius:18px;position:relative}
+#lesson [data-testid="scene-page-scroll"]{overscroll-behavior:contain}
+/* The picture pinned over a phone's page lets a finger scroll the page under it; what can be tapped or dragged on it still can. */
+#lesson [data-testid="scene-pinned-stage"]{pointer-events:none}
+#lesson [data-testid="scene-pinned-stage"] :is([role=button],[role=slider],button){pointer-events:auto}
+/* On a phone, later drawings lie over earlier ones; a browser needs the pictures to be positioned for that. */
+svg{position:relative}
+#lesson:focus-visible,#lesson [role="heading"]:focus-visible{outline:none!important}
+/* Two of the app's buttons have nothing to do here: highlights aren't kept, and leaving is the browser's own back button. */
+#lesson [aria-label="Highlight text"],#lesson [aria-label="Exit lesson"]{display:none}
+
+/* What shows until the lesson has loaded: its first page, still. */
+.wait{flex:1;display:flex;flex-direction:column;width:100%;max-width:632px;margin:0 auto;padding:50px 16px 12px;min-height:0;overflow:hidden}
+.wait .sky{flex:none;width:100%;aspect-ratio:6/5;max-height:42%;border-radius:14px;background:#0B1930 url(plates/space.webp) center/170%}
+.wait h2{font:400 26px/1.15 var(--display);letter-spacing:-.02em;margin:18px 0 8px}
+.wait p{margin:0 0 10px}
+.wait .load{margin:auto 0 0;color:var(--muted);font-family:var(--strong)}
+
+.end{max-width:760px;padding:36px 0 56px}
+.end h2{font:400 clamp(34px,6vw,52px)/1.05 var(--display);letter-spacing:-.03em;margin:0;outline:none!important}
+.end>p{font-size:19px;margin:14px 0 0;max-width:34em}
+.ask{margin-top:28px;background:var(--blue);color:var(--paper);border-radius:22px;padding:28px 28px 26px}
+.ask p{margin:0;font:400 clamp(21px,3.4vw,26px)/1.25 var(--display);letter-spacing:-.015em}
+.ask .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;margin-top:22px;padding:12px 24px;border-radius:13px;background:var(--paper);color:var(--ink);font:400 18px/1.2 var(--strong);text-decoration:none;text-align:center}
+.ask .btn:hover{background:#fff}
+.ask .btn:focus-visible{outline-color:#F4D66A!important}
+.ask .note{font:400 16px/1.4 var(--body);letter-spacing:0;margin-top:12px}
+.ask .note span{display:inline-block}
+.after{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:18px}
+.after button,.after a{background:none;border:0;padding:10px 0;min-height:44px;font:400 17px/1.4 var(--strong);color:var(--blue);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+footer{border-top:1px solid var(--rule);padding:22px 0 30px;font-size:15px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer a{color:var(--muted)}
+.plain{padding:24px 0;font-size:19px}
+
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .playing .top .wrap{min-height:44px}
+  .playing .logo{font-size:26px;padding:4px 0}
+  .playing main{padding:0}
+  /* The lesson's first page has the question as its title, so a phone shows the one line only, and only there. */
+  .intro{padding:0 16px 6px}
+  .intro h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%)}
+  .intro p{font-size:15px;line-height:1.3}
+  .past .intro{display:none}
+  #lesson{border:0;border-top:1px solid var(--rule);border-radius:0;max-height:none}
+  .end{padding:26px 0 40px}
+  .ask{padding:24px 20px 22px}
+  .ask .btn{width:100%}
+}
+@media (max-height:560px){
+  .playing .top{display:none}
+  .intro{padding:6px 0}
+  .intro h1{font-size:18px}
+  .past .intro{display:none}
+  .playing main{padding-bottom:0}
+}
+</style>
+<script type="module" src="lesson.js"></script>
+</head>
+<body class="playing">
+<header class="top"><div class="wrap">
+  <a class="logo" href="../" aria-label="Axiom home">axiom</a>
+  <a class="about" href="../">What is Axiom?</a>
+</div></header>
+
+<main class="wrap">
+  <div class="intro">
+    <h1>What pushes a rocket through empty space?</h1>
+    <p>A ready-made lesson from the Axiom app. Play it here.</p>
+  </div>
+  <div id="lesson" role="region" aria-label="The lesson" tabindex="-1">
+    <div class="wait">
+      <div class="sky"></div>
+      <h2>The newspaper that said rockets can't work in space</h2>
+      <p>In 1920 a major newspaper mocked rocket pioneer Robert Goddard: in space, a rocket would have nothing to push against. It printed a correction in 1969, as Apollo 11 flew to the Moon.</p>
+      <p>With no air or ground, what does a rocket push against?</p>
+      <p class="load">Loading the lesson…</p>
+    </div>
+  </div>
+  <noscript><p class="plain">The lesson needs JavaScript. You can <a href="../lessons/what-pushes-a-rocket-through-empty-space/">read the short answer</a> instead.</p></noscript>
+  <p id="stuck" class="plain" hidden>The lesson didn't load. Reload the page to try again, or <a href="../lessons/what-pushes-a-rocket-through-empty-space/">read the short answer</a>.</p>
+
+  <section id="end" class="end" hidden>
+    <h2 tabindex="-1">That's what pushes a rocket.</h2>
+    <p id="score"></p>
+    <div class="ask">
+      <p>This lesson is ready-made. In the app you can ask your own question, and Axiom makes a lesson from it.</p>
+      <a class="btn" data-store data-store-live="Get Axiom for iPhone and iPad" href="https://apps.apple.com/app/apple-store/id6795968100?pt=129234132&amp;ct=play&amp;mt=8">Get Axiom for iPhone and iPad</a>
+      <p class="note"><span>On the App Store, with a 7-day free trial.</span> <span>Not in the UK or EU yet.</span></p>
+    </div>
+    <div class="after">
+      <button type="button" id="again">Play it again</button>
+    </div>
+  </section>
+</main>
+<div id="lesson-say" class="say" role="status" aria-live="polite"></div>
+
+<footer><div class="wrap">
+  <span>© 2026 AGL Labs LLC</span>
+  <a href="../">Axiom home</a>
+  <a href="https://axiom-backend-agl.fly.dev/api/legal/privacy">Privacy</a>
+  <a href="https://axiom-backend-agl.fly.dev/api/legal/terms">Terms</a>
+</div></footer>
+
+<script src="../store.js"></script>
+<script>
+(function () {
+  'use strict';
+  var body = document.body, lesson = document.getElementById('lesson'), end = document.getElementById('end');
+  // Said only when the lesson isn't there: it never arrived, or it broke and left the box empty.
+  function check() {
+    if (!end.hidden || lesson.querySelector('button')) return;
+    body.classList.remove('playing');
+    lesson.hidden = true;
+    document.getElementById('stuck').hidden = false;
+  }
+  document.querySelector('script[type=module]').addEventListener('error', check);
+  addEventListener('error', function () { setTimeout(check, 1000); });
+  var seen = {}, pages = 0;
+  addEventListener('lesson-page', function (e) {
+    body.classList.toggle('past', e.detail.index > 0);
+    seen[e.detail.index] = true;
+    pages = e.detail.count;
+  });
+  addEventListener('lesson-done', function (e) {
+    var r = e.detail, right = r.quiz.correct + r.typed.correct + r.tasks.correct, all = r.quiz.total + r.typed.total + r.tasks.total;
+    document.getElementById('score').textContent = (Object.keys(seen).length === pages ? 'You played the whole lesson and got ' : 'You got ') + right + ' of ' + all + ' checks right the first time.';
+    body.classList.remove('playing');
+    document.querySelector('.intro').hidden = lesson.hidden = true;
+    end.hidden = false;
+    scrollTo(0, 0);
+    end.querySelector('h2').focus();
+  });
+  document.getElementById('again').addEventListener('click', function () {
+    end.hidden = true;
+    document.querySelector('.intro').hidden = lesson.hidden = false;
+    body.classList.add('playing');
+    seen = {};
+    window.playLessonAgain();
+    scrollTo(0, 0);
+    lesson.focus();
+  });
+})();
+</script>
+</body>
+</html>
